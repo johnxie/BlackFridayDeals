@@ -1,0 +1,13 @@
+# Implementation roadmap
+
+| Priority | Work | Completion criteria |
+| --- | --- | --- |
+| P0 | GitHub-native directory, source registry, verified offer format and contribution path | Generate the README, market index and season archive. Validate publisher evidence and dates in CI. Ship JSON, CSV and an offline CLI. Implemented in this workspace. |
+| P0 | Expand high-value verified coverage | Review seed P0 sources first, beginning with Slickdeals and DealNews for discovery. Expand merchant-backed offers across named market groups, recording local currency, eligibility, verification date and renewal where published. |
+| P0 | Approve and pilot feed ingestion | Validate terms for two useful sources. Add each behind an explicit configuration with rate limits, conditional requests and attribution. Stage candidates for maintainer review before publishing. |
+| P1 | Searchable website and versioned public data endpoints | Filter by market, category, event, discount and billing type. Expose clean versioned JSON endpoints and preserve yearly snapshot URLs. Add keyboard, mobile and accessibility checks. |
+| P1 | Scheduled checks and annual rollover | Record fetch failures separately from expiry, make retries safe to repeat, create review queues and keep prior season exports available. Recheck offers close to their stated deadlines during Cyber Week. |
+| P1 | Search discovery and community participation | Publish stable, useful year and country pages with canonical URLs and a sitemap. Use local-language pages where there is enough translated content. Add GitHub topics, seasonal release notes and an opt-in update feed. Track referring domains, repeat visitors, first-time contributors and offer correction time. [Sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) · [Canonical URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) |
+| P2 | Deepen coverage and historical pricing | Review 300–500 distinct publishers over time. Coordinate regional maintainers, archive dated observations and avoid currency conversion unless the rate and date can be documented. |
+
+Before each season, update the catalog snapshot as evidence is reviewed and publish a tagged dataset release after Cyber Week. Retain expired offers with their evidence and keep marketing copy out of the dataset. Ask relevant communities and newsletter authors to share region-specific pages where their rules allow it. Label any future paid or affiliate placement. [Outbound link guidance](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links)

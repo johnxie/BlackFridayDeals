@@ -1,0 +1,22 @@
+# Dataset and CLI
+
+| File | Contents |
+| --- | --- |
+| [sources.json](sources.json) · [sources.csv](sources.csv) | Source registry with categories, market codes, review dates and channel links |
+| [deals.json](deals.json) · [deals.csv](deals.csv) | Annual offers with official evidence, terms, eligibility and published dates |
+| [catalog.json](catalog.json) | Current season, snapshot timestamp, market labels and category labels |
+| [seed-crosswalk.json](seed-crosswalk.json) | Original candidate numbers, investigation priority and registry status |
+
+JSON is the canonical data format. CSV encodes multiple markets or categories with a pipe separator and source channels as JSON. CSV exports prefix potentially executable spreadsheet expressions with an apostrophe. Empty CSV fields correspond to omitted or null JSON values.
+
+`GLOBAL` means broadly relevant for discovery. Merchant restrictions can still apply. Numeric prices use ISO currency codes and minor units. For example, USD `2988` means $29.88. The price period indicates how often the amount is billed. `renewalMinor` is the published price for a later billing period of the same length.
+
+`startsOn` and `endsOn` are calendar dates. `startsAt` and `endsAt` are UTC instants. A date-only ending is included through the listed UTC day in the CLI. The offer terms may specify a local cutoff. An exact end instant is exclusive. Unknown endings remain visible in the season archive and general CLI output.
+
+```sh
+npm run sources -- --market DE --reviewed
+npm run deals -- --market SG --season 2026 --as-of 2026-11-29 --active
+node scripts/catalog.mjs deals --market SG --season 2026
+```
+
+The CLI prints JSON. Source market filters match the exact country or region code. Deal market filters include global offers alongside market-specific offers. `--as-of` accepts a UTC timestamp or a date interpreted at midnight UTC. Without it, deal status is calculated at runtime. The Markdown pages use the stored snapshot so builds are reproducible.

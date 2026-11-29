@@ -1,0 +1,38 @@
+name: Deal, source or correction
+description: Share a public offer, propose a source, or correct an existing entry
+body:
+  - type: dropdown
+    id: submission-type
+    attributes:
+      label: Submission type
+      options:
+        - New deal
+        - New source
+        - Correction
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name or existing record ID
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Public evidence URL
+      description: Provide the direct merchant or publisher link.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Market, terms and dates
+      description: Include applicable regions, pricing, renewal, eligibility, coupon code and deadline. For a source, include relevant categories and any documented API or feed.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: Disclose any connection to the merchant or publisher.
