@@ -27,7 +27,7 @@ test('date-only deadlines include the end date and unknown dates stay unconfirme
   const proton = deals.find(entry => entry.source === 'proton');
   equal(status(jetbrains, '2026-12-02T23:59:59Z'), 'Within published window');
   equal(status(jetbrains, '2026-12-03T00:00:00Z'), 'Ended');
-  equal(status(proton, '2026-11-29T10:00:00Z'), 'End date unconfirmed');
+  equal(status(proton, proton.verifiedOn + 'T10:00:00Z'), 'End date unconfirmed');
 });
 
 test('unreviewed sources, foreign evidence hosts and invalid dates are rejected', () => {
@@ -37,4 +37,13 @@ test('unreviewed sources, foreign evidence hosts and invalid dates are rejected'
   match(result, /reviewed merchant/);
   match(result, /registered source host/);
   match(result, /invalid ends date/);
+});
+
+test('catalog validation rejects duplicate offers, inconsistent prices, and non-public evidence URLs', () => {
+  const [offer] = deals;
+  const duplicate = { ...offer, id: 'duplicate-qa', url: offer.url + '?utm_source=duplicate' };
+  match(validate(config, sources, [offer, duplicate]).join('\n'), /duplicate offer/);
+  const price = { currency: 'USD', amountMinor: 900, originalMinor: 800, period: 'once' };
+  match(validate(config, sources, [{ ...offer, price }]).join('\n'), /invalid price/);
+  match(validate(config, sources, [{ ...offer, url: 'https://router.local/sale' }]).join('\n'), /registered source host/);
 });

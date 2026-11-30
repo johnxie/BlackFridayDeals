@@ -55,18 +55,26 @@ export const defaultFilters: Filters = {
 export const isFree = (deal: Deal) => deal.category === 'free' || deal.pricingType === 'free' || deal.price?.amountMinor === 0;
 export const isLifetime = (deal: Deal) => deal.category === 'lifetime-deals' || deal.pricingType === 'lifetime';
 
-export function expiry(deal: Deal): number {
+export function expiry(deal: Pick<Deal, 'endsAt' | 'endsOn'>): number {
   if (deal.endsAt) return Date.parse(deal.endsAt);
-  // An unspecified zone can be as far west as UTC−12.
-  if (deal.endsOn) return Date.parse(deal.endsOn) + 36 * 60 * 60 * 1000;
+  // Date-only records include their listed UTC day, as in the catalog exports.
+  if (deal.endsOn) return Date.parse(deal.endsOn) + 24 * 60 * 60 * 1000;
   return Infinity;
 }
-export function availability(deal: Deal, now: number) {
+export function availability(deal: Pick<Deal, 'endsAt' | 'endsOn' | 'startsAt' | 'startsOn'>, now: number) {
   if (now >= expiry(deal)) return 'Ended';
   const start = deal.startsAt ?? deal.startsOn;
   if (start && now < Date.parse(start)) return 'Upcoming';
   if (!Number.isFinite(expiry(deal))) return 'End date unconfirmed';
   return 'Within published window';
+}
+
+export function currentOfferAction(state: ReturnType<typeof availability>) {
+  return state === 'Within published window' || state === 'End date unconfirmed';
+}
+
+export function serializeDealData(deals: SearchableDeal[]) {
+  return JSON.stringify(deals).replaceAll('<', '\\u003c');
 }
 export function isExpiring(deal: Deal, now: number) {
   return availability(deal, now) === 'Within published window' && expiry(deal) - now <= 72 * 60 * 60 * 1000;

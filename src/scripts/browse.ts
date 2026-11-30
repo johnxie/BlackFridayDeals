@@ -21,7 +21,8 @@ if (root) {
       if (results.some((deal, index) => deal.id !== currentOrder[index])) {
         for (const deal of results) grid.append(cards.get(deal.id)!);
         if (focused && grid.contains(focused) && !focused.closest('[hidden]')) focused.focus();
-      } else if (focused?.closest('[hidden]')) {
+      }
+      if (focused?.closest('[hidden]')) {
         fields.q.focus();
       }
       count.textContent = `${results.length} ${results.length === 1 ? 'deal' : 'deals'}`;

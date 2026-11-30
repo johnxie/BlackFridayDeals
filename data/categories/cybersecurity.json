@@ -10,7 +10,7 @@
     "season": 2026,
     "event": "black-friday",
     "offer": "30% off with code PROTECT-YOUR-AGENT",
-    "terms": "Free to start. Code applies at signup. No end date is published for this code.",
+    "terms": "Vendor-submitted promotion. No end date is published. Current checkout redemption has not been independently confirmed.",
     "code": "PROTECT-YOUR-AGENT",
     "verifiedOn": "2026-11-29",
     "url": "https://hol.org/guard",
@@ -49,8 +49,8 @@
       "GLOBAL"
     ],
     "event": "black-friday",
-    "offer": "50% off the first 12 months",
-    "terms": "The US-dollar page shows $77.88 billed for the first year and $119.88 for annual renewal. Check local pricing and eligibility.",
+    "offer": "50% off the first 12 months compared with standard monthly billing",
+    "terms": "The US-dollar page shows $77.88 billed for the first year and $119.88 for annual renewal. The published promotion is for new users. Existing users can check their account for separate offers. Check local pricing.",
     "price": {
       "currency": "USD",
       "amountMinor": 7788,
@@ -58,8 +58,12 @@
       "renewalMinor": 11988
     },
     "season": 2026,
-    "verifiedOn": "2026-11-29",
-    "url": "https://proton.me/black-friday",
-    "discountPercent": 50
+    "verifiedOn": "2026-11-30",
+    "url": "https://proton.me/mail/black-friday",
+    "discountPercent": 50,
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://proton.me/mail/black-friday"
+    }
   }
 ]

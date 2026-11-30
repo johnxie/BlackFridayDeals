@@ -62,8 +62,13 @@ try {
   const cards = '[data-deal-card]:not([hidden])';
   const catalog = JSON.parse(await readFile('data/catalog.json', 'utf8'));
   const allDeals = JSON.parse(await readFile('data/deals.json', 'utf8')).filter(deal => deal.season === catalog.season);
-  const couponDeal = allDeals.find(deal => deal.code && allDeals.filter(row => row.code === deal.code).length === 1);
+  const testTime = new Date(catalog.snapshot);
+  const copyableCoupons = allDeals.filter(deal => deal.code && allDeals.filter(row => row.code === deal.code).length === 1 &&
+    (!deal.startsAt || Date.parse(deal.startsAt) <= +testTime) && (!deal.startsOn || deal.startsOn <= catalog.snapshot.slice(0, 10)) &&
+    (!deal.endsAt || Date.parse(deal.endsAt) > +testTime) && (!deal.endsOn || deal.endsOn >= catalog.snapshot.slice(0, 10)));
+  const couponDeal = copyableCoupons.find(deal => deal.endsAt || deal.endsOn) ?? copyableCoupons[0];
   assert.ok(couponDeal, 'Current catalog needs a coupon offer for the smoke path.');
+  await page.clock.setFixedTime(testTime);
   await page.goto(url());
   assert.match(await page.locator('h1').innerText(), /Spend less\.\s*Build more\./);
   await page.keyboard.press('Tab');
@@ -156,6 +161,14 @@ try {
   await page.getByLabel('Market', { exact: true }).selectOption('DE');
   await page.getByRole('searchbox', { name: 'Search sources' }).fill('mydealz');
   await page.waitForFunction(() => document.querySelector('[data-source-count]')?.textContent === '1 source');
+  if (couponDeal.endsAt || couponDeal.endsOn) {
+    const deadline = couponDeal.endsAt ? Date.parse(couponDeal.endsAt) : Date.parse(couponDeal.endsOn) + 86_400_000;
+    await page.clock.setFixedTime(new Date(deadline));
+    await page.goto(url(`deals/${couponDeal.id}/`));
+    await page.locator('[data-deal-status][data-state="Ended"]').waitFor({ state: 'visible' });
+    assert.equal(await page.getByRole('button', { name: `Copy coupon ${couponDeal.code}` }).count(), 0);
+    assert.equal(await page.getByRole('link', { name: 'View merchant page' }).count(), 1);
+  }
   assert.deepEqual(failures, []);
 
   const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, deviceScaleFactor: 1, hasTouch: true });
@@ -167,6 +180,11 @@ try {
   await mobile.getByRole('navigation', { name: 'Mobile navigation' }).getByRole('link', { name: 'Countries' }).click();
   await mobile.waitForURL('**/countries/');
   assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth), 390);
+  await mobile.setViewportSize({ width: 320, height: 720 });
+  for (const route of ['', 'deals/', 'sources/', 'submit/']) {
+    await mobile.goto(url(route));
+    assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth), 320, route || 'homepage');
+  }
   console.log('Browser smoke checks passed: navigation, keyboard, search, filters, URL restore, clipboard, share, bookmarks, theme, sources, downloads, and mobile layout.');
 } finally {
   await browser?.close();

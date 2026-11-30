@@ -1,4 +1,4 @@
-import { availability, type Deal } from '../lib/deals.ts';
+import { availability, currentOfferAction } from '../lib/deals.ts';
 
 const bookmarksKey = 'deal-index-bookmarks';
 const themeKey = 'deal-index-theme';
@@ -43,9 +43,17 @@ function syncThemeLabel() {
 function syncAvailability() {
   const now = Date.now();
   document.querySelectorAll<HTMLElement>('[data-deal-card]').forEach(card => {
-    const state = availability({ endsAt: card.dataset.endsAt, endsOn: card.dataset.endsOn, startsAt: card.dataset.starts } as Deal, now);
+    const state = availability({ endsAt: card.dataset.endsAt, endsOn: card.dataset.endsOn, startsAt: card.dataset.starts }, now);
     const label = card.querySelector<HTMLElement>('[data-deal-status]');
     if (label) { label.textContent = state; label.dataset.state = state; }
+    const current = currentOfferAction(state);
+    const coupon = card.querySelector<HTMLButtonElement>('[data-coupon]');
+    if (coupon) {
+      coupon.disabled = !current;
+      coupon.hidden = !current;
+    }
+    const visit = card.querySelector('[data-visit-label]');
+    if (visit) visit.textContent = current ? 'Visit deal' : 'View merchant page';
     if (card.closest('[data-live-section]')) card.hidden = state !== 'Within published window';
   });
   document.querySelectorAll<HTMLElement>('[data-live-section]').forEach(section => {
@@ -99,7 +107,9 @@ document.addEventListener('click', async event => {
     syncBookmarks();
     document.dispatchEvent(new Event('deal-bookmarks'));
   } else if (button.dataset.coupon) {
-    await copy(button.dataset.coupon, 'Coupon copied.', 'Copy this coupon code');
+    syncAvailability();
+    if (!button.disabled) await copy(button.dataset.coupon, 'Coupon copied.', 'Copy this coupon code');
+    else notify('This coupon is outside its published window.');
   } else if (button.dataset.share) {
     const url = new URL(button.dataset.share, location.href).href;
     if (typeof navigator.share === 'function') {

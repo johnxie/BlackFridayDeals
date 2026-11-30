@@ -23,7 +23,9 @@ function https(value) {
   if (!text(value) || /[\s<>]/.test(value)) return false;
   try {
     const url = new URL(value);
-    return url.protocol === 'https:' && !url.username && !url.password && url.hostname.includes('.');
+    return url.protocol === 'https:' && !url.username && !url.password && !url.port &&
+      /^[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z][a-z0-9-]*$/i.test(url.hostname) &&
+      !/\.(?:localhost|local|internal|test|invalid|example)$/.test(url.hostname);
   } catch {
     return false;
   }
@@ -35,6 +37,14 @@ function normalizeUrl(value) {
   url.hash = '';
   url.searchParams.sort();
   return url.href.replace(/\/(?=\?|$)/, '').replace(/\/$/, '');
+}
+
+function evidenceKey(value) {
+  const url = new URL(value);
+  for (const name of Array.from(url.searchParams.keys())) {
+    if (/^(utm_|(?:fbclid|gclid|msclkid)$)/i.test(name)) url.searchParams.delete(name);
+  }
+  return normalizeUrl(url.href);
 }
 
 function validateSeed(seed, sources) {
@@ -88,6 +98,7 @@ export function validate(config, sources, deals) {
   }
 
   const dealIds = new Set();
+  const offerKeys = new Map();
   for (const deal of deals) {
     const { id, source, name, category, markets, season, event, offer, terms, url, verifiedOn, price } = deal;
     const publisher = byId.get(source);
@@ -98,7 +109,15 @@ export function validate(config, sources, deals) {
     require(text(category) && publisher?.categories?.includes(category) && keys(markets, marketKeys) &&
       (publisher?.markets?.includes('GLOBAL') || markets.every(market => publisher?.markets?.includes(market))), `${id}: deal category or markets do not match source`);
     require(Number.isInteger(season) && season >= 2000 && season <= config.season && events.includes(event), `${id}: invalid deal season or event`);
-    require(https(url) && (!https(publisher?.url) || new URL(url).hostname === new URL(publisher.url).hostname), `${id}: deal evidence must use the registered source host`);
+    require(https(url) && (!https(publisher?.url) || new URL(url).origin === new URL(publisher.url).origin), `${id}: deal evidence must use the registered source host`);
+    if (text(name) && Array.isArray(markets) && https(url)) {
+      const key = JSON.stringify([season, event, name.normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}_]+/gu)?.join(' '), [...markets].sort()]);
+      const evidence = evidenceKey(url);
+      const previous = offerKeys.get(key) ?? [];
+      require(!previous.some(record => record.source === source || record.evidence === evidence), `${id}: duplicate offer for the same market and season`);
+      previous.push({ source, evidence });
+      offerKeys.set(key, previous);
+    }
     if (deal.provenance !== undefined) {
       require(deal.provenance && ['manual', 'api', 'rss', 'html'].includes(deal.provenance.method) &&
         https(deal.provenance.evidenceUrl) && https(publisher?.url) &&
@@ -119,6 +138,7 @@ export function validate(config, sources, deals) {
       require(price && typeof price.currency === 'string' && /^[A-Z]{3}$/.test(price.currency) &&
         Number.isSafeInteger(price.amountMinor) && price.amountMinor >= 0 &&
         ['once', 'month', 'year'].includes(price.period) &&
+        (price.originalMinor === undefined || (Number.isSafeInteger(price.originalMinor) && price.originalMinor >= price.amountMinor)) &&
         (price.renewalMinor === undefined || (Number.isSafeInteger(price.renewalMinor) && price.renewalMinor >= 0)),
       `${id}: invalid price`);
     }
