@@ -14,7 +14,9 @@
     "endsAt": "2026-11-30T15:59:00Z",
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://www.aboutamazon.sg/news/retail/the-amazon-black-friday-sale-is-here-up-to-40-off-hundreds-of-thousands-of-deals"
+    "url": "https://www.aboutamazon.sg/news/retail/the-amazon-black-friday-sale-is-here-up-to-40-off-hundreds-of-thousands-of-deals",
+    "discountPercent": 40,
+    "discountKind": "up-to"
   },
   {
     "id": "epic-games-black-friday-2026",
@@ -31,7 +33,8 @@
     "endsAt": "2026-12-01T15:00:00Z",
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026"
+    "url": "https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026",
+    "featured": true
   },
   {
     "id": "expedia-uae-hotels-2026",
@@ -47,7 +50,9 @@
     "endsOn": "2026-12-03",
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://www.expedia.ae/blackfriday"
+    "url": "https://www.expedia.ae/blackfriday",
+    "discountPercent": 50,
+    "discountKind": "up-to"
   },
   {
     "id": "gitkraken-pro-2026",
@@ -63,7 +68,8 @@
     "endsOn": "2026-11-27",
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://www.gitkraken.com/black-friday-2026"
+    "url": "https://www.gitkraken.com/black-friday-2026",
+    "discountPercent": 60
   },
   {
     "id": "jetbrains-individual-2026",
@@ -81,7 +87,9 @@
     "endsOn": "2026-12-02",
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/"
+    "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/",
+    "discountPercent": 40,
+    "featured": true
   },
   {
     "id": "porkbun-domains-2026",
@@ -97,7 +105,8 @@
     "endsAt": "2026-12-04T23:59:00Z",
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://porkbun.com/event/blackfriday/"
+    "url": "https://porkbun.com/event/blackfriday/",
+    "featured": true
   },
   {
     "id": "proton-mail-plus-2026",
@@ -118,7 +127,8 @@
     },
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://proton.me/black-friday"
+    "url": "https://proton.me/black-friday",
+    "discountPercent": 50
   },
   {
     "id": "proton-unlimited-2026",
@@ -139,7 +149,8 @@
     },
     "season": 2026,
     "verifiedOn": "2026-11-29",
-    "url": "https://proton.me/black-friday"
+    "url": "https://proton.me/black-friday",
+    "discountPercent": 50
   },
   {
     "id": "hol-guard-2026",
@@ -155,6 +166,7 @@
     "terms": "Free to start. Code applies at signup. No end date is published for this code.",
     "code": "PROTECT-YOUR-AGENT",
     "verifiedOn": "2026-11-29",
-    "url": "https://hol.org/guard"
+    "url": "https://hol.org/guard",
+    "discountPercent": 30
   }
 ]

@@ -7,7 +7,7 @@ export const config = rawConfig;
 export const categories: Record<string, string> = config.categories;
 export const markets: Record<string, string> = config.markets;
 export const sources = rawSources;
-export const repo = 'https://github.com/vidhyav656/blackfridaydeals';
+export const repo = 'https://github.com/vidhyav656/BlackFridayDeals';
 export const submission = repo + '/issues/new?template=submission.yml';
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const path = (route = '') => base + '/' + route.replace(/^\//, '').replace(/\/$/, '') + (route ? '/' : '');

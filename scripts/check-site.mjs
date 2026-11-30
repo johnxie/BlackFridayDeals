@@ -17,8 +17,12 @@ for (const file of html) {
   }
   const links = body.matchAll(/\b(?:href|src|action|content)="([^"]+)"/g);
   for (const [, value] of links) {
-    if (!value.startsWith(base + '/') && !value.startsWith(site.origin + base + '/')) continue;
+    if ((!value.startsWith('/') || value.startsWith('//')) && !value.startsWith(site.origin + '/')) continue;
     const target = new URL(value.replaceAll('&amp;', '&'), site).pathname;
+    if (!target.startsWith(base + '/')) {
+      missing.add(`${file.name}: ${target} is outside the Pages base ${base}/`);
+      continue;
+    }
     if (target.endsWith('/404/')) continue;
     const relative = decodeURIComponent(target.slice(base.length + 1));
     const destination = relative.endsWith('/') || relative === '' ? relative + 'index.html' : relative;

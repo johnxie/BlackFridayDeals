@@ -2,30 +2,30 @@
 
 Search the [season archive](README.md#seasons) and [source directory](SOURCES.md) for the offer or publisher first.
 
-**Share a tip or correction through an issue.** Use the [submission form](https://github.com/vidhyav656/blackfridaydeals/issues/new?template=submission.yml) to share a public evidence link, the applicable market, the terms, and the deadline if known. For a correction, include the existing record ID or URL. Disclose any affiliation and leave out account details or private coupon codes.
+**Share a tip or correction through an issue.** Use the [submission form](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=submission.yml) to share a public evidence link, the applicable market, the terms, and the deadline if known. For a correction, include the existing record ID or URL. Disclose any affiliation and leave out account details or private coupon codes.
 
 ## Open your first pull request
 
-Fork the repository on GitHub. Clone your fork and create a branch. You need Git and Node.js 22 or newer with npm. The catalog has no packages to install.
+Fork the repository on GitHub. Clone your fork and create a branch. You need Git and Node.js 22.23.4 or newer with npm. Run `npm ci` for website changes.
 
 ```sh
-git clone https://github.com/YOUR-USERNAME/blackfridaydeals.git
-cd blackfridaydeals
+git clone https://github.com/YOUR-USERNAME/BlackFridayDeals.git
+cd BlackFridayDeals
 git switch -c add-deal-or-source
 ```
 
 1. Add or edit the appropriate record in [data/deals.json](data/deals.json) or [data/sources.json](data/sources.json). Use the machine-readable category and market keys in [data/catalog.json](data/catalog.json). Keep an existing record's ID when making a correction.
 2. For a new review or verification date later than the current snapshot date, advance `snapshot` in `data/catalog.json` to the actual check time in UTC. Leave `season` as-is during routine submissions.
 3. Run the commands below. Review `git diff` and include the changed generated files with your JSON edits.
-4. Commit and push your branch to your fork. Open a pull request against `vidhyav656/blackfridaydeals:main` and include the evidence link and any affiliation.
+4. Commit and push your branch to your fork. Open a pull request against `vidhyav656/BlackFridayDeals:main` and include the evidence link and any affiliation.
 
 ```sh
-npm run build
+npm run build:catalog
 npm run check
 npm test
 ```
 
-If validation fails, start with the record ID in the error. Check for duplicate IDs or URLs, unknown catalog keys, a missing source, and dates later than the snapshot. If the catalog is out of date, rerun `npm run build` and include its changes.
+If validation fails, start with the record ID in the error. Check for duplicate IDs or URLs, unknown catalog keys, a missing source, and dates later than the snapshot. If the catalog is out of date, rerun `npm run build:catalog` and include its changes.
 
 ## Add a deal
 
