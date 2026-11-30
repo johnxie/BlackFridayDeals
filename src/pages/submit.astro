@@ -1,0 +1,11 @@
+---
+import { GitFork as Github } from '@lucide/astro';
+import Shell from '../layouts/Shell.astro';
+import { repo, submission } from '../lib/catalog.ts';
+---
+<Shell title="Submit a deal" description="Suggest a deal, source, or correction through the open-source catalog's GitHub issue form.">
+  <div class="wrap page"><header class="page-header"><h1>Submit a deal</h1><p>Share a public offer, recommend a source, or correct an entry. Maintainers review merchant evidence before publishing.</p></header>
+  <section class="prose-panel"><h2>What to include</h2><ul><li>A direct merchant link and the name of the product or offer.</li><li>Eligible countries, plans, and published expiry or coupon code.</li><li>Introductory pricing, renewal terms, and any affiliation, when applicable.</li></ul>
+  <div><a href={submission} class="button button-primary"><Github size={17} aria-hidden="true" /> Open GitHub issue form</a></div>
+  <p>Prefer to edit the data directly? Read the <a href={repo + '/blob/main/CONTRIBUTING.md'}>contributor guide</a>.</p></section></div>
+</Shell>

@@ -1,0 +1,18 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Shell from '../../layouts/Shell.astro';
+import DealBrowser from '../../components/DealBrowser.astro';
+import { categories, config, deals } from '../../lib/catalog.ts';
+import { isFree, isLifetime } from '../../lib/deals.ts';
+export const getStaticPaths = (() => [...Object.entries(categories), ['hosting-domains', 'Hosting & Domains']].map(([key, label]) => ({
+  params: { category: key }, props: { key, label },
+}))) satisfies GetStaticPaths;
+const { key, label } = Astro.props;
+const title = key === 'free' ? 'Free deals' : key === 'lifetime-deals' ? 'Lifetime deals' : label + ' deals';
+const description = `Browse verified ${title.toLowerCase()} for the ${config.season} Black Friday and Cyber Monday season.`;
+const matches = deals.filter(deal => deal.season === config.season && (
+  key === 'free' ? isFree(deal) : key === 'lifetime-deals' ? isLifetime(deal) :
+    key === 'hosting-domains' ? ['hosting-cloud', 'domains-ssl'].includes(deal.category) : deal.category === key
+));
+---
+<Shell {title} {description} noindex={matches.length === 0}><DealBrowser {title} {description} deals={matches} homeRoute={'categories/' + key} /></Shell>

@@ -1,0 +1,7 @@
+---
+import Shell from '../layouts/Shell.astro';
+import { path } from '../lib/catalog.ts';
+---
+<Shell title="Page not found" description="The page could not be found. Return to the catalog to keep browsing." noindex>
+  <div class="wrap page"><header class="page-header"><h1>Page not found</h1><p>The link may be outdated or the deal may have moved.</p></header><a class="button button-primary" href={path('deals')}>Browse all deals</a></div>
+</Shell>

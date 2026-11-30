@@ -1,0 +1,16 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Shell from '../../layouts/Shell.astro';
+import DealBrowser from '../../components/DealBrowser.astro';
+import { config, deals, markets } from '../../lib/catalog.ts';
+import { matchesMarket } from '../../lib/deals.ts';
+export const getStaticPaths = (() => Object.entries(markets).map(([key, label]) => ({ params: { country: key.toLowerCase() }, props: { key, label } }))) satisfies GetStaticPaths;
+const { key, label } = Astro.props;
+const title = key === 'GLOBAL' ? 'Global deals' : 'Deals in ' + label;
+const matches = deals.filter(deal => deal.season === config.season && matchesMarket(deal, key));
+const hasLocal = matches.some(deal => deal.markets.includes(key));
+const description = key === 'GLOBAL' ? 'Browse broadly available offers. Merchant restrictions may apply by country.' :
+  hasLocal ? `Browse offers listed for ${label}, alongside global listings. Check eligibility with the merchant.` :
+  `The catalog has no offers specifically listed for ${label} yet. Browse global listings and check local eligibility with the merchant.`;
+---
+<Shell {title} {description} noindex={!hasLocal}><DealBrowser {title} {description} deals={matches} homeRoute={'countries/' + key.toLowerCase()} /></Shell>

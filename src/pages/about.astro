@@ -1,0 +1,11 @@
+---
+import Shell from '../layouts/Shell.astro';
+import { path, repo } from '../lib/catalog.ts';
+---
+<Shell title="About Deal Index" description="Learn how the Awesome Black Friday and Cyber Monday Deals project sources, verifies, and archives deals.">
+  <div class="wrap page"><header class="page-header"><h1>About Deal Index</h1><p>The website for Awesome Black Friday &amp; Cyber Monday Deals, an open-source directory of seasonal offers.</p></header>
+  <div class="prose-panel"><h2>How the catalog works</h2><p>Offers link to official merchant evidence and show the date it was checked. Published deadlines are shown when available. Prices, eligibility, and stock can change at the merchant.</p>
+  <p>The <a href={path('sources')}>source directory</a> includes both reviewed publishers and research leads. Published data is available in <a href={path('open-data')}>JSON and CSV</a>.</p>
+  <p>Bookmarks and the theme setting are stored in your browser. The website runs on GitHub Pages and needs no account or database. Sending a submission takes you to GitHub.</p>
+  <p><a href={repo}>View the source on GitHub</a> or <a href={path('submit')}>submit a deal or correction</a>.</p></div></div>
+</Shell>

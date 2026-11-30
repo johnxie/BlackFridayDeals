@@ -1,0 +1,45 @@
+---
+import { BadgeCheck, Bookmark, Share2, Copy, Link2, MapPin, Clock3 } from '@lucide/astro';
+import CategoryIcon from './CategoryIcon.astro';
+import { path } from '../lib/catalog.ts';
+import { availability, formatMoney, isFree, isLifetime, type SearchableDeal } from '../lib/deals.ts';
+interface Props { deal: SearchableDeal; now: number }
+const { deal, now } = Astro.props;
+const href = path('deals/' + deal.id);
+const state = availability(deal, now);
+const end = deal.endsAt ?? deal.endsOn;
+const price = deal.price;
+const displayEnd = end && new Intl.DateTimeFormat('en', {
+  month: 'short', day: 'numeric', timeZone: 'UTC', ...(deal.endsAt ? { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' } : {}),
+}).format(new Date(end));
+---
+<article class="deal-card" data-deal-card={deal.id} data-ends-at={deal.endsAt} data-ends-on={deal.endsOn} data-starts={deal.startsAt ?? deal.startsOn}>
+  <div class="deal-top">
+    <span class="product-icon" data-category={deal.category}><CategoryIcon category={deal.category} size={21} /></span>
+    <span class="deal-category">{deal.categoryName}</span>
+    <div class="deal-actions">
+      <button type="button" class="icon-button" data-share={href} data-share-title={deal.name} aria-label={`Share ${deal.name}`} title="Share deal"><Share2 size={16} aria-hidden="true" /></button>
+      <button type="button" class="icon-button" data-bookmark={deal.id} aria-pressed="false" aria-label={`Save ${deal.name}`} title="Save deal"><Bookmark size={16} aria-hidden="true" /></button>
+    </div>
+  </div>
+  <h3><a href={href}>{deal.name}</a></h3>
+  {deal.description && <p class="deal-description">{deal.description}</p>}
+  <p class="deal-offer">{deal.offer}</p>
+  {(price || isFree(deal) || isLifetime(deal)) && <p class="deal-price">
+    {price?.originalMinor !== undefined && <s>{formatMoney(price.originalMinor, price.currency)}</s>}
+    {price && <strong>{formatMoney(price.amountMinor, price.currency)} {price.currency}{price.period !== 'once' && <small> / {price.period}</small>}</strong>}
+    {!price && isFree(deal) && <strong>Free</strong>}
+    {isLifetime(deal) && <span class="deal-category">Lifetime</span>}
+  </p>}
+  {!deal.description && <p class="deal-description">{deal.terms}</p>}
+  {deal.code && <button type="button" class="coupon" data-coupon={deal.code} aria-label={`Copy coupon ${deal.code}`}><code>{deal.code}</code><Copy size={14} aria-hidden="true" /></button>}
+  <dl class="deal-meta">
+    <div><dt class="sr-only">Availability</dt><dd><MapPin size={14} aria-hidden="true" /> {deal.marketNames.join(', ')}</dd></div>
+    {end && <div><dt class="sr-only">Expiry</dt><dd><Clock3 size={14} aria-hidden="true" /> <time datetime={end}>{displayEnd}</time></dd></div>}
+    <div><dt class="sr-only">Verification</dt><dd><BadgeCheck size={15} class="verified-icon" aria-hidden="true" /> Checked <time datetime={deal.verifiedOn}>{deal.verifiedOn}</time></dd></div>
+  </dl>
+  <div class="deal-bottom">
+    <div class="attribution"><span data-deal-status data-state={state}>{state}</span><span>Source: {deal.sourceName}</span></div>
+    <a class="button button-quiet visit" href={deal.url} rel="noopener noreferrer">Visit deal <Link2 size={14} aria-hidden="true" /></a>
+  </div>
+</article>

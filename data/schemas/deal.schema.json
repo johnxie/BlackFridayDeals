@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deal Index offer",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "source": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "markets": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^(GLOBAL|[A-Z]{2})$"
+      }
+    },
+    "season": {
+      "type": "integer",
+      "minimum": 2000,
+      "maximum": 9999
+    },
+    "event": {
+      "enum": [
+        "black-friday",
+        "cyber-monday",
+        "seasonal",
+        "evergreen"
+      ]
+    },
+    "offer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "terms": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "verifiedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "addedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "discountPercent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "discountKind": {
+      "const": "up-to"
+    },
+    "pricingType": {
+      "enum": [
+        "free",
+        "lifetime"
+      ]
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "startsOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "startsAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "endsOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "endsAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "price": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "amountMinor": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "originalMinor": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "renewalMinor": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "period": {
+          "enum": [
+            "once",
+            "month",
+            "year"
+          ]
+        }
+      },
+      "required": [
+        "currency",
+        "amountMinor",
+        "period"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "source",
+    "name",
+    "category",
+    "markets",
+    "season",
+    "event",
+    "offer",
+    "terms",
+    "url",
+    "verifiedOn"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,83 @@
+---
+import { Search, GitFork as Github, Activity, Tag, Earth, Database, LayoutGrid, GitPullRequest, BadgeCheck, Zap } from '@lucide/astro';
+import Shell from '../layouts/Shell.astro';
+import CategoryIcon from '../components/CategoryIcon.astro';
+import DealSection from '../components/DealSection.astro';
+import { config, categories, deals, markets, path, repo, shortcuts, sources } from '../lib/catalog.ts';
+import { availability, defaultFilters, isExpiring, isFree, isLifetime, selectDeals } from '../lib/deals.ts';
+const now = Date.now();
+const current = deals.filter(deal => deal.season === config.season);
+const recent = selectDeals(current, defaultFilters);
+const withinWindow = recent.filter(deal => availability(deal, now) === 'Within published window');
+const featured = withinWindow.filter(deal => deal.featured);
+const featuredDeals = (featured.length ? featured : withinWindow).slice(0, 3);
+const categoriesCount = Object.keys(categories).length;
+const stats = [
+  { value: current.length, label: 'Verified deals', Icon: Tag },
+  { value: sources.length, label: 'Deal sources', Icon: Database },
+  { value: Object.keys(markets).length - 1, label: 'Markets', Icon: Earth },
+  { value: categoriesCount, label: 'Categories', Icon: LayoutGrid },
+];
+const watch = (featuredDeals.length ? featuredDeals : recent).slice(0, 3);
+const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new Set(), now).filter(deal => isExpiring(deal, now)).slice(0, 3);
+---
+<Shell title="Deal Index | Black Friday & Cyber Monday Deals" description="Browse community-maintained Black Friday and Cyber Monday deals, check merchant evidence, and find trusted deal sources by country.">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <a class="season-label" href={path('deals')}><Zap size={14} aria-hidden="true" /> BLACK FRIDAY &amp; CYBER MONDAY {config.season}</a>
+        <h1>Spend less.<br /><span>Build more.</span></h1>
+        <p>Verified offers for the tools you use, the things you build, and the way you work.</p>
+        <div class="hero-search-box" data-global-search>
+        <form class="hero-search" action={path('deals')} method="get" role="search" aria-label="Global deal search">
+          <label for="hero-query" class="sr-only">Search deals</label>
+          <Search size={21} aria-hidden="true" />
+          <input type="search" id="hero-query" name="q" placeholder="Search deals or coupons…" autocomplete="off" maxlength="160" />
+          <button type="submit" class="button button-primary">Search</button>
+        </form>
+        <div class="search-suggestions" data-search-suggestions hidden>
+          <p data-search-summary role="status"></p>
+          <ul data-search-links aria-label="Matching deals"></ul>
+        </div>
+        <script type="application/json" data-global-deals is:inline set:html={JSON.stringify(current).replaceAll('<', '\\u003c')}></script>
+        </div>
+        <a href={repo} class="github-note"><Github size={17} aria-hidden="true" /> Open source and community maintained</a>
+      </div>
+      <aside class="watch" aria-label="Deal watch">
+        <div class="watch-head"><span><Activity size={20} aria-hidden="true" /> Deal watch</span><a href={path('deals')}>Browse deals</a></div>
+        {watch.map(deal => <a class="watch-row" href={path('deals/' + deal.id)}>
+          <span class="product-icon" data-category={deal.category}><CategoryIcon category={deal.category} /></span>
+          <span class="watch-text"><strong>{deal.name}</strong><small>{deal.categoryName}</small></span>
+          {deal.discountPercent !== undefined && <span class="watch-discount">{deal.discountKind === 'up-to' ? 'Up to ' : '−'}{deal.discountPercent}%</span>}
+        </a>)}
+        <div class="watch-foot"><BadgeCheck size={16} aria-hidden="true" /> Merchant evidence included with every deal</div>
+      </aside>
+    </div>
+  </section>
+  <div class="wrap">
+    <dl class="stats" aria-label="Catalog statistics">
+      {stats.map(({ value, label, Icon }) => <div class="stat"><span class="stat-icon"><Icon size={20} aria-hidden="true" /></span><div><dt>{label}</dt><dd>{value.toLocaleString('en')}</dd></div></div>)}
+    </dl>
+    <section class="category-section" id="categories" aria-labelledby="category-title">
+      <div class="section-head"><h2 id="category-title">Explore categories</h2><a href={path('categories')}>All categories</a></div>
+      <nav class="category-grid" aria-label="Popular categories">
+        {shortcuts.map(category => <a href={path('categories/' + category.slug)}><CategoryIcon category={category.icon} size={21} /><span>{category.label}</span></a>)}
+      </nav>
+    </section>
+    <DealSection id="featured" title="Featured deals" deals={featuredDeals} empty="No featured offers are within their published windows. Browse the catalog for past offers and unconfirmed deadlines." href={path('deals')} {now} />
+    <DealSection id="recent" title="Recently added deals" deals={recent.slice(0, 3)} empty="No offers have been submitted for this season yet." href={path('deals') + '?sort=latest'} {now} />
+    <div class="paired-sections">
+      <DealSection id="lifetime" title="Lifetime deals" deals={recent.filter(deal => isLifetime(deal) && availability(deal, now) !== 'Ended').slice(0, 2)} empty="No current lifetime offers have been verified yet." href={path('categories/lifetime-deals')} {now} />
+      <DealSection id="free" title="Free deals" deals={recent.filter(deal => isFree(deal) && availability(deal, now) !== 'Ended').slice(0, 2)} empty="No current free offers have been verified yet." href={path('categories/free')} {now} />
+    </div>
+    <DealSection id="expiring" title="Expiring deals" deals={expiring} empty="No verified offers are due to end in the next 72 hours." href={path('deals') + '?sort=expiry'} {now} />
+    <section class="community">
+      <span class="brand-icon"><GitPullRequest size={21} aria-hidden="true" /></span>
+      <div><h2>Found a deal worth sharing?</h2><p>Send the merchant link, applicable markets, and any known terms.</p></div>
+      <a class="button button-primary" href={path('submit')}>Submit a deal</a>
+    </section>
+  </div>
+</Shell>
+<script>
+  import '../scripts/global-search.ts';
+</script>

@@ -1,0 +1,14 @@
+---
+import { Sparkles, Layers, CodeXml, Server, Infinity as InfinityIcon, Gift, Gamepad2,
+  GraduationCap, Earth, Mail, ShieldCheck, ShoppingBag, Plane, Tag } from '@lucide/astro';
+const icons = {
+  ai: Sparkles, saas: Layers, dev: CodeXml, 'developer-tools': CodeXml,
+  hosting: Server, 'hosting-cloud': Server, 'domains-ssl': Earth,
+  lifetime: InfinityIcon, 'lifetime-deals': InfinityIcon, free: Gift, gaming: Gamepad2,
+  education: GraduationCap, 'software-productivity': Mail, cybersecurity: ShieldCheck,
+  ecommerce: ShoppingBag, travel: Plane,
+};
+const { category, size = 19 } = Astro.props as { category: string; size?: number };
+const Icon = icons[category as keyof typeof icons] ?? Tag;
+---
+<Icon size={size} aria-hidden="true" />

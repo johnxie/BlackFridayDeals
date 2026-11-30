@@ -1,0 +1,58 @@
+---
+import DealCard from './DealCard.astro';
+import { categories, markets, path } from '../lib/catalog.ts';
+import { defaultFilters, selectDeals, type SearchableDeal } from '../lib/deals.ts';
+interface Props { title: string; description: string; deals: SearchableDeal[]; homeRoute?: string }
+const { title, description, deals, homeRoute = 'deals' } = Astro.props;
+const now = Date.now();
+const ordered = selectDeals(deals, defaultFilters);
+const currencies = [...new Set(deals.flatMap(deal => deal.price ? [deal.price.currency] : []))].sort();
+---
+<div class="wrap page" data-deal-browser>
+  <header class="page-header">
+    {homeRoute !== 'deals' && <a href={path('deals')}>All deals</a>}
+    <h1>{title}</h1><p>{description}</p>
+  </header>
+  <form class="filter-panel" data-deal-filters role="search" aria-label="Filter deals" action={path(homeRoute)} method="get">
+    <label class="filter-search">Search deals <input type="search" name="q" class="field" placeholder="Search products, offers, sources, or coupons" maxlength="160" /></label>
+    <label>Category
+      <select aria-label="Category" name="category" class="field"><option value="">All categories</option>
+        {Object.entries(categories).map(([key, label]) => <option value={key}>{label}</option>)}
+      </select>
+    </label>
+    <label>Country
+      <select aria-label="Country" name="country" class="field"><option value="">All markets</option>
+        {Object.entries(markets).map(([key, label]) => <option value={key}>{label}</option>)}
+      </select>
+    </label>
+    <label>Price
+      <select aria-label="Price" name="price" class="field"><option value="">Any price</option><option value="free">Free</option><option value="lifetime">Lifetime</option><option value="priced">Published price</option></select>
+    </label>
+    <label>Minimum discount
+      <select aria-label="Minimum discount" name="discount" class="field"><option value="">Any discount</option><option value="25">25% or more</option><option value="50">50% or more</option><option value="75">75% or more</option></select>
+    </label>
+    <label>Sort by
+      <select aria-label="Sort by" name="sort" class="field"><option value="latest">Latest</option><option value="discount">Highest discount</option><option value="expiry">Soonest expiry</option></select>
+    </label>
+    {currencies.length > 0 && <div class="filter-budget">
+      <label>Maximum listed price <input type="number" name="maxPrice" class="field" min="0" max="999999999" step="any" placeholder="No maximum" /></label>
+      <label>Price currency <select aria-label="Price currency" name="currency" class="field">{currencies.map(currency => <option value={currency}>{currency}</option>)}</select></label>
+    </div>}
+    <div class="filter-footer">
+      <label class="saved-filter"><input name="saved" type="checkbox" value="1" /> Saved only</label>
+      <button type="reset" class="button button-quiet">Clear filters</button>
+    </div>
+  </form>
+  <noscript><p class="result-count">Enable JavaScript to search, filter, and save deals. The catalog is available below.</p></noscript>
+  <p class="result-count" data-result-count role="status">{deals.length} {deals.length === 1 ? 'deal' : 'deals'}</p>
+  <p class="empty-state" data-deal-empty hidden={deals.length !== 0}>{deals.length ? 'No deals match these filters.' : 'No verified offers are listed here yet.'}</p>
+  <p class="empty-state" data-deal-error hidden role="alert">The filters could not load. The catalog is still available below.</p>
+  <h2 class="sr-only">Search results</h2>
+  <div class="deal-grid" data-deal-grid>
+    {ordered.map(deal => <DealCard {deal} {now} />)}
+  </div>
+  <script type="application/json" data-deal-data is:inline set:html={JSON.stringify(deals).replaceAll('<', '\\u003c')}></script>
+</div>
+<script>
+  import '../scripts/browse.ts';
+</script>

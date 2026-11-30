@@ -1,0 +1,8 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import DealBrowser from '../../components/DealBrowser.astro';
+import { config, deals } from '../../lib/catalog.ts';
+const title = 'All deals';
+const description = 'Search verified Black Friday, Cyber Monday, and seasonal offers by category, market, price, discount, or deadline.';
+---
+<Shell {title} {description}><DealBrowser {title} {description} deals={deals.filter(deal => deal.season === config.season)} /></Shell>

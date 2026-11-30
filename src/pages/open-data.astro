@@ -1,0 +1,17 @@
+---
+import { Download } from '@lucide/astro';
+import Shell from '../layouts/Shell.astro';
+import { asset, config, deals, repo, sources } from '../lib/catalog.ts';
+const downloads = [
+  ['Deals JSON', 'deals.json'], ['Deals CSV', 'deals.csv'],
+  ['Sources JSON', 'sources.json'], ['Sources CSV', 'sources.csv'],
+  ['Deal JSON Schema', 'deal.schema.json'], ['Source JSON Schema', 'source.schema.json'],
+];
+---
+<Shell title="Open data" description="Download seasonal deals and discovery sources in JSON or CSV, with schemas and documentation.">
+  <div class="wrap page"><header class="page-header"><h1>Open data</h1><p>Download the catalog. This build includes {deals.length} deal records and {sources.length} source entries for reuse.</p></header>
+  <nav class="directory-grid" aria-label="Dataset downloads">
+    {downloads.map(([label, file]) => <a href={asset('data/' + file)} download>{label} <Download size={17} aria-hidden="true" /></a>)}
+  </nav>
+  <div class="prose-panel mt-5"><h2>Dataset format</h2><p>Catalog snapshot <time datetime={config.snapshot}>{config.snapshot}</time>. Prices are recorded in currency minor units. See the <a href={repo + '/blob/main/data/README.md'}>data documentation</a> for fields, status rules, and CLI usage.</p></div></div>
+</Shell>

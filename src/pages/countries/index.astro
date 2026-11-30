@@ -1,0 +1,11 @@
+---
+import { Earth } from '@lucide/astro';
+import Shell from '../../layouts/Shell.astro';
+import { config, deals, markets, path } from '../../lib/catalog.ts';
+---
+<Shell title="Deals by country" description="Find seasonal deals and worldwide offers for your market.">
+  <div class="wrap page"><header class="page-header"><a href={path('deals')}>All deals</a><h1>Deals by country</h1><p>Choose a market for local listings and broadly available offers. Check merchant terms for country eligibility.</p></header>
+  <nav class="directory-grid" aria-label="Country and market listings">
+    {Object.entries(markets).map(([key, label]) => <a href={path('countries/' + key.toLowerCase())}><Earth size={18} aria-hidden="true" /> {label} <span>{deals.filter(deal => deal.season === config.season && deal.markets.includes(key)).length}</span></a>)}
+  </nav></div>
+</Shell>

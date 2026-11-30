@@ -1,0 +1,15 @@
+---
+import { Sparkles, Clock3, Gift, Infinity as InfinityIcon, CalendarDays } from '@lucide/astro';
+import DealCard from './DealCard.astro';
+import type { SearchableDeal } from '../lib/deals.ts';
+interface Props { id: string; title: string; deals: SearchableDeal[]; empty: string; href: string; now: number }
+const { id, title, deals, empty, href, now } = Astro.props;
+const icons = { featured: Sparkles, recent: CalendarDays, lifetime: InfinityIcon, free: Gift, expiring: Clock3 };
+const Icon = icons[id as keyof typeof icons] ?? Sparkles;
+const liveWindow = id === 'featured' || id === 'expiring';
+---
+<section class="home-section" id={id} aria-labelledby={id + '-heading'} data-live-section={liveWindow ? '' : undefined}>
+  <div class="section-head"><h2 id={id + '-heading'}><Icon size={23} aria-hidden="true" /> {title}</h2><a href={href}>View all</a></div>
+  {deals.length > 0 && <div class="deal-grid">{deals.map(deal => <DealCard {deal} {now} />)}</div>}
+  <p class="empty-state" data-window-empty hidden={deals.length > 0}>{empty}</p>
+</section>

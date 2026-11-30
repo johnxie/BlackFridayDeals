@@ -1,0 +1,32 @@
+---
+import { Link2 } from '@lucide/astro';
+import Shell from '../layouts/Shell.astro';
+import { categories, markets, path, sources } from '../lib/catalog.ts';
+const entries = [...sources].sort((a, b) => a.name.localeCompare(b.name, 'en'));
+const description = 'Browse the public registry of merchants, deal communities, newsletters, and documented feeds by market.';
+---
+<Shell title="Source directory" {description}>
+  <div class="wrap page" data-source-directory>
+    <header class="page-header"><a href={path('open-data')}>Open data</a><h1>Source directory</h1><p>{description} A review date records discovery evidence. Leads still need review.</p></header>
+    <form class="source-control" data-source-form role="search" aria-label="Filter sources">
+      <label>Search sources <input type="search" class="field" name="q" maxlength="160" placeholder="Publisher, category, or market" /></label>
+      <label>Market <select aria-label="Market" name="market" class="field"><option value="">All markets</option>{Object.entries(markets).map(([key,label]) => <option value={key}>{label}</option>)}</select></label>
+      <label class="saved-filter"><input type="checkbox" name="reviewed" /> Reviewed only</label>
+    </form>
+    <p class="result-count" role="status" data-source-count>{entries.length} sources</p>
+    <p class="empty-state" data-source-empty hidden>No sources match these filters.</p>
+    <div class="source-grid">
+      {entries.map(source => <article class="source-card" data-source data-markets={source.markets.join(',')} data-reviewed={source.reviewedOn ?? ''}>
+        <h2><a href={source.url} rel="noopener noreferrer">{source.name} <Link2 size={13} class="inline" aria-hidden="true" /></a></h2>
+        <p>{source.kind} · {source.markets.map(key => markets[key]).join(', ')}</p>
+        <p>{source.categories.map(key => categories[key]).join(', ')}</p>
+        <p>{source.reviewedOn ? `Reviewed ${source.reviewedOn}` : 'Research lead'}</p>
+        {source.channels.some(channel => channel.type !== 'web') && <div class="source-channels">{source.channels.filter(channel => channel.type !== 'web').map(channel => <a href={channel.url} rel="noopener noreferrer">{channel.type}</a>)}</div>}
+      </article>)}
+    </div>
+    <button type="button" class="button button-quiet mt-4" data-source-more hidden>Show more sources</button>
+  </div>
+</Shell>
+<script>
+  import '../scripts/sources.ts';
+</script>

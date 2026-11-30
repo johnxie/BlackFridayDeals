@@ -1,0 +1,84 @@
+---
+import '@fontsource-variable/inter';
+import '../styles/site.css';
+import { Zap, GitFork as Github, Sun, Moon, Plus, Bookmark, Menu } from '@lucide/astro';
+import { asset, path, repo } from '../lib/catalog.ts';
+interface Props { title: string; description: string; noindex?: boolean }
+const { title, description, noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const pageTitle = Astro.url.pathname === path() ? title : title + ' | Deal Index';
+const ogImage = new URL(asset('social.png'), Astro.site);
+const nav = [
+  ['All deals', path('deals')],
+  ['Categories', path('categories')],
+  ['Countries', path('countries')],
+  ['Open data', path('open-data')],
+];
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content="Deal Index. Spend less. Build more." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>
+      try {
+        if (localStorage.getItem('deal-index-theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href={path()} aria-label="Deal Index home">
+          <span class="brand-icon"><Zap size={19} fill="currentColor" aria-hidden="true" /></span>
+          <span>Deal<span class="accent">Index</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          {nav.map(([label, href]) => <a href={href} aria-current={href === Astro.url.pathname ? 'page' : undefined}>{label}</a>)}
+        </nav>
+        <div class="header-actions">
+          <a class="icon-button header-saved" href={path('deals') + '?saved=1'} aria-label="Saved deals" title="Saved deals"><Bookmark size={18} aria-hidden="true" /></a>
+          <button type="button" class="icon-button theme-toggle" data-theme-toggle aria-label="Switch to light theme">
+            <Sun class="show-dark" size={18} aria-hidden="true" /><Moon class="show-light" size={18} aria-hidden="true" />
+          </button>
+          <a class="icon-button header-github" href={repo} aria-label="GitHub repository"><Github size={17} aria-hidden="true" /> GitHub</a>
+          <a class="button button-primary submit-top" href={path('submit')}><Plus size={17} aria-hidden="true" /> Submit deal</a>
+          <details class="mobile-nav">
+            <summary class="icon-button" aria-label="Open navigation"><Menu size={21} aria-hidden="true" /></summary>
+            <nav aria-label="Mobile navigation">
+              {nav.map(([label, href]) => <a href={href} aria-current={href === Astro.url.pathname ? 'page' : undefined}>{label}</a>)}
+              <a href={path('deals') + '?saved=1'}>Saved deals</a><a href={path('submit')}>Submit deal</a><a href={repo}>GitHub</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div><a class="brand" href={path()}><span class="brand-icon"><Zap size={17} fill="currentColor" aria-hidden="true" /></span><span>Deal<span class="accent">Index</span></span></a><p>Community-maintained seasonal deals.</p></div>
+        <nav aria-label="Footer navigation">
+          <a href={path('sources')}>Source directory</a><a href={path('open-data')}>Open data</a>
+          <a href={path('about')}>About</a><a href={repo + '/blob/main/README.md'}>Documentation</a><a href={repo}>GitHub</a>
+        </nav>
+      </div>
+    </footer>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script>
+      import '../scripts/interactions.ts';
+    </script>
+  </body>
+</html>
