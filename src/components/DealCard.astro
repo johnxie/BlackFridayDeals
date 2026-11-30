@@ -2,11 +2,12 @@
 import { BadgeCheck, Bookmark, Share2, Copy, Link2, MapPin, Clock3 } from '@lucide/astro';
 import CategoryIcon from './CategoryIcon.astro';
 import { path } from '../lib/catalog.ts';
-import { availability, formatMoney, isFree, isLifetime, type SearchableDeal } from '../lib/deals.ts';
+import { availability, currentOfferAction, formatMoney, isFree, isLifetime, type SearchableDeal } from '../lib/deals.ts';
 interface Props { deal: SearchableDeal; now: number }
 const { deal, now } = Astro.props;
 const href = path('deals/' + deal.id);
 const state = availability(deal, now);
+const currentAction = currentOfferAction(state);
 const end = deal.endsAt ?? deal.endsOn;
 const price = deal.price;
 const displayEnd = end && new Intl.DateTimeFormat('en', {
@@ -32,7 +33,7 @@ const displayEnd = end && new Intl.DateTimeFormat('en', {
     {isLifetime(deal) && <span class="deal-category">Lifetime</span>}
   </p>}
   {!deal.description && <p class="deal-description">{deal.terms}</p>}
-  {deal.code && <button type="button" class="coupon" data-coupon={deal.code} aria-label={`Copy coupon ${deal.code}`}><code>{deal.code}</code><Copy size={14} aria-hidden="true" /></button>}
+  {deal.code && <button type="button" class="coupon" data-coupon={deal.code} disabled={!currentAction} hidden={!currentAction} aria-label={`Copy coupon ${deal.code}`}><code>{deal.code}</code><Copy size={14} aria-hidden="true" /></button>}
   <dl class="deal-meta">
     <div><dt class="sr-only">Availability</dt><dd><MapPin size={14} aria-hidden="true" /> {deal.marketNames.join(', ')}</dd></div>
     {end && <div><dt class="sr-only">Expiry</dt><dd><Clock3 size={14} aria-hidden="true" /> <time datetime={end}>{displayEnd}</time></dd></div>}
@@ -40,6 +41,6 @@ const displayEnd = end && new Intl.DateTimeFormat('en', {
   </dl>
   <div class="deal-bottom">
     <div class="attribution"><span data-deal-status data-state={state}>{state}</span><span>Source: {deal.sourceName}</span></div>
-    <a class="button button-quiet visit" href={deal.url} rel="noopener noreferrer">Visit deal <Link2 size={14} aria-hidden="true" /></a>
+    <a class="button button-quiet visit" href={deal.url} rel="noopener noreferrer"><span data-visit-label>{currentAction ? 'Visit deal' : 'View merchant page'}</span> <Link2 size={14} aria-hidden="true" /></a>
   </div>
 </article>

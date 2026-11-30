@@ -1,7 +1,7 @@
 ---
 import DealCard from './DealCard.astro';
 import { categories, markets, path } from '../lib/catalog.ts';
-import { defaultFilters, selectDeals, type SearchableDeal } from '../lib/deals.ts';
+import { defaultFilters, selectDeals, serializeDealData, type SearchableDeal } from '../lib/deals.ts';
 interface Props { title: string; description: string; deals: SearchableDeal[]; homeRoute?: string }
 const { title, description, deals, homeRoute = 'deals' } = Astro.props;
 const now = Date.now();
@@ -52,7 +52,7 @@ const currencies = [...new Set(deals.flatMap(deal => deal.price ? [deal.price.cu
   <div class="deal-grid" data-deal-grid>
     {ordered.map(deal => <DealCard {deal} {now} />)}
   </div>
-  <script type="application/json" data-deal-data is:inline set:html={JSON.stringify(deals).replaceAll('<', '\\u003c')}></script>
+  <script type="application/json" data-deal-data is:inline set:html={serializeDealData(deals)}></script>
 </div>
 <script>
   import '../scripts/browse.ts';

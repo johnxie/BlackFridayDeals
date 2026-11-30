@@ -1,7 +1,7 @@
 import { deepEqual, equal } from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { availability, defaultFilters, expiry, isExpiring, isFree, isLifetime, readFilters, selectDeals, writeFilters } from '../src/lib/deals.ts';
+import { availability, currentOfferAction, defaultFilters, expiry, isExpiring, isFree, isLifetime, readFilters, selectDeals, serializeDealData, writeFilters } from '../src/lib/deals.ts';
 
 function json(name) {
   return JSON.parse(readFileSync(new URL(`../data/${name}.json`, import.meta.url), 'utf8'));
@@ -49,6 +49,19 @@ test('expiry sorts scheduled deadlines before expired and unknown deadlines', ()
   equal(results[0].id, 'amazon-singapore-black-friday-2026');
   equal(isExpiring(results[0], now), true);
   equal(availability(results[0], expiry(results[0])), 'Ended');
-  equal(availability({ endsOn: '2026-11-30' }, Date.parse('2026-12-01T11:59:00Z')), 'Within published window');
-  equal(availability({ endsOn: '2026-11-30' }, Date.parse('2026-12-01T12:00:00Z')), 'Ended');
+  equal(availability({ endsOn: '2026-11-30' }, Date.parse('2026-11-30T23:59:59Z')), 'Within published window');
+  equal(availability({ endsOn: '2026-11-30' }, Date.parse('2026-12-01T00:00:00Z')), 'Ended');
+});
+
+test('expired or upcoming offers cannot be presented as redeemable coupons', () => {
+  equal(currentOfferAction(availability({ endsAt: '2026-11-30T10:00:00Z' }, now)), false);
+  equal(currentOfferAction(availability({ startsOn: '2026-12-01' }, now)), false);
+  equal(currentOfferAction(availability({}, now)), true);
+});
+
+test('merchant text cannot terminate the JSON script that powers search', () => {
+  const candidate = [{ ...deals[0], name: 'Literal </script> in a product name' }];
+  const serialized = serializeDealData(candidate);
+  equal(serialized.includes('<'), false);
+  deepEqual(JSON.parse(serialized), candidate);
 });

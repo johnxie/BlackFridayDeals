@@ -5,7 +5,7 @@ import CategoryIcon from '../components/CategoryIcon.astro';
 import DealSection from '../components/DealSection.astro';
 import ShareLinks from '../components/ShareLinks.astro';
 import { config, categories, deals, markets, path, repo, shortcuts, sources } from '../lib/catalog.ts';
-import { availability, defaultFilters, isExpiring, isFree, isLifetime, selectDeals } from '../lib/deals.ts';
+import { availability, defaultFilters, isExpiring, isFree, isLifetime, selectDeals, serializeDealData } from '../lib/deals.ts';
 const now = Date.now();
 const current = deals.filter(deal => deal.season === config.season);
 const recent = selectDeals(current, defaultFilters);
@@ -40,7 +40,7 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
           <p data-search-summary role="status"></p>
           <ul data-search-links aria-label="Matching deals"></ul>
         </div>
-        <script type="application/json" data-global-deals is:inline set:html={JSON.stringify(current).replaceAll('<', '\\u003c')}></script>
+        <script type="application/json" data-global-deals is:inline set:html={serializeDealData(current)}></script>
         </div>
         <a href={repo} class="github-note"><Github size={17} aria-hidden="true" /> Open source and community maintained</a>
       </div>
@@ -57,7 +57,10 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
   </section>
   <div class="wrap">
     <dl class="stats" aria-label="Catalog statistics">
-      {stats.map(({ value, label, Icon, active }) => <div class="stat"><span class="stat-icon"><Icon size={20} aria-hidden="true" /></span><div><dt>{label}</dt><dd data-active-total={active ? '' : undefined}>{value.toLocaleString('en')}</dd></div></div>)}
+      {stats.map(({ value, label, Icon, active }) => <div class="stat">
+        <dt><span class="stat-icon" aria-hidden="true"><Icon size={20} /></span>{label}</dt>
+        <dd data-active-total={active ? '' : undefined}>{value.toLocaleString('en')}</dd>
+      </div>)}
     </dl>
     <section class="category-section" id="categories" aria-labelledby="category-title">
       <div class="section-head"><h2 id="category-title">Explore categories</h2><a href={path('categories')}>All categories</a></div>

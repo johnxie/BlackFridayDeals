@@ -105,11 +105,12 @@ button:disabled { cursor: not-allowed; opacity: .6; }
 .watch-foot { color: var(--muted); }
 .watch-foot { display: flex; align-items: center; gap: .42rem; border-top: 1px solid var(--muted-border); padding: .75rem 0 .08rem; font-size: .77rem; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); border-radius: 13px; margin-top: 1.5rem; background: var(--surface); }
-.stat { padding: 1rem 1.16rem; display: flex; align-items: center; gap: .75rem; }
+.stat { --stat-pad: 1.16rem; --stat-gap: .75rem; position: relative; align-content: center; padding: 1rem var(--stat-pad); padding-inline-start: calc(var(--stat-pad) + 40px + var(--stat-gap)); }
 .stat + .stat { border-left: 1px solid var(--border); }
 .stat dt { color: var(--muted); font-size: .81rem; }
 .stat dd { font-size: 1.65rem; font-weight: 760; letter-spacing: -.05em; line-height: 1.15; }
 .stat-icon, .product-icon { width: 40px; height: 40px; flex: none; border-radius: 10px; display: grid; place-items: center; color: var(--accent); background: var(--accent-soft); }
+.stat-icon { position: absolute; inset-inline-start: var(--stat-pad); top: 50%; transform: translateY(-50%); }
 .product-icon[data-category="gaming"] { color: #a293f4; background: #8976dc24; }
 .product-icon[data-category="developer-tools"] { color: #63b2fa; background: #449ee524; }
 .product-icon[data-category="domains-ssl"] { color: #4ecfb5; background: #36b29d24; }
@@ -223,5 +224,5 @@ input[type="checkbox"] { appearance: auto; accent-color: #facc15; width: 1rem; h
   .community { flex-wrap: wrap; }
   .community .button { margin-left: 0; }
   .watch { padding: .8rem; }
-  .stat { padding: .75rem .6rem; gap: .4rem; }
+  .stat { --stat-pad: .6rem; --stat-gap: .4rem; padding-block: .75rem; }
 }
