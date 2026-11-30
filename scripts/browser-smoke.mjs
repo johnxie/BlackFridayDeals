@@ -128,6 +128,11 @@ try {
   await page.getByRole('button', { name: 'Clear filters' }).click();
   await screenshot(page, 'deals-desktop.png', { fullPage: true });
   await page.getByRole('button', { name: 'Switch to light theme' }).click();
+  const card = page.locator('[data-deal-card]:not([hidden])').first();
+  const transitionProperties = await card.evaluate(element => [element, element.querySelector('h3 a')]
+    .flatMap(node => getComputedStyle(node).transitionProperty.split(',').map(value => value.trim())));
+  assert.ok(!transitionProperties.some(property => ['all', 'color', 'background-color'].includes(property)),
+    'Deal text and background must switch together without low-contrast intermediate colors');
   await page.reload();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
 

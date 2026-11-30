@@ -2,15 +2,18 @@
 
 Audit date: 2026-11-30 UTC. Baseline main commit: `26addf3`. The release candidate is on `fix/launch-readiness`; GitHub Pages was inspected separately.
 
-## Release decision
+## Release status
 
-**Hold the public launch.** The latest confirmed Pages deployment serves `92f3b7f`. The current homepage responds with HTTP 200, and the year archive and 2026 landing page return HTTP 404 on the public site. The discovery update and these QA fixes need a fresh deployment and post-deploy verification. [Deployed revision](https://github.com/vidhyav656/BlackFridayDeals/deployments) · [Skipped deployment from main](https://github.com/vidhyav656/BlackFridayDeals/actions/runs/46443341797)
+The audit found that Pages was serving an older revision and both season routes returned HTTP 404. The Pages deployment from `454cb4c` resolved the mismatch. Post-deploy checks passed for the 2026 page, canonical URL, sitemap, catalog download, custom 404, and browser smoke suite. All three contribution forms opened with their expected required fields. [Pages deployment](https://github.com/vidhyav656/BlackFridayDeals/actions/runs/46449811931)
+
+The hosted collector succeeded, uploaded source diagnostics, and found zero offer or availability changes. The post-deploy accessibility scan then found a brief drop in deal-title contrast while switching to the light theme. The follow-up fix switches the text and background colors together. Review the remaining launch checks below. [Hosted collection run](https://github.com/vidhyav656/BlackFridayDeals/actions/runs/46449944443)
 
 ## High-priority findings
 
 | Finding | Disposition |
 | --- | --- |
-| Pages serves a revision older than the discovery update | Open. A maintainer needs to release the reviewed candidate and rerun checks against Pages. |
+| Pages serves a revision older than the discovery update | Resolved by the verified Pages deployment. |
+| Deal titles briefly lose contrast while switching to the light theme | Color transitions removed. A browser regression check guards against separate text and background transitions. |
 | Homepage statistics trigger serious description-list accessibility violations | Fixed in the candidate by keeping each statistic's term and value in a valid description-list group. |
 | Date-only offers remained active for 12 hours past the CSV and collector cutoff | Fixed. The website now applies the documented UTC day boundary. Ended and upcoming listings retain merchant evidence and stop presenting a redeemable coupon action. |
 | Namecheap's `.ai` deal omitted the minimum term | Fixed. The record identifies the annual USD rate and the two-year minimum. [Merchant terms](https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/) |
@@ -46,9 +49,8 @@ The candidate passed 11 Node tests and 19 Python tests. The build checked 93 HTM
 
 ## Maintainer sign-off
 
-- [ ] Review and land the QA changes on `main`. Run **Deploy to GitHub Pages** from the current `main` commit. Verify the deployment environment records that commit. [Deployment guide](docs/deployment.md)
-- [ ] Run the browser smoke suite with `SITE_TEST_URL=https://vidhyav656.github.io/BlackFridayDeals/`. Confirm the 2026 season page responds with HTTP 200, is in the sitemap, and uses the correct canonical URL. Check a download and the custom 404.
-- [ ] Confirm at least one **Collect deals for review** run on GitHub-hosted runners and inspect source diagnostics and any proposed diff. Keep publication permissions explicit for each adapter.
+- [x] Land and deploy the original QA fixes. Verify the deployment commit, 2026 season page, sitemap, canonical URL, deal download, custom 404, and browser smoke suite. [Deployment guide](docs/deployment.md)
+- [x] Confirm a successful **Collect deals for review** run on GitHub-hosted runners and verify the source diagnostics artifact. Keep publication permissions explicit for each adapter.
 - [ ] Recheck the HOL code and priority merchant listings whose public checks were blocked or inconclusive. Review the relevant markets and signed-out eligibility shortly before promotion. If a merchant cannot substantiate a claim, clarify or withhold that claim.
 - [ ] Sign off on the data reuse terms and proposed hosting use for this public editorial directory. Review the GitHub Pages limits before adding checkout, affiliate features, or other transaction-facing functionality. [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
 - [ ] Open the three issue forms with a normal contributor account. Verify required fields and the review route. Confirm the README preview and repository social preview after the release.
