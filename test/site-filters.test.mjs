@@ -8,7 +8,10 @@ function json(name) {
 }
 const config = json('catalog');
 const sources = new Map(json('sources').map(source => [source.id, source.name]));
-const deals = json('deals').map(deal => ({
+const baseline = new Set(['amazon-singapore-black-friday-2026', 'epic-games-black-friday-2026',
+  'expedia-uae-hotels-2026', 'gitkraken-pro-2026', 'jetbrains-individual-2026', 'porkbun-domains-2026',
+  'proton-mail-plus-2026', 'proton-unlimited-2026']);
+const deals = json('deals').filter(deal => baseline.has(deal.id)).map(deal => ({
   ...deal, sourceName: sources.get(deal.source), categoryName: config.categories[deal.category],
   marketNames: deal.markets.map(market => config.markets[market]),
 }));

@@ -1,0 +1,21 @@
+[
+  {
+    "source": "actually-useful-deals",
+    "adapter": "aud-api",
+    "endpoint": "https://www.actuallyusefuldeals.com/wp-json/aud/v1/deals?limit=20",
+    "robots": {
+      "url": "https://www.actuallyusefuldeals.com/robots.txt",
+      "httpStatus": 200,
+      "checkedAt": "2026-11-30T13:50:38.726511+00:00",
+      "status": "accessible",
+      "allowed": true,
+      "delaySeconds": 0.0
+    },
+    "httpStatus": 200,
+    "checkedAt": "2026-11-30T13:50:40.483616+00:00",
+    "cacheHit": true,
+    "status": "ok",
+    "leads": 20,
+    "deals": 0
+  }
+]

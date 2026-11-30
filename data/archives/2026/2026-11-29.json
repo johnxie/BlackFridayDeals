@@ -1,0 +1,184 @@
+{
+  "asOf": "2026-11-29T06:30:00Z",
+  "deals": [
+    {
+      "id": "amazon-singapore-black-friday-2026",
+      "source": "amazon-singapore",
+      "name": "Amazon Singapore Black Friday Sale",
+      "category": "ecommerce",
+      "markets": [
+        "SG"
+      ],
+      "event": "black-friday",
+      "offer": "Up to 40% off selected products",
+      "terms": "Singapore storefront. Product selection and stock vary across the sale.",
+      "startsOn": "2026-11-19",
+      "endsAt": "2026-11-30T15:59:00Z",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://www.aboutamazon.sg/news/retail/the-amazon-black-friday-sale-is-here-up-to-40-off-hundreds-of-thousands-of-deals",
+      "discountPercent": 40,
+      "discountKind": "up-to",
+      "availability": "active-window"
+    },
+    {
+      "id": "epic-games-black-friday-2026",
+      "source": "epic-games-store",
+      "name": "Epic Games Store Black Friday Sale",
+      "category": "gaming",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "Discounts on selected PC games",
+      "terms": "Titles and prices may vary by store region.",
+      "startsAt": "2026-11-17T16:00:00Z",
+      "endsAt": "2026-12-01T15:00:00Z",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026",
+      "featured": true,
+      "availability": "active-window"
+    },
+    {
+      "id": "expedia-uae-hotels-2026",
+      "source": "expedia-uae",
+      "name": "Expedia UAE Black Friday hotel sale",
+      "category": "travel",
+      "markets": [
+        "AE"
+      ],
+      "event": "black-friday",
+      "offer": "Up to 50% off select hotels",
+      "terms": "Book by 11:59 p.m. in the property's local time. Eligible stays run through December 30, 2027. Availability and member pricing vary.",
+      "endsOn": "2026-12-03",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://www.expedia.ae/blackfriday",
+      "discountPercent": 50,
+      "discountKind": "up-to",
+      "availability": "active-window"
+    },
+    {
+      "id": "gitkraken-pro-2026",
+      "source": "gitkraken",
+      "name": "GitKraken Pro",
+      "category": "developer-tools",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "60% off Pro",
+      "terms": "Offer advertised for the Pro plan.",
+      "endsOn": "2026-11-27",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://www.gitkraken.com/black-friday-2026",
+      "discountPercent": 60,
+      "availability": "expired"
+    },
+    {
+      "id": "jetbrains-individual-2026",
+      "source": "jetbrains",
+      "name": "JetBrains individual subscriptions",
+      "category": "developer-tools",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "40% off eligible new subscriptions or upgrades",
+      "code": "BF2026",
+      "terms": "Individual plans only. Regular renewals are excluded. See the merchant for multi-year options.",
+      "startsOn": "2026-11-25",
+      "endsOn": "2026-12-02",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/",
+      "discountPercent": 40,
+      "featured": true,
+      "availability": "active-window"
+    },
+    {
+      "id": "porkbun-domains-2026",
+      "source": "porkbun",
+      "name": "Porkbun domain sale",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "Promotional pricing on selected domain extensions",
+      "terms": "Check each extension for registration and renewal pricing.",
+      "endsAt": "2026-12-04T23:59:00Z",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://porkbun.com/event/blackfriday/",
+      "featured": true,
+      "availability": "active-window"
+    },
+    {
+      "id": "proton-mail-plus-2026",
+      "source": "proton",
+      "name": "Proton Mail Plus annual plan",
+      "category": "software-productivity",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "50% off the first 12 months",
+      "terms": "The US-dollar page shows $29.88 billed for the first year and $47.88 for annual renewal. Check local pricing and eligibility.",
+      "price": {
+        "currency": "USD",
+        "amountMinor": 2988,
+        "period": "year",
+        "renewalMinor": 4788
+      },
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://proton.me/black-friday",
+      "discountPercent": 50,
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "proton-unlimited-2026",
+      "source": "proton",
+      "name": "Proton Unlimited annual plan",
+      "category": "cybersecurity",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "50% off the first 12 months",
+      "terms": "The US-dollar page shows $77.88 billed for the first year and $119.88 for annual renewal. Check local pricing and eligibility.",
+      "price": {
+        "currency": "USD",
+        "amountMinor": 7788,
+        "period": "year",
+        "renewalMinor": 11988
+      },
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://proton.me/black-friday",
+      "discountPercent": 50,
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "hol-guard-2026",
+      "source": "hol",
+      "name": "HOL Guard",
+      "category": "cybersecurity",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "30% off with code PROTECT-YOUR-AGENT",
+      "terms": "Free to start. Code applies at signup. No end date is published for this code.",
+      "code": "PROTECT-YOUR-AGENT",
+      "verifiedOn": "2026-11-29",
+      "url": "https://hol.org/guard",
+      "discountPercent": 30,
+      "availability": "end-unconfirmed"
+    }
+  ]
+}

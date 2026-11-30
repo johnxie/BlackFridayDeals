@@ -1,0 +1,24 @@
+[
+  {
+    "id": "best-buy-canada-cyber-monday-2026",
+    "source": "best-buy-canada",
+    "name": "Best Buy Canada Cyber Monday sale",
+    "category": "hardware",
+    "markets": [
+      "CA"
+    ],
+    "season": 2026,
+    "event": "cyber-monday",
+    "offer": "Cyber Monday discounts on select products",
+    "terms": "Canadian listings cover tech, appliances, and gaming while quantities last. Individual items can have different deadlines.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://www.bestbuy.ca/en-ca/collection/cyber-monday/414522",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://www.bestbuy.ca/en-ca/collection/cyber-monday/414522"
+    },
+    "startsOn": "2026-11-30",
+    "endsOn": "2026-12-03"
+  }
+]

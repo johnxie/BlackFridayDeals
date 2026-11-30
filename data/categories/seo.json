@@ -1,0 +1,48 @@
+[
+  {
+    "id": "se-visible-annual-2026",
+    "source": "se-visible",
+    "name": "SE Visible annual plans",
+    "category": "seo",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "20% off the first invoice",
+    "terms": "The extra discount applies to first-time buyers of annual Basic, Core, or Agency plans. Regular annual pricing applies from year two.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://visible.seranking.com/black-friday/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://visible.seranking.com/black-friday/"
+    },
+    "discountPercent": 20,
+    "startsOn": "2026-11-17",
+    "endsOn": "2026-12-04"
+  },
+  {
+    "id": "surfer-annual-cyber-week-2026",
+    "source": "surfer",
+    "name": "Surfer annual plans",
+    "category": "seo",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "cyber-monday",
+    "offer": "30% off the first year",
+    "terms": "Eligible annual subscriptions include select SEO and AI Search Visibility plans. Monthly billing and standalone add-ons are excluded.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://docs.surferseo.com/fr/articles/12944207-cyber-week-2026",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://docs.surferseo.com/fr/articles/12944207-cyber-week-2026"
+    },
+    "discountPercent": 30,
+    "startsAt": "2026-11-27T14:00:00Z",
+    "endsAt": "2026-12-04T22:59:00Z"
+  }
+]

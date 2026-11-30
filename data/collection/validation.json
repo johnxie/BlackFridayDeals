@@ -1,0 +1,24 @@
+{
+  "asOf": "2026-11-30T13:57:55Z",
+  "sources": {
+    "registryEntries": 506,
+    "researchedEntries": 195,
+    "distinctEvidenceHosts": 191,
+    "confirmed": 101,
+    "reachableUnconfirmed": 26,
+    "unavailable": 68,
+    "robotsBlocked": 0,
+    "termsLinksLocated": 93,
+    "termsUnlocated": 102,
+    "remaining": 311
+  },
+  "deals": {
+    "total": 37,
+    "newActive": 28,
+    "active-window": 33,
+    "expired": 1,
+    "upcoming": 0,
+    "end-unconfirmed": 3
+  },
+  "discoveryLinks": 20
+}

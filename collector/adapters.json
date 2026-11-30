@@ -1,0 +1,7 @@
+[
+  {
+    "source": "actually-useful-deals",
+    "adapter": "aud-api",
+    "endpoint": "https://www.actuallyusefuldeals.com/wp-json/aud/v1/deals?limit=20"
+  }
+]

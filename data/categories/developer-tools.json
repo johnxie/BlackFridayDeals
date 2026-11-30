@@ -1,0 +1,39 @@
+[
+  {
+    "id": "gitkraken-pro-2026",
+    "source": "gitkraken",
+    "name": "GitKraken Pro",
+    "category": "developer-tools",
+    "markets": [
+      "GLOBAL"
+    ],
+    "event": "black-friday",
+    "offer": "60% off Pro",
+    "terms": "Offer advertised for the Pro plan.",
+    "endsOn": "2026-11-27",
+    "season": 2026,
+    "verifiedOn": "2026-11-29",
+    "url": "https://www.gitkraken.com/black-friday-2026",
+    "discountPercent": 60
+  },
+  {
+    "id": "jetbrains-individual-2026",
+    "source": "jetbrains",
+    "name": "JetBrains individual subscriptions",
+    "category": "developer-tools",
+    "markets": [
+      "GLOBAL"
+    ],
+    "event": "black-friday",
+    "offer": "40% off eligible new subscriptions or upgrades",
+    "code": "BF2026",
+    "terms": "Individual plans only. Regular renewals are excluded. See the merchant for multi-year options.",
+    "startsOn": "2026-11-25",
+    "endsOn": "2026-12-02",
+    "season": 2026,
+    "verifiedOn": "2026-11-29",
+    "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/",
+    "discountPercent": 40,
+    "featured": true
+  }
+]

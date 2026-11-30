@@ -138,6 +138,29 @@
         "period"
       ],
       "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "enum": [
+            "manual",
+            "api",
+            "rss",
+            "html"
+          ]
+        },
+        "evidenceUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      },
+      "required": [
+        "method",
+        "evidenceUrl"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [
