@@ -4,9 +4,33 @@
 
 [![Catalog checks](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/catalog.yml/badge.svg?branch=main)](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/catalog.yml) [![Deal collection](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/collect.yml/badge.svg?branch=main)](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/collect.yml) [![GitHub Pages](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/pages.yml)
 
-A community-maintained directory of Black Friday, Cyber Monday and seasonal deals. Browse merchant offers with terms and evidence, or discover local deal communities and software sale sources.
+[![GitHub stars](https://img.shields.io/github/stars/vidhyav656/BlackFridayDeals?style=flat&color=facc15)](https://github.com/vidhyav656/BlackFridayDeals/stargazers) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-[Browse the 2026 season](seasons/2026.md) · [Browse sources by market](SOURCES.md) · [Submit a deal or source](CONTRIBUTING.md) · [Download JSON and CSV](data/README.md)
+## Start here
+
+**Find offers worth checking before you buy.** Deal Index is a community-maintained directory of Black Friday and Cyber Monday deals. Compare AI tools, developer tools, SaaS subscriptions, hosting, and lifetime deals with merchant links, published deadlines, and eligibility by market. Search and save deals in your browser, or download the catalog for your own research.
+
+**[Explore Deal Index website](https://vidhyav656.github.io/BlackFridayDeals/)** · [Browse Black Friday & Cyber Monday 2026](https://vidhyav656.github.io/BlackFridayDeals/black-friday/2026/) · [Download open data](data/README.md)
+
+If the directory helps you find a deal, use the **Star** button at the top of this repository so you can find it again next season.
+
+[![Deal Index website on desktop](docs/screenshots/homepage-desktop.png)](https://vidhyav656.github.io/BlackFridayDeals/)
+
+[Mobile screenshot](docs/screenshots/homepage-mobile.png) · Captured November 30, 2026
+
+## Browse the catalog
+
+**By category** · [AI tool deals](https://vidhyav656.github.io/BlackFridayDeals/categories/ai/) · [Developer tool deals](https://vidhyav656.github.io/BlackFridayDeals/categories/developer-tools/) · [SaaS deals](https://vidhyav656.github.io/BlackFridayDeals/categories/saas/) · [Lifetime deals](https://vidhyav656.github.io/BlackFridayDeals/categories/lifetime-deals/) · [All categories and data](docs/categories.md)
+
+**By market** · [United States](https://vidhyav656.github.io/BlackFridayDeals/countries/us/) · [India](https://vidhyav656.github.io/BlackFridayDeals/countries/in/) · [United Kingdom](https://vidhyav656.github.io/BlackFridayDeals/countries/gb/) · [Canada](https://vidhyav656.github.io/BlackFridayDeals/countries/ca/) · [Australia](https://vidhyav656.github.io/BlackFridayDeals/countries/au/) · [All markets and sources](docs/countries.md)
+
+At the catalog snapshot, **33** of **37** 2026 records were within published windows. The source registry has **506** entries, including **79** with reviewed discovery evidence.
+
+## Contribute
+
+[Submit a deal](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=submission.yml) · [Suggest a source](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=suggest-source.yml) · [Report an expired deal](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=report-expired.yml)
+
+One merchant link with clear terms is enough to get started. For a first pull request, pick a [starter task](CONTRIBUTING.md#good-first-contributions) and follow the contributor guide.
 
 ## 2026 offers within their published windows
 
@@ -58,7 +82,7 @@ Check the merchant page before buying. Global discovery covers broadly relevant 
 
 ## Seasons
 
-- [2026 offers and evidence](seasons/2026.md)
+- [2026 website edition](https://vidhyav656.github.io/BlackFridayDeals/black-friday/2026/) · [2026 GitHub archive](seasons/2026.md)
 
 ## Reuse and contribute
 
@@ -72,3 +96,11 @@ npm run check
 ```
 
 See [contribution guidelines](CONTRIBUTING.md), the [collection system](docs/collection.md), [deployment setup](docs/deployment.md), the [source validation report](data/collection/README.md), and the [implementation roadmap](docs/roadmap.md).
+
+## Community
+
+Thanks to everyone who contributes offers, source research, corrections, and code. See [repository contributors](https://github.com/vidhyav656/BlackFridayDeals/graphs/contributors) and [community submissions](https://github.com/vidhyav656/BlackFridayDeals/issues?q=is%3Aissue).
+
+[![Observed GitHub star history. See the underlying dated observations.](docs/star-history.svg)](docs/star-history.json)
+
+[Share on Bluesky](https://bsky.app/intent/compose?text=Deal%20Index%20%C2%B7%20Black%20Friday%20%26%20Cyber%20Monday%20deals%20https%3A%2F%2Fvidhyav656.github.io%2FBlackFridayDeals%2F) · [Share on X](https://twitter.com/intent/tweet?text=Deal%20Index%20%C2%B7%20Black%20Friday%20%26%20Cyber%20Monday%20deals%20https%3A%2F%2Fvidhyav656.github.io%2FBlackFridayDeals%2F) · [Repository discovery and launch kit](MARKETING.md)

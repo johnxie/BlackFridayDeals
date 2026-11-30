@@ -66,8 +66,9 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/deal-review"
           git rev-parse HEAD > "$RUNNER_TEMP/deal-review/base-commit.txt"
-          git add --intent-to-add -- README.md SOURCES.md data/ seasons/
-          git -c core.quotepath=false diff --binary -- README.md SOURCES.md data/ seasons/ > "$RUNNER_TEMP/deal-review/catalog.patch"
+          files=(README.md SOURCES.md data/ seasons/ docs/categories.md docs/countries.md)
+          git add --intent-to-add -- "${files[@]}"
+          git -c core.quotepath=false diff --binary -- "${files[@]}" > "$RUNNER_TEMP/deal-review/catalog.patch"
           test -s "$RUNNER_TEMP/deal-review/catalog.patch"
 
       - name: Upload catalog patch for manual review

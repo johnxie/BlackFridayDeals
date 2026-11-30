@@ -2,7 +2,23 @@
 
 Search the [season archive](README.md#seasons) and [source directory](SOURCES.md) for the offer or publisher first.
 
-**Share a tip or correction through an issue.** Use the [submission form](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=submission.yml) to share a public evidence link, the applicable market, the terms, and the deadline if known. For a correction, include the existing record ID or URL. Disclose any affiliation and leave out account details or private coupon codes.
+Choose a form to contribute without cloning the repository.
+
+- [Submit a deal](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=submission.yml) with an official merchant URL and the published terms.
+- [Suggest a source](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=suggest-source.yml) with a public publisher page and its markets or topics.
+- [Report an expired or changed deal](https://github.com/vidhyav656/BlackFridayDeals/issues/new?template=report-expired.yml) with the existing record and merchant evidence.
+
+Disclose any affiliation and leave out account details or private coupon codes.
+
+## Good first contributions
+
+See [open good first issues](https://github.com/vidhyav656/BlackFridayDeals/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). If none are open, start with one of these tasks.
+
+- Check one offer against its merchant page and report a changed expiry or eligibility condition.
+- Suggest one relevant source for an [underrepresented market](docs/countries.md) and explain which kinds of deals it publishes.
+- Reproduce a keyboard navigation or mobile layout issue and describe the browser, page, and steps.
+
+People who contribute data, documentation, and code are recognized through [GitHub contributors](https://github.com/vidhyav656/BlackFridayDeals/graphs/contributors) and the issues or pull requests that record their work.
 
 ## Open your first pull request
 

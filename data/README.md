@@ -1,5 +1,7 @@
 # Dataset and CLI
 
+Download machine-readable files from the [website's Open Data page](https://vidhyav656.github.io/BlackFridayDeals/open-data/) or use the versioned files below. Link to a Git commit or dated archive to make an analysis reproducible.
+
 | File | Contents |
 | --- | --- |
 | [sources.json](sources.json) · [sources.csv](sources.csv) | Source registry with categories, market codes, review dates and channel links |
@@ -23,3 +25,5 @@ node scripts/catalog.mjs deals --market SG --season 2026
 ```
 
 The CLI prints JSON. Source market filters match the exact country or region code. Deal market filters include global offers alongside market-specific offers. `--as-of` accepts a UTC timestamp or a date interpreted at midnight UTC. Without it, deal status is calculated at runtime. The Markdown pages use the stored snapshot so builds are reproducible.
+
+Credit Deal Index and retain the original merchant evidence URL when presenting a record. The project repository uses the [MIT license](../LICENSE). Referenced websites and third-party content remain subject to the publisher's terms. The registry records the access and reuse evidence we have for each source.

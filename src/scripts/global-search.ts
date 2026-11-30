@@ -1,4 +1,4 @@
-import { defaultFilters, selectDeals, type SearchableDeal } from '../lib/deals.ts';
+import { availability, defaultFilters, selectDeals, type SearchableDeal } from '../lib/deals.ts';
 
 const root = document.querySelector<HTMLElement>('[data-global-search]');
 if (root) {
@@ -9,6 +9,14 @@ if (root) {
   const links = root.querySelector<HTMLUListElement>('[data-search-links]')!;
   try {
     const deals: SearchableDeal[] = JSON.parse(root.querySelector('[data-global-deals]')?.textContent ?? '');
+    const count = document.querySelector('[data-active-total]');
+    const updateCount = () => {
+      const now = Date.now();
+      if (count) count.textContent = deals.filter(deal => availability(deal, now) === 'Within published window').length.toLocaleString('en');
+    };
+    updateCount();
+    window.addEventListener('pageshow', updateCount);
+    window.addEventListener('focus', updateCount);
     const update = () => {
       const q = field.value.trim();
       suggestions.hidden = q.length < 2;

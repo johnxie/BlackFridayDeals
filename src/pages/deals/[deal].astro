@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import Shell from '../../layouts/Shell.astro';
 import DealCard from '../../components/DealCard.astro';
-import { deals, path, submission } from '../../lib/catalog.ts';
+import { deals, path, reportExpired } from '../../lib/catalog.ts';
 export const getStaticPaths = (() => deals.map(deal => ({ params: { deal: deal.id }, props: { deal } }))) satisfies GetStaticPaths;
 const { deal } = Astro.props;
 ---
@@ -11,7 +11,7 @@ const { deal } = Astro.props;
     <div class="detail-panel">
       <DealCard {deal} now={Date.now()} />
       {deal.description && <section class="prose-panel"><h2>Terms</h2><p>{deal.terms}</p></section>}
-      <section class="prose-panel"><p>Checked on {deal.verifiedOn}. {deal.provenance && <a href={deal.provenance.evidenceUrl}>View publisher evidence</a>} Availability, eligibility and pricing can change. <a href={submission}>Report a correction on GitHub</a>.</p></section>
+      <section class="prose-panel"><p>Checked on {deal.verifiedOn}. {deal.provenance && <a href={deal.provenance.evidenceUrl}>View publisher evidence</a>} Availability, eligibility and pricing can change. <a href={reportExpired}>Report an expired or changed deal</a>.</p></section>
     </div>
   </div>
 </Shell>

@@ -11,12 +11,13 @@ const description = 'Browse the public registry of merchants, deal communities, 
     <form class="source-control" data-source-form role="search" aria-label="Filter sources">
       <label>Search sources <input type="search" class="field" name="q" maxlength="160" placeholder="Publisher, category, or market" /></label>
       <label>Market <select aria-label="Market" name="market" class="field"><option value="">All markets</option>{Object.entries(markets).map(([key,label]) => <option value={key}>{label}</option>)}</select></label>
+      <label>Source category <select name="category" class="field"><option value="">All categories</option>{Object.entries(categories).map(([key,label]) => <option value={key}>{label}</option>)}</select></label>
       <label class="saved-filter"><input type="checkbox" name="reviewed" /> Reviewed only</label>
     </form>
     <p class="result-count" role="status" data-source-count>{entries.length} sources</p>
     <p class="empty-state" data-source-empty hidden>No sources match these filters.</p>
     <div class="source-grid">
-      {entries.map(source => <article class="source-card" data-source data-markets={source.markets.join(',')} data-reviewed={source.reviewedOn ?? ''}>
+      {entries.map(source => <article class="source-card" data-source data-markets={source.markets.join(',')} data-categories={source.categories.join(',')} data-reviewed={source.reviewedOn ?? ''}>
         <h2><a href={source.url} rel="noopener noreferrer">{source.name} <Link2 size={13} class="inline" aria-hidden="true" /></a></h2>
         <p>{source.kind} · {source.markets.map(key => markets[key]).join(', ')}</p>
         <p>{source.categories.map(key => categories[key]).join(', ')}</p>

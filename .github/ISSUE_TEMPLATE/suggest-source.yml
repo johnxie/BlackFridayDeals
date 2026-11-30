@@ -1,0 +1,32 @@
+name: Suggest a deal source
+description: Recommend a publisher, merchant, public feed, or documented API
+title: "[Source]: "
+body:
+  - type: input
+    id: publisher
+    attributes:
+      label: Publisher or merchant
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Public deal page or channel URL
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Deal categories and markets
+      description: Explain what the source covers and why it would help readers.
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Optional API, feed, or reuse documentation
+      description: Link to publicly documented access and reuse terms when available.
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your connection to the publisher

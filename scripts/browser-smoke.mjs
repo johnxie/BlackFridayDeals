@@ -126,7 +126,7 @@ try {
   await page.reload();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
 
-  const expected = ['deals/', 'categories/', 'categories/ai/', 'categories/saas/', 'categories/developer-tools/',
+  const expected = ['deals/', 'black-friday/', `black-friday/${catalog.season}/`, 'categories/', 'categories/ai/', 'categories/saas/', 'categories/developer-tools/',
     'categories/hosting-domains/', 'categories/lifetime-deals/', 'categories/free/', 'categories/gaming/', 'categories/education/',
     'countries/', 'countries/sg/', 'sources/', 'submit/', 'about/', 'open-data/', 'sitemap.xml', 'robots.txt',
     'data/deals.json', 'data/sources.csv', 'data/categories/developer-tools.json',
@@ -134,12 +134,24 @@ try {
     `deals/${couponDeal.id}/`];
   for (const route of expected) assert.equal((await desktop.request.get(url(route))).status(), 200, route);
 
+  await page.goto(url(`black-friday/${catalog.season}/`));
+  assert.match(await page.getByRole('heading', { level: 1 }).innerText(), new RegExp(String(catalog.season)));
+  const share = await page.getByRole('link', { name: 'Share on Bluesky' }).getAttribute('href');
+  assert.match(new URL(share).searchParams.get('text'), new RegExp(`/black-friday/${catalog.season}/`));
+  assert.match(await (await desktop.request.get(url('sitemap.xml'))).text(), new RegExp(`/black-friday/${catalog.season}/`));
+  await page.goto(url('submit/'));
+  const forms = page.getByRole('navigation', { name: 'Contribution forms' });
+  assert.deepEqual(await forms.getByRole('link').evaluateAll(links => links.map(link => new URL(link.href).searchParams.get('template'))),
+    ['submission.yml', 'suggest-source.yml', 'report-expired.yml']);
+
   await page.goto(url('open-data/#catalog-updates'), { waitUntil: 'domcontentloaded' });
   const updates = page.getByRole('region', { name: 'Catalog updates' });
   assert.equal(await updates.locator('time').getAttribute('datetime'), catalog.snapshot);
   assert.equal(await updates.getByRole('img', { name: /workflow status/ }).count(), 3);
   assert.ok((await (await desktop.request.get(url('data/deals.csv'))).text()).split('\n')[0].includes('"statusAtSnapshot"'));
-  await page.goto(url('sources/'));
+  await page.goto(url('sources/?market=DE&category=ecommerce'));
+  assert.equal(await page.getByLabel('Market', { exact: true }).inputValue(), 'DE');
+  assert.equal(await page.getByLabel('Source category').inputValue(), 'ecommerce');
   await page.getByLabel('Reviewed only').check();
   await page.getByLabel('Market', { exact: true }).selectOption('DE');
   await page.getByRole('searchbox', { name: 'Search sources' }).fill('mydealz');

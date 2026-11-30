@@ -9,6 +9,8 @@ export const markets: Record<string, string> = config.markets;
 export const sources = rawSources;
 export const repo = 'https://github.com/vidhyav656/BlackFridayDeals';
 export const submission = repo + '/issues/new?template=submission.yml';
+export const suggestSource = repo + '/issues/new?template=suggest-source.yml';
+export const reportExpired = repo + '/issues/new?template=report-expired.yml';
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const path = (route = '') => base + '/' + route.replace(/^\//, '').replace(/\/$/, '') + (route ? '/' : '');
 export const asset = (name: string) => base + '/' + name;
@@ -21,6 +23,8 @@ export const deals: SearchableDeal[] = (rawDeals as Deal[]).map(deal => ({
   categoryName: categories[deal.category],
   marketNames: deal.markets.map(market => markets[market]),
 }));
+
+export const seasons = [...new Set([config.season, ...deals.map(deal => deal.season)])].sort((a, b) => b - a);
 
 export const shortcuts = [
   { slug: 'ai', label: 'AI Tools', icon: 'ai' },
