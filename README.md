@@ -20,7 +20,7 @@ Snapshot taken 2026-11-29 UTC. Check the merchant page before buying. Global dis
 
 ## Source directory
 
-501 entries across 451 publisher groups and 19 named markets and regions. 71 entries have reviewed evidence. The rest are leads for research and contributions.
+502 entries across 452 publisher groups and 19 named markets and regions. 72 entries have reviewed evidence. The rest are leads for research and contributions.
 
 [Global discovery](SOURCES.md#global) · [United States](SOURCES.md#us) · [India](SOURCES.md#in) · [Canada](SOURCES.md#ca) · [United Kingdom](SOURCES.md#gb) · [Australia](SOURCES.md#au) · [Germany](SOURCES.md#de) · [France](SOURCES.md#fr) · [Spain](SOURCES.md#es) · [European Union](SOURCES.md#eu) · [Brazil](SOURCES.md#br) · [Mexico](SOURCES.md#mx) · [Singapore](SOURCES.md#sg) · [United Arab Emirates](SOURCES.md#ae) · [Netherlands](SOURCES.md#nl) · [Japan](SOURCES.md#jp) · [New Zealand](SOURCES.md#nz) · [South Africa](SOURCES.md#za) · [Austria](SOURCES.md#at) · [Poland](SOURCES.md#pl)
 
