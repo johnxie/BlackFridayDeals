@@ -1,38 +1,38 @@
-name: Deal, source or correction
-description: Share a public offer, propose a source, or correct an existing entry
+name: Submit a deal
+description: Share a public offer backed by a merchant page
+title: "[Deal]: "
 body:
-  - type: dropdown
-    id: submission-type
-    attributes:
-      label: Submission type
-      options:
-        - New deal
-        - New source
-        - Correction
-    validations:
-      required: true
   - type: input
-    id: name
+    id: product
     attributes:
-      label: Name or existing record ID
+      label: Product and plan
     validations:
       required: true
   - type: input
     id: evidence
     attributes:
-      label: Public evidence URL
-      description: Provide the direct merchant or publisher link.
+      label: Official merchant URL
+      description: Paste the public promotion page or merchant documentation.
     validations:
       required: true
   - type: textarea
-    id: details
+    id: offer
     attributes:
-      label: Market, terms and dates
-      description: Include applicable regions, pricing, renewal, eligibility, coupon code and deadline. For a source, include relevant categories and any documented API or feed.
+      label: Offer and eligibility
+      description: Include the published discount or price, markets, eligible customers, and renewal or redemption terms.
     validations:
       required: true
   - type: input
+    id: deadline
+    attributes:
+      label: Deadline and time zone
+      description: Leave blank if the merchant has not published a deadline.
+  - type: input
+    id: coupon
+    attributes:
+      label: Public coupon code
+  - type: input
     id: affiliation
     attributes:
-      label: Affiliation
-      description: Disclose any connection to the merchant or publisher.
+      label: Your connection to the merchant
+      description: Disclose any affiliation. Leave private codes, account details, and referral links out.

@@ -1,0 +1,10 @@
+---
+interface Props { url: string; title: string }
+const { url, title } = Astro.props;
+const message = encodeURIComponent(title + ' ' + url);
+---
+<nav class="flex flex-wrap gap-3" aria-label="Share this page">
+  <a href={'https://bsky.app/intent/compose?text=' + message}>Share on Bluesky</a>
+  <a href={'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title) + '&url=' + encodeURIComponent(url)}>Share on X</a>
+  <a href={'mailto:?subject=' + encodeURIComponent(title) + '&body=' + message}>Share by email</a>
+</nav>

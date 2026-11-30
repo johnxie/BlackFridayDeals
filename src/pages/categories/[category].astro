@@ -2,17 +2,29 @@
 import type { GetStaticPaths } from 'astro';
 import Shell from '../../layouts/Shell.astro';
 import DealBrowser from '../../components/DealBrowser.astro';
-import { categories, config, deals } from '../../lib/catalog.ts';
+import { categories, config, deals, path, sources } from '../../lib/catalog.ts';
+import { categoryGuides } from '../../lib/discovery.ts';
 import { isFree, isLifetime } from '../../lib/deals.ts';
 export const getStaticPaths = (() => [...Object.entries(categories), ['hosting-domains', 'Hosting & Domains']].map(([key, label]) => ({
   params: { category: key }, props: { key, label },
 }))) satisfies GetStaticPaths;
 const { key, label } = Astro.props;
-const title = key === 'free' ? 'Free deals' : key === 'lifetime-deals' ? 'Lifetime deals' : label + ' deals';
-const description = `Browse verified ${title.toLowerCase()} for the ${config.season} Black Friday and Cyber Monday season.`;
+const guide = categoryGuides[key];
+const title = guide?.title ?? label + ' deals';
+const description = `Browse ${title.toLowerCase()} for Black Friday and Cyber Monday ${config.season}. Compare merchant evidence, eligible markets, and published deadlines.`;
 const matches = deals.filter(deal => deal.season === config.season && (
   key === 'free' ? isFree(deal) : key === 'lifetime-deals' ? isLifetime(deal) :
     key === 'hosting-domains' ? ['hosting-cloud', 'domains-ssl'].includes(deal.category) : deal.category === key
 ));
+const registries = sources.filter(source => source.categories.includes(key));
 ---
-<Shell {title} {description} noindex={matches.length === 0}><DealBrowser {title} {description} deals={matches} homeRoute={'categories/' + key} /></Shell>
+<Shell {title} {description} noindex={matches.length === 0}>
+  <DealBrowser {title} {description} deals={matches} homeRoute={'categories/' + key}>
+    <div slot="intro" class="prose-panel mt-5">
+      {guide && <p>{guide.tip}</p>}
+      <p>{matches.length} catalog records in the {config.season} edition.
+      {registries.length > 0 && <><a href={path('sources') + '?category=' + key}>{registries.length} registered sources in this category</a>. </>}
+      <a href={path('black-friday/' + config.season)}>Browse the full {config.season} edition</a>.</p>
+    </div>
+  </DealBrowser>
+</Shell>

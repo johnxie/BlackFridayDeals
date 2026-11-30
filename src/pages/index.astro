@@ -3,6 +3,7 @@ import { Search, GitFork as Github, Activity, Tag, Earth, Database, LayoutGrid, 
 import Shell from '../layouts/Shell.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import DealSection from '../components/DealSection.astro';
+import ShareLinks from '../components/ShareLinks.astro';
 import { config, categories, deals, markets, path, repo, shortcuts, sources } from '../lib/catalog.ts';
 import { availability, defaultFilters, isExpiring, isFree, isLifetime, selectDeals } from '../lib/deals.ts';
 const now = Date.now();
@@ -13,8 +14,8 @@ const featured = withinWindow.filter(deal => deal.featured);
 const featuredDeals = (featured.length ? featured : withinWindow).slice(0, 3);
 const categoriesCount = Object.keys(categories).length;
 const stats = [
-  { value: current.length, label: 'Verified deals', Icon: Tag },
-  { value: sources.length, label: 'Deal sources', Icon: Database },
+  { value: withinWindow.length, label: 'Within published windows', Icon: Tag, active: true },
+  { value: sources.length, label: 'Registered sources', Icon: Database },
   { value: Object.keys(markets).length - 1, label: 'Markets', Icon: Earth },
   { value: categoriesCount, label: 'Categories', Icon: LayoutGrid },
 ];
@@ -25,7 +26,7 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <a class="season-label" href={path('deals')}><Zap size={14} aria-hidden="true" /> BLACK FRIDAY &amp; CYBER MONDAY {config.season}</a>
+        <a class="season-label" href={path('black-friday/' + config.season)}><Zap size={14} aria-hidden="true" /> BLACK FRIDAY &amp; CYBER MONDAY {config.season}</a>
         <h1>Spend less.<br /><span>Build more.</span></h1>
         <p>Verified offers for the tools you use, the things you build, and the way you work.</p>
         <div class="hero-search-box" data-global-search>
@@ -56,7 +57,7 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
   </section>
   <div class="wrap">
     <dl class="stats" aria-label="Catalog statistics">
-      {stats.map(({ value, label, Icon }) => <div class="stat"><span class="stat-icon"><Icon size={20} aria-hidden="true" /></span><div><dt>{label}</dt><dd>{value.toLocaleString('en')}</dd></div></div>)}
+      {stats.map(({ value, label, Icon, active }) => <div class="stat"><span class="stat-icon"><Icon size={20} aria-hidden="true" /></span><div><dt>{label}</dt><dd data-active-total={active ? '' : undefined}>{value.toLocaleString('en')}</dd></div></div>)}
     </dl>
     <section class="category-section" id="categories" aria-labelledby="category-title">
       <div class="section-head"><h2 id="category-title">Explore categories</h2><a href={path('categories')}>All categories</a></div>
@@ -76,6 +77,10 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
       <div><h2>Found a deal worth sharing?</h2><p>Send the merchant link, applicable markets, and any known terms.</p></div>
       <a class="button button-primary" href={path('submit')}>Submit a deal</a>
     </section>
+    <div class="prose-panel mt-5">
+      <p><a href={repo}>Star Deal Index on GitHub</a> if it helps you find offers worth checking.</p>
+      <ShareLinks title="Deal Index · Black Friday & Cyber Monday deals" url={new URL(path(), Astro.site).href} />
+    </div>
   </div>
 </Shell>
 <script>

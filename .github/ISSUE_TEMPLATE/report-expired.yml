@@ -1,0 +1,23 @@
+name: Report an expired or changed deal
+description: Flag a published offer that ended or has different terms
+title: "[Deal update]: "
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Deal Index URL or catalog ID
+    validations:
+      required: true
+  - type: input
+    id: merchant
+    attributes:
+      label: Public merchant evidence URL
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed and where?
+      description: Include the observed terms, market, and time checked. Leave out private checkout details.
+    validations:
+      required: true

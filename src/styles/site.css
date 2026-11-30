@@ -186,7 +186,7 @@ input[type="checkbox"] { appearance: auto; accent-color: #facc15; width: 1rem; h
 .source-channels { display: flex; gap: .65rem; flex-wrap: wrap; color: var(--accent); font-size: .8rem; }
 .source-control { display: flex; flex-wrap: wrap; align-items: end; gap: .7rem; padding: .9rem; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
 .source-control label:first-child { flex: 2 0 min(100%, 220px); }
-.source-control label:nth-child(2) { flex: 1 0 min(100%, 160px); }
+.source-control label:nth-child(2), .source-control label:nth-child(3) { flex: 1 0 min(100%, 160px); }
 .source-control .saved-filter { padding-block: .55rem; }
 .prose-panel { display: grid; gap: .85rem; max-width: 775px; border: 1px solid var(--border); background: var(--surface); border-radius: 12px; padding: 1rem 1.2rem; }
 .prose-panel h2 { font-weight: 750; font-size: 1.24rem; }

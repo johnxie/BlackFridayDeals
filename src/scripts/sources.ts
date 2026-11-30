@@ -8,13 +8,23 @@ if (root) {
   const status = root.querySelector<HTMLElement>('[data-source-count]')!;
   const empty = root.querySelector<HTMLElement>('[data-source-empty]')!;
   let limit = 48;
+  const params = new URLSearchParams(window.location.search);
+  for (const name of ['market', 'category']) {
+    const select = form.elements.namedItem(name);
+    const requested = params.get(name);
+    if (select instanceof HTMLSelectElement && requested && [...select.options].some(option => option.value === requested)) {
+      select.value = requested;
+    }
+  }
   function render() {
     const data = new FormData(form);
     const query = String(data.get('q') ?? '').trim().toLocaleLowerCase('en');
     const market = String(data.get('market') ?? '');
+    const category = String(data.get('category') ?? '');
     let count = 0;
     for (const { card, search } of entries) {
       const matches = (!market || card.dataset.markets?.split(',').includes(market)) &&
+        (!category || card.dataset.categories?.split(',').includes(category)) &&
         (!data.has('reviewed') || Boolean(card.dataset.reviewed)) && search.includes(query);
       if (matches) count++;
       card.hidden = !matches || count > limit;

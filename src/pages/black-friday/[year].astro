@@ -1,0 +1,32 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Shell from '../../layouts/Shell.astro';
+import DealBrowser from '../../components/DealBrowser.astro';
+import ShareLinks from '../../components/ShareLinks.astro';
+import { config, deals, path, repo, seasons } from '../../lib/catalog.ts';
+import { saleDates } from '../../lib/discovery.ts';
+import { availability } from '../../lib/deals.ts';
+
+export const getStaticPaths = (() => seasons.map(year => ({ params: { year: String(year) }, props: { year } }))) satisfies GetStaticPaths;
+const { year } = Astro.props;
+const route = 'black-friday/' + year;
+const offers = deals.filter(deal => deal.season === year);
+const title = `Black Friday & Cyber Monday Deals ${year}`;
+const description = year === config.season
+  ? `Browse ${year} Black Friday and Cyber Monday offers for AI tools, developer products, SaaS, and more. Compare merchant terms, markets, and deadlines.`
+  : `Browse the ${year} Black Friday and Cyber Monday archive for past offers, merchant evidence, and published terms.`;
+const { friday, monday } = saleDates(year);
+const dateLabel = new Intl.DateTimeFormat('en', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+const now = Date.now();
+const withinWindow = offers.filter(deal => availability(deal, now) === 'Within published window').length;
+---
+<Shell {title} {description} noindex={offers.length === 0}>
+  <DealBrowser {title} {description} deals={offers} homeRoute={route}>
+    <div slot="intro" class="prose-panel mt-5">
+      <p>Black Friday <time datetime={friday.toISOString().slice(0, 10)}>{dateLabel.format(friday)}</time> · Cyber Monday <time datetime={monday.toISOString().slice(0, 10)}>{dateLabel.format(monday)}</time>. Merchants set their own sale dates.</p>
+      <p><strong>{offers.length}</strong> catalog records for this season. <strong>{withinWindow}</strong> within published windows at build time. Ended offers are kept for reference.</p>
+      <p><a href={path('black-friday')}>All seasons</a> · <a href={repo + '/blob/main/seasons/' + year + '.md'}>GitHub season archive</a> · <a href={path('open-data')}>Download the catalog</a></p>
+      <ShareLinks title={title} url={new URL(path(route), Astro.site).href} />
+    </div>
+  </DealBrowser>
+</Shell>

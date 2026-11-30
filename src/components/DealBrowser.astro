@@ -13,6 +13,7 @@ const currencies = [...new Set(deals.flatMap(deal => deal.price ? [deal.price.cu
     {homeRoute !== 'deals' && <a href={path('deals')}>All deals</a>}
     <h1>{title}</h1><p>{description}</p>
   </header>
+  <slot name="intro" />
   <form class="filter-panel" data-deal-filters role="search" aria-label="Filter deals" action={path(homeRoute)} method="get">
     <label class="filter-search">Search deals <input type="search" name="q" class="field" placeholder="Search products, offers, sources, or coupons" maxlength="160" /></label>
     <label>Category
