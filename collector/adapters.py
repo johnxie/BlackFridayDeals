@@ -40,7 +40,7 @@ def links_only(values, source: dict, endpoint: str) -> Result:
 
 def aud_api(body: str, source: dict, endpoint: str, _: str) -> Result:
     payload = json.loads(body)
-    rows = payload if isinstance(payload, list) else payload.get("deals", payload.get("items", payload.get("results")))
+    rows = payload.get("deals", payload.get("items", payload.get("results"))) if isinstance(payload, dict) else payload
     if not isinstance(rows, list):
         raise ValueError("Deals API response does not contain an array")
     if any(not isinstance(row, dict) for row in rows):

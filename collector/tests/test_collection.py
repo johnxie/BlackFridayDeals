@@ -23,6 +23,15 @@ DEAL = {"id": "example-2026", "source": "shop", "name": "Example game", "url": S
 
 
 class NetworkTests(unittest.TestCase):
+    def test_robots_delay_applies_to_first_endpoint_request_and_later_retries(self):
+        ticks = [0]
+        waiting = Mock(side_effect=lambda seconds: ticks.__setitem__(0, ticks[0] + seconds))
+        client = Client(Path("."), network=True, now=lambda: ticks[0], wait=waiting)
+        client._pace(SOURCE_URL, 0)
+        client._pace(SOURCE_URL, 6)
+        client._pace(SOURCE_URL, 3)
+        self.assertEqual([call.args[0] for call in waiting.call_args_list], [6, 6])
+
     def test_retry_after_is_respected_and_not_bypassed(self):
         with TemporaryDirectory() as cache:
             waiting = Mock()

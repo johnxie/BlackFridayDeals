@@ -2,13 +2,17 @@
 
 # Awesome Black Friday & Cyber Monday Deals
 
+[![Catalog checks](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/catalog.yml/badge.svg?branch=main)](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/catalog.yml) [![Deal collection](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/collect.yml/badge.svg?branch=main)](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/collect.yml) [![GitHub Pages](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/pages.yml)
+
 A community-maintained directory of Black Friday, Cyber Monday and seasonal deals. Browse merchant offers with terms and evidence, or discover local deal communities and software sale sources.
 
 [Browse the 2026 season](seasons/2026.md) · [Browse sources by market](SOURCES.md) · [Submit a deal or source](CONTRIBUTING.md) · [Download JSON and CSV](data/README.md)
 
 ## 2026 offers within their published windows
 
-Snapshot taken 2026-11-30 UTC. Check the merchant page before buying. Global discovery covers broadly relevant listings whose checkout eligibility can vary by country.
+Last successful catalog update at **2026-11-30T13:57:55Z**. [Collection run history](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/collect.yml) includes checks that found no catalog changes.
+
+Check the merchant page before buying. Global discovery covers broadly relevant listings whose checkout eligibility can vary by country.
 
 | Product | Category | Markets | Offer | Terms | Ends | Status | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,12 +62,13 @@ Snapshot taken 2026-11-30 UTC. Check the merchant page before buying. Global dis
 
 ## Reuse and contribute
 
-The [source and offer data](data/) work offline with Node.js 22 or newer.
+Browse the [source and offer data](data/) offline after installing the Node.js dependencies.
 
 ```sh
+npm ci
 npm run deals -- --market US --category developer-tools
 npm run sources -- --market IN --reviewed
 npm run check
 ```
 
-See [contribution guidelines](CONTRIBUTING.md), the [collection system](docs/collection.md), the [source validation report](data/collection/README.md), and the [implementation roadmap](docs/roadmap.md).
+See [contribution guidelines](CONTRIBUTING.md), the [collection system](docs/collection.md), [deployment setup](docs/deployment.md), the [source validation report](data/collection/README.md), and the [implementation roadmap](docs/roadmap.md).

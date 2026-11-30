@@ -85,14 +85,17 @@ class Client:
         self.cache, self.network, self.timeout = cache, network, timeout
         self.min_interval, self.retries, self.max_retry_wait = min_interval, retries, max_retry_wait
         self.now, self.wait = now, wait
-        self.next_request: dict[str, float] = {}
+        self.last_request: dict[str, tuple[float, float]] = {}
         self.lock = threading.Lock()
         self.opener = build_opener(NoRedirect())
 
     def _pace(self, host: str, interval: float) -> None:
         with self.lock:
-            start = max(self.now(), self.next_request.get(host, 0))
-            self.next_request[host] = start + max(self.min_interval, interval)
+            now = self.now()
+            last, previous_interval = self.last_request.get(host, (-math.inf, 0))
+            interval = max(self.min_interval, interval)
+            start = max(now, last + max(previous_interval, interval))
+            self.last_request[host] = (start, interval)
         if start > self.now():
             self.wait(max(0, start - self.now()))
 
@@ -205,16 +208,16 @@ def robots_rule(body: str, url: str) -> tuple[bool, float]:
     return (max(matches)[1] if matches else True, max((group[2] for group in applicable), default=0.0))
 
 
-def robots(client: Client, url: str) -> dict:
+def robots(client: Client, url: str, *, interval: float = 0) -> dict:
     location = origin(url) + "/robots.txt"
     try:
-        result = client.fetch(location, ttl=3600, accept="text/plain")
+        result = client.fetch(location, ttl=3600, accept="text/plain", interval=interval)
         if result.status in {301, 302, 307, 308} and (redirect := result.headers.get("location")):
             target = urljoin(location, redirect)
             from_host = urlsplit(location).hostname.removeprefix("www.")
             to_host = urlsplit(origin(target)).hostname.removeprefix("www.")
             if from_host == to_host and urlsplit(target).path == "/robots.txt" and not urlsplit(target).query:
-                result = client.fetch(target, ttl=3600, accept="text/plain")
+                result = client.fetch(target, ttl=3600, accept="text/plain", interval=interval)
                 location = target
     except (FetchError, ValueError) as error:
         return {"url": location, "status": "unavailable", "detail": str(error), "allowed": False}
