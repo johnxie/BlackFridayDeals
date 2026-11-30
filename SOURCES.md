@@ -2,656 +2,660 @@
 
 # Deal sources by market
 
-Reviewed dates record discovery evidence. Leads need review. API and feed links identify access channels for permission review.
+Reviewed dates record editorial evidence. The [source validation report](data/collection/README.md) records survey results and the [registry](data/sources.json) records terms, robots policies and reuse decisions.
 
 <a name="global"></a>
 
 ## Global discovery
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [1Password](<https://1password.com>) | merchant | Cybersecurity | Lead | — |
-| [9to5Google](<https://9to5google.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [9to5Mac](<https://9to5mac.com>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Abstract API](<https://abstractapi.com>) | merchant | APIs and databases | Lead | — |
-| [Accor](<https://all.accor.com>) | merchant | Travel | Lead | — |
-| [Acorn](<https://flyingmeat.com/acorn>) | indie | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Adidas](<https://adidas.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Adobe](<https://adobe.com>) | merchant | Design and marketing | Lead | — |
-| [Adorama](<https://adorama.com>) | merchant | Photography, video and audio | Lead | — |
-| [Affinity](<https://affinity.studio>) | merchant | Software and productivity | Lead | — |
-| [Agoda](<https://agoda.com>) | merchant | Travel | Lead | — |
-| [Ahrefs](<https://ahrefs.com>) | merchant | SEO tools | Lead | — |
-| [AirAsia](<https://airasia.com>) | merchant | Travel | Lead | — |
-| [Airtable](<https://airtable.com>) | merchant | No-code and low-code | Lead | — |
-| [Akamai Cloud](<https://linode.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [AliExpress](<https://www.aliexpress.com/>) | merchant | E-commerce | Lead | — |
-| [Alston Antony](<https://alstonantony.com/seo-deals/black-friday-deals-2026/>) | aggregator | SEO tools, Design and marketing | 2026-11-29 | — |
-| [AlternativeTo](<https://alternativeto.net>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Android Authority](<https://www.androidauthority.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Any.do](<https://any.do>) | merchant | Software and productivity | Lead | — |
-| [APILayer](<https://apilayer.com>) | merchant | APIs and databases | Lead | — |
-| [AppRaven](<https://appraven.net>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Apps.Deals](<https://blog.apps.deals/websites-to-find-black-friday-deals-on-mac-apps>) | aggregator | Mac, Windows, Linux and mobile apps | 2026-11-29 | — |
-| [AppSliced](<https://appsliced.co>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | — |
-| [AppSumo](<https://appsumo.com/collections/black-friday/>) | merchant | Lifetime deals, SaaS and micro SaaS, AI tools and subscriptions | 2026-11-29 | — |
-| [Ars Technica](<https://arstechnica.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Artlist](<https://artlist.io>) | merchant | Photography, video and audio | Lead | — |
-| [Arturia](<https://arturia.com>) | merchant | Photography, video and audio | Lead | — |
-| [ASOS](<https://asos.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Astra](<https://wpastra.com>) | merchant | WordPress and plugins | Lead | — |
-| [Awesome BFCM 2026](<https://github.com/thuongtin/awesome-bfcm-2026>) | github | Electronics and hardware, SaaS and micro SaaS, Developer tools | 2026-11-29 | — |
-| [Awesome Black Friday / Cyber Monday](<https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday>) | github | Developer tools, SaaS and micro SaaS | 2026-11-29 | — |
-| [Awesome Black Friday for Developers](<https://github.com/tushargugnani/awesome-black-friday-for-developers>) | github | Developer tools, UI kits and templates, Courses, books and certifications | 2026-11-29 | — |
-| [AWS Free Tier](<https://aws.amazon.com/free>) | merchant | Free products and services | Lead | — |
-| [B&H Photo](<https://bhphotovideo.com>) | merchant | Photography, video and audio | Lead | — |
-| [Bitdefender](<https://bitdefender.com>) | merchant | Cybersecurity | Lead | — |
-| [Bitwarden](<https://bitwarden.com>) | merchant | Cybersecurity | Lead | — |
-| [Black Friday Deals for Developers](<https://blackfridaydeals.dev/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [Bluehost](<https://bluehost.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Booking.com](<https://www.booking.com/dealspage.html?campaign_id=black_friday>) | merchant | Travel | 2026-11-29 | — |
-| [Bootstrap Themes](<https://themes.getbootstrap.com>) | merchant | UI kits and templates | Lead | — |
-| [Brevo](<https://brevo.com>) | merchant | Design and marketing | Lead | — |
-| [Browserless](<https://browserless.io>) | merchant | APIs and databases | Lead | — |
-| [Bubble](<https://bubble.io>) | merchant | No-code and low-code | Lead | — |
-| [Buffer](<https://buffer.com>) | merchant | Design and marketing | Lead | — |
-| [BundleHunt](<https://bundlehunt.com>) | merchant | Lifetime deals | Lead | — |
-| [CamelCamelCamel](<https://camelcamelcamel.com/>) | aggregator | E-commerce | Lead | — |
-| [Canva](<https://canva.com>) | merchant | Design and marketing | Lead | — |
-| [Capture One](<https://captureone.com>) | merchant | Photography, video and audio | Lead | — |
-| [Carrd](<https://carrd.co>) | merchant | No-code and low-code | Lead | — |
-| [CheapShark](<https://cheapshark.com>) | aggregator | Gaming | Lead | [api](<https://apidocs.cheapshark.com/>) |
-| [Class Central](<https://www.classcentral.com/report/online-courses-deals-black-friday-cyber-monday/>) | aggregator | Courses, books and certifications | 2026-11-29 | — |
-| [ClickUp](<https://clickup.com>) | merchant | SaaS and micro SaaS | Lead | — |
-| [Cloudways](<https://cloudways.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [CNET](<https://www.cnet.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Code with Mosh](<https://codewithmosh.com>) | merchant | Courses, books and certifications | Lead | — |
-| [Contabo](<https://contabo.com/>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Copy.ai](<https://copy.ai>) | merchant | AI tools and subscriptions | Lead | — |
-| [Corsair](<https://corsair.com>) | merchant | Electronics and hardware | Lead | — |
-| [Coursera](<https://coursera.org>) | merchant | Courses, books and certifications | Lead | — |
-| [Creative Market](<https://creativemarket.com>) | merchant | UI kits and templates | Lead | — |
-| [Creative Tim](<https://creative-tim.com>) | merchant | UI kits and templates | Lead | — |
-| [Ctrl Friday](<https://github.com/greatfrontend/black-friday-cyber-monday-deals>) | github | Developer tools, Courses, books and certifications, UI kits and templates | 2026-11-29 | — |
-| [Cursor](<https://cursor.com>) | merchant | AI tools and subscriptions | Lead | — |
-| [Cut The SaaS](<https://cut-the-saas.com/ai/black-friday-2026-seo-ai-visibility-deals>) | aggregator | AI tools and subscriptions, SaaS and micro SaaS, SEO tools | 2026-11-29 | — |
-| [daisyUI](<https://daisyui.com>) | merchant | UI kits and templates | Lead | — |
-| [Dash](<https://kapeli.com/dash>) | indie | Developer tools | Lead | — |
-| [Dashlane](<https://dashlane.com>) | merchant | Cybersecurity | Lead | — |
-| [DataCamp](<https://www.datacamp.com/>) | merchant | Courses, books and certifications | Lead | — |
-| [DealFuel](<https://dealfuel.com>) | merchant | Lifetime deals | Lead | — |
-| [DealHack](<https://dealhack.com/>) | aggregator | E-commerce | Lead | — |
-| [Dealify](<https://dealify.com/>) | merchant | Lifetime deals, SaaS and micro SaaS | 2026-11-29 | — |
-| [DealMirror](<https://dealmirror.com>) | merchant | Lifetime deals | Lead | — |
-| [Decathlon](<https://decathlon.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Deku Deals](<https://dekudeals.com>) | aggregator | Gaming | Lead | — |
-| [Dell](<https://dell.com/deals>) | merchant | Electronics and hardware | Lead | — |
-| [Dense Discovery](<https://www.densediscovery.com/>) | newsletter | Design and marketing, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Depositphotos](<https://depositphotos.com>) | merchant | Design and marketing | Lead | — |
-| [Descript](<https://descript.com>) | merchant | Photography, video and audio | Lead | — |
-| [DevHunt](<https://devhunt.org/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [DEVONthink](<https://devontechnologies.com>) | indie | Mac, Windows, Linux and mobile apps | Lead | — |
-| [DevUtils](<https://devutils.com>) | indie | Developer tools | Lead | — |
-| [Digital Trends](<https://www.digitaltrends.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [DigitalOcean](<https://digitalocean.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Divi](<https://elegantthemes.com>) | merchant | WordPress and plugins | Lead | — |
-| [DreamHost](<https://dreamhost.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [DxO](<https://dxo.com>) | merchant | Photography, video and audio | Lead | — |
-| [Dynadot](<https://dynadot.com>) | merchant | Domains and SSL | Lead | — |
-| [Educative](<https://educative.io>) | merchant | Courses, books and certifications | Lead | — |
-| [edX](<https://edx.org>) | merchant | Courses, books and certifications | Lead | — |
-| [Elementor](<https://elementor.com>) | merchant | WordPress and plugins | Lead | — |
-| [ElevenLabs](<https://elevenlabs.io>) | merchant | AI tools and subscriptions | Lead | — |
-| [Emirates](<https://emirates.com>) | merchant | Travel | Lead | — |
-| [Engadget](<https://www.engadget.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Envato](<https://elements.envato.com>) | merchant | UI kits and templates | Lead | — |
-| [Epic Games Store](<https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026>) | merchant | Gaming, Free products and services | 2026-11-29 | — |
-| [Epidemic Sound](<https://epidemicsound.com>) | merchant | Photography, video and audio | Lead | — |
-| [ESET](<https://eset.com>) | merchant | Cybersecurity | Lead | — |
-| [ExpressVPN](<https://expressvpn.com>) | merchant | Cybersecurity | Lead | — |
-| [F-Droid](<https://f-droid.org>) | merchant | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Fanatical](<https://www.fanatical.com/en/black-friday>) | merchant | Gaming, Courses, books and certifications | 2026-11-29 | — |
-| [Fathom Analytics](<https://usefathom.com>) | indie | SaaS and micro SaaS | Lead | — |
-| [Figma](<https://figma.com>) | merchant | Design and marketing | Lead | — |
-| [Flathub](<https://flathub.org>) | merchant | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Flowbite](<https://flowbite.com>) | merchant | UI kits and templates | Lead | — |
-| [Framer Marketplace](<https://framer.com/marketplace>) | merchant | UI kits and templates | Lead | — |
-| [Framework](<https://frame.work>) | merchant | Electronics and hardware | Lead | — |
-| [Frase](<https://frase.io>) | merchant | SEO tools | Lead | — |
-| [freeCodeCamp](<https://freecodecamp.org>) | merchant | Free products and services | Lead | — |
-| [Freemius](<https://freemius.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [Frontend Masters](<https://frontendmasters.com>) | merchant | Courses, books and certifications | Lead | — |
-| [GamerPower](<https://gamerpower.com>) | aggregator | Gaming | Lead | [api](<https://www.gamerpower.com/api-read>) |
-| [Gamesplanet](<https://gamesplanet.com>) | merchant | Gaming | Lead | — |
-| [Gamma](<https://gamma.app>) | merchant | AI tools and subscriptions | Lead | — |
-| [Gandi](<https://gandi.net>) | merchant | Domains and SSL | Lead | — |
-| [GeneratePress](<https://generatepress.com>) | merchant | WordPress and plugins | Lead | — |
-| [GetYourGuide](<https://getyourguide.com>) | merchant | Travel | Lead | — |
-| [GG.deals](<https://gg.deals/announcement/ggdeals-is-now-an-installable-app-see-price-drop-alerts-without-opening-the-site/>) | aggregator | Gaming | 2026-11-29 | — |
-| [GitHub Student Developer Pack](<https://education.github.com/pack>) | merchant | Free products and services | Lead | — |
-| [GitKraken](<https://www.gitkraken.com/black-friday-2026>) | merchant | Developer tools | 2026-11-29 | — |
-| [Glide](<https://glideapps.com>) | merchant | No-code and low-code | Lead | — |
-| [GoDaddy](<https://godaddy.com>) | merchant | Domains and SSL | Lead | — |
-| [GOG](<https://gog.com>) | merchant | Gaming | Lead | — |
-| [Goodnotes](<https://goodnotes.com>) | merchant | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Google Cloud Free Program](<https://cloud.google.com/free>) | merchant | Free products and services | Lead | — |
-| [Grammarly](<https://grammarly.com>) | merchant | AI tools and subscriptions | Lead | — |
-| [Gravity Forms](<https://gravityforms.com>) | merchant | WordPress and plugins | Lead | — |
-| [Green Man Gaming](<https://greenmangaming.com>) | merchant | Gaming | Lead | — |
-| [H&M](<https://hm.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Hack The Box](<https://academy.hackthebox.com>) | merchant | Courses, books and certifications | Lead | — |
-| [Hacker Newsletter](<https://hackernewsletter.com/>) | newsletter | Developer tools | Lead | — |
-| [Hetzner](<https://hetzner.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Hilton](<https://hilton.com>) | merchant | Travel | Lead | — |
-| [HOL](<https://hol.org>) | merchant | Cybersecurity | 2026-11-29 | — |
-| [Hostinger](<https://www.hostinger.com/tutorials/what-is-black-friday/>) | merchant | Hosting, VPS and cloud, Domains and SSL | 2026-11-29 | — |
-| [How-To Geek](<https://www.howtogeek.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [HP](<https://hp.com/shop>) | merchant | Electronics and hardware | Lead | — |
-| [Humble Bundle](<https://humblebundle.com>) | merchant | Gaming | Lead | — |
-| [IK Multimedia](<https://ikmultimedia.com>) | merchant | Photography, video and audio | Lead | — |
-| [Indie App Sales](<https://indieappsales.com/blog/black-friday-2026-edition>) | aggregator | Mac, Windows, Linux and mobile apps, Software and productivity | 2026-11-29 | — |
-| [Indie Goodies](<https://indiegoodies.com/blackfriday>) | aggregator | Mac, Windows, Linux and mobile apps, SaaS and micro SaaS | 2026-11-29 | — |
-| [Indie Hackers](<https://www.indiehackers.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [Indie.Deals](<https://indie.deals/black-friday>) | aggregator | Mac, Windows, Linux and mobile apps, SaaS and micro SaaS | 2026-11-29 | — |
-| [Insomnia](<https://insomnia.rest>) | merchant | Developer tools | Lead | — |
-| [IsThereAnyDeal](<https://isthereanydeal.com/feeds/>) | aggregator | Gaming | 2026-11-29 | [feed](<https://isthereanydeal.com/feeds/>), [api](<https://github.com/IsThereAnyDeal/API/blob/master/dist/openapi.yaml>) |
-| [itch.io](<https://itch.io/sales>) | merchant | Gaming | Lead | — |
-| [Jasper](<https://jasper.ai>) | merchant | AI tools and subscriptions | Lead | — |
-| [JetBrains](<https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/>) | merchant | Developer tools | 2026-11-29 | — |
-| [Jotform](<https://jotform.com>) | merchant | No-code and low-code | Lead | — |
-| [Kayak](<https://kayak.com>) | merchant | Travel | Lead | — |
-| [Kinsta](<https://kinsta.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Kit](<https://kit.com>) | merchant | Design and marketing | Lead | — |
-| [Klook](<https://klook.com>) | merchant | Travel | Lead | — |
-| [LabEx deal list](<https://github.com/labex-labs/black-friday-cyber-monday-deals>) | github | Developer tools, Cybersecurity, Courses, books and certifications | 2026-11-29 | — |
-| [Lenovo](<https://lenovo.com/deals>) | merchant | Electronics and hardware | Lead | — |
-| [LG](<https://lg.com>) | merchant | Electronics and hardware | Lead | — |
-| [Linear](<https://linear.app>) | merchant | SaaS and micro SaaS | Lead | — |
-| [Logitech](<https://logitech.com>) | merchant | Electronics and hardware | Lead | — |
-| [Looka](<https://looka.com>) | merchant | AI tools and subscriptions | Lead | — |
-| [LowEndBox](<https://lowendbox.com>) | aggregator | Hosting, VPS and cloud | Lead | — |
-| [LowEndTalk](<https://lowendtalk.com/>) | aggregator | Hosting, VPS and cloud | Lead | — |
-| [LowFruits](<https://lowfruits.io>) | merchant | SEO tools | Lead | — |
-| [Luminar](<https://skylum.com>) | merchant | Photography, video and audio | Lead | — |
-| [MacPaw](<https://macpaw.com>) | merchant | Software and productivity | Lead | — |
-| [MacRumors](<https://www.macrumors.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [MacUpdate](<https://macupdate.com>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Mailchimp](<https://mailchimp.com>) | merchant | Design and marketing | Lead | — |
-| [MailerLite](<https://mailerlite.com>) | merchant | Design and marketing | Lead | — |
-| [Make](<https://make.com>) | merchant | No-code and low-code | Lead | — |
-| [MakeUseOf](<https://www.makeuseof.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Malwarebytes](<https://malwarebytes.com>) | merchant | Cybersecurity | Lead | — |
-| [Mangools](<https://mangools.com>) | merchant | SEO tools | Lead | — |
-| [Manning](<https://manning.com>) | merchant | Courses, books and certifications | Lead | — |
-| [Marriott](<https://marriott.com>) | merchant | Travel | Lead | — |
-| [Mashable](<https://mashable.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Micro Center](<https://microcenter.com>) | merchant | Electronics and hardware | Lead | — |
-| [Microsoft Azure Free Account](<https://azure.microsoft.com/free>) | merchant | Free products and services | Lead | — |
-| [Microsoft Store](<https://microsoft.com/store>) | merchant | Software and productivity | Lead | — |
-| [MightyDeals](<https://mightydeals.com>) | merchant | Lifetime deals | Lead | — |
-| [MIT OpenCourseWare](<https://ocw.mit.edu>) | merchant | Free products and services | Lead | — |
-| [MongoDB](<https://mongodb.com>) | merchant | APIs and databases | Lead | — |
-| [Monoprice](<https://monoprice.com>) | merchant | Electronics and hardware | Lead | — |
-| [Motion Array](<https://motionarray.com>) | merchant | Design and marketing | Lead | — |
-| [MPB](<https://mpb.com>) | aggregator | Photography, video and audio | Lead | — |
-| [mRs Black Friday Deals](<https://github.com/mRs-/Black-Friday-Deals>) | github | Mac, Windows, Linux and mobile apps, Courses, books and certifications | 2026-11-29 | — |
-| [Mullvad](<https://mullvad.net>) | merchant | Cybersecurity | Lead | — |
-| [MusicRadar](<https://www.musicradar.com/news/the-best-black-friday-plugin-deals>) | aggregator | Photography, video and audio, Software and productivity | 2026-11-29 | — |
-| [n8n](<https://n8n.io>) | merchant | No-code and low-code | Lead | — |
-| [Namecheap](<https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/>) | merchant | Domains and SSL, Hosting, VPS and cloud | 2026-11-29 | — |
-| [NameSilo](<https://namesilo.com>) | merchant | Domains and SSL | Lead | — |
-| [Neon](<https://neon.tech>) | merchant | APIs and databases | Lead | — |
-| [Newegg](<https://newegg.com>) | merchant | Electronics and hardware | Lead | — |
-| [Nike](<https://nike.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Nintendo eShop](<https://nintendo.com/store>) | merchant | Gaming | Lead | — |
-| [No Starch Press](<https://nostarch.com>) | merchant | Courses, books and certifications | Lead | — |
-| [NordVPN](<https://nordvpn.com/black-friday/>) | merchant | Cybersecurity | 2026-11-29 | — |
-| [Notion](<https://notion.so>) | merchant | SaaS and micro SaaS | Lead | — |
-| [O'Reilly](<https://oreilly.com>) | merchant | Courses, books and certifications | Lead | — |
-| [Obsidian](<https://obsidian.md>) | indie | Mac, Windows, Linux and mobile apps | Lead | — |
-| [ON1](<https://on1.com>) | merchant | Photography, video and audio | Lead | — |
-| [Oracle Cloud Free Tier](<https://oracle.com/cloud/free>) | merchant | Free products and services | Lead | — |
-| [OVHcloud](<https://ovhcloud.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Pabbly](<https://pabbly.com>) | merchant | No-code and low-code | Lead | — |
-| [Packt](<https://packtpub.com>) | merchant | Courses, books and certifications | Lead | — |
-| [Paddle](<https://paddle.com>) | merchant | SaaS and micro SaaS | Lead | — |
-| [Panic](<https://panic.com>) | indie | Developer tools | Lead | — |
-| [Patagonia](<https://patagonia.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [PCMag](<https://www.pcmag.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [PCWorld](<https://www.pcworld.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Perplexity](<https://perplexity.ai>) | merchant | AI tools and subscriptions | Lead | — |
-| [Pixelmator](<https://pixelmator.com>) | merchant | Mac, Windows, Linux and mobile apps | Lead | — |
-| [Placeit](<https://placeit.net>) | merchant | Design and marketing | Lead | — |
-| [Plausible](<https://plausible.io>) | indie | SaaS and micro SaaS | Lead | — |
-| [PlayStation Store](<https://store.playstation.com>) | merchant | Gaming | Lead | — |
-| [Plugin Boutique](<https://pluginboutique.com>) | merchant | Photography, video and audio | Lead | — |
-| [Pluralsight](<https://pluralsight.com>) | merchant | Courses, books and certifications | Lead | — |
-| [Poe](<https://poe.com>) | merchant | AI tools and subscriptions | Lead | — |
-| [Porkbun](<https://porkbun.com/event/blackfriday/>) | merchant | Domains and SSL | 2026-11-29 | — |
-| [Postman](<https://postman.com>) | merchant | Developer tools | Lead | — |
-| [Powered by Deals](<https://poweredbydeals.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [Product Hunt](<https://www.producthunt.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [Project Gutenberg](<https://gutenberg.org>) | merchant | Free products and services | Lead | — |
-| [Proton](<https://proton.me/black-friday>) | merchant | Cybersecurity, Software and productivity | 2026-11-29 | — |
-| [Proxyman](<https://proxyman.com>) | indie | Developer tools | Lead | — |
-| [Qatar Airways](<https://qatarairways.com>) | merchant | Travel | Lead | — |
-| [r/AppHookup](<https://www.reddit.com/r/AppHookup/>) | reddit | Mac, Windows, Linux and mobile apps | Lead | — |
-| [r/blackfriday](<https://www.reddit.com/r/blackfriday/>) | reddit | E-commerce | Lead | — |
-| [r/deals](<https://www.reddit.com/r/deals/>) | reddit | E-commerce | Lead | — |
-| [r/FreeGameFindings](<https://www.reddit.com/r/FreeGameFindings/>) | reddit | Gaming, Free products and services | Lead | — |
-| [r/GameDeals](<https://www.reddit.com/r/GameDeals/comments/1y18avf/gmg_black_friday_sale_tiny_tinas_wonderlands/>) | reddit | Gaming | 2026-11-29 | [api](<https://support.reddithelp.com/hc/en-us/articles/14945211791892-Developer-Platform-Accessing-Reddit-Data>) |
-| [r/macapps](<https://www.reddit.com/r/macapps/>) | reddit | Mac, Windows, Linux and mobile apps | Lead | — |
-| [r/microsaas](<https://www.reddit.com/r/microsaas/>) | reddit | SaaS and micro SaaS | Lead | — |
-| [r/SaaS](<https://www.reddit.com/r/SaaS/comments/1y56uup/vibe_coded_directory_of_black_friday_deals_for/>) | reddit | SaaS and micro SaaS | 2026-11-29 | — |
-| [r/selfhosted](<https://www.reddit.com/r/selfhosted/>) | reddit | Hosting, VPS and cloud | Lead | — |
-| [r/SideProject](<https://www.reddit.com/r/SideProject/>) | reddit | SaaS and micro SaaS | Lead | — |
-| [r/SteamDeals](<https://www.reddit.com/r/SteamDeals/>) | reddit | Gaming | Lead | — |
-| [r/webdev](<https://www.reddit.com/r/webdev/>) | reddit | Developer tools | Lead | — |
-| [Rank Math](<https://rankmath.com>) | merchant | WordPress and plugins | Lead | — |
-| [RapidAPI](<https://rapidapi.com>) | merchant | APIs and databases | Lead | — |
-| [Rare Big Deal](<https://rarebigdeal.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [Ray](<https://myray.app>) | indie | Developer tools | Lead | — |
-| [Razer](<https://razer.com>) | merchant | Electronics and hardware | Lead | — |
-| [Readdle](<https://readdle.com>) | merchant | Software and productivity | Lead | — |
-| [REI](<https://rei.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Runway](<https://runwayml.com>) | merchant | AI tools and subscriptions | Lead | — |
-| [SaaS Friday Deals](<https://saasfridaydeals.com/about/>) | aggregator | SaaS and micro SaaS, Developer tools | 2026-11-29 | — |
-| [SaaS Group](<https://saas.group/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [SaaS Mantra](<https://saasmantra.com>) | merchant | Lifetime deals | Lead | — |
-| [SaaSPirate](<https://saaspirate.com/>) | aggregator | Lifetime deals, SaaS and micro SaaS | Lead | — |
-| [Samsung](<https://samsung.com>) | merchant | Electronics and hardware | Lead | — |
-| [Scaleway](<https://scaleway.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [ScrapingBee](<https://scrapingbee.com>) | merchant | APIs and databases | Lead | — |
-| [Screaming Frog](<https://screamingfrog.co.uk>) | merchant | SEO tools | Lead | — |
-| [Scrivener](<https://literatureandlatte.com>) | indie | Software and productivity | Lead | — |
-| [SE Ranking](<https://seranking.com>) | merchant | SEO tools | Lead | — |
-| [Semrush](<https://semrush.com>) | merchant | SEO tools | Lead | — |
-| [Sentry](<https://sentry.io>) | merchant | Developer tools | Lead | — |
-| [Sephora](<https://sephora.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Serpstat](<https://serpstat.com>) | merchant | SEO tools | Lead | — |
-| [Setapp](<https://setapp.com>) | merchant | Software and productivity | Lead | — |
-| [Seventh Feed](<https://seventhfeed.com/deals/black-friday>) | aggregator | SEO tools, AI tools and subscriptions, Design and marketing | 2026-11-29 | — |
-| [Shashank's Black Friday Deals 2026](<https://github.com/Shashankt255/black-friday-deals-2026>) | github | AI tools and subscriptions, Gaming, Developer tools | 2026-11-29 | — |
-| [Shortlisted Tools](<https://shortlisted.tools/guides/where-to-submit-your-saas-black-friday-deal>) | aggregator | SaaS and micro SaaS, Developer tools | 2026-11-29 | — |
-| [Singapore Airlines](<https://singaporeair.com>) | merchant | Travel | Lead | — |
-| [Sitebulb](<https://sitebulb.com>) | merchant | SEO tools | Lead | — |
-| [SiteGround](<https://siteground.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Sketch](<https://sketch.com>) | merchant | Design and marketing | Lead | — |
-| [Skillshare](<https://www.skillshare.com/>) | merchant | Courses, books and certifications | Lead | — |
-| [Skyscanner](<https://skyscanner.com>) | merchant | Travel | Lead | — |
-| [Snagit](<https://techsmith.com/snagit>) | merchant | Software and productivity | Lead | — |
-| [Softr](<https://softr.io>) | merchant | No-code and low-code | Lead | — |
-| [Spaceship](<https://spaceship.com>) | merchant | Domains and SSL | Lead | — |
-| [SSL.com](<https://ssl.com>) | merchant | Domains and SSL | Lead | — |
-| [SSLs.com](<https://ssls.com>) | merchant | Domains and SSL | Lead | — |
-| [StackSocial](<https://stacksocial.com>) | merchant | Lifetime deals | Lead | — |
-| [Steam](<https://store.steampowered.com/specials>) | merchant | Gaming | Lead | — |
-| [Sublime Text](<https://sublimetext.com>) | indie | Developer tools | Lead | — |
-| [Supabase](<https://supabase.com>) | merchant | APIs and databases | Lead | — |
-| [Superframeworks](<https://superframeworks.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | — |
-| [SurePrompts](<https://sureprompts.com/blog/black-friday-ai-saas-deals-2026>) | indie | AI tools and subscriptions, SaaS and micro SaaS | 2026-11-29 | — |
-| [Surfer](<https://surferseo.com>) | merchant | SEO tools | Lead | — |
-| [Surfshark](<https://surfshark.com>) | merchant | Cybersecurity | Lead | — |
-| [TablePlus](<https://tableplus.com>) | indie | Developer tools | Lead | — |
-| [Tailwind Plus](<https://tailwindcss.com/plus>) | merchant | UI kits and templates | Lead | — |
-| [Tally](<https://tally.so>) | indie | SaaS and micro SaaS | Lead | — |
-| [TechRadar](<https://www.techradar.com/pro/black-friday/black-friday-web-hosting-deals>) | aggregator | Electronics and hardware, Hosting, VPS and cloud, Cybersecurity | 2026-11-29 | — |
-| [TextExpander](<https://textexpander.com>) | merchant | Software and productivity | Lead | — |
-| [The Verge](<https://www.theverge.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [The WP Weekly](<https://thewpweekly.com/>) | newsletter | WordPress and plugins | Lead | — |
-| [TMetric](<https://tmetric.com>) | merchant | SaaS and micro SaaS | Lead | — |
-| [Todoist](<https://todoist.com>) | merchant | SaaS and micro SaaS | Lead | — |
-| [Tom's Guide](<https://www.tomsguide.com/black-friday-deals-and-sales>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | 2026-11-29 | — |
-| [Tom's Hardware](<https://www.tomshardware.com/live/news/black-friday-2026>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | 2026-11-29 | — |
-| [Topaz Labs](<https://topazlabs.com>) | merchant | Photography, video and audio | Lead | — |
-| [Tower](<https://git-tower.com>) | indie | Developer tools | Lead | — |
-| [Transistor](<https://transistor.fm>) | indie | SaaS and micro SaaS | Lead | — |
-| [TryHackMe](<https://tryhackme.com>) | merchant | Courses, books and certifications | Lead | — |
-| [Turso](<https://turso.tech>) | merchant | APIs and databases | Lead | — |
-| [Udemy](<https://udemy.com>) | merchant | Courses, books and certifications | Lead | — |
-| [UI8](<https://ui8.net>) | merchant | UI kits and templates | Lead | — |
-| [Ulta](<https://ulta.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Uniqlo](<https://uniqlo.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Upstash](<https://upstash.com>) | merchant | APIs and databases | Lead | — |
-| [VEGAS Creative Software](<https://vegascreativesoftware.com>) | merchant | Photography, video and audio | Lead | — |
-| [Verified Black Friday](<https://github.com/thoughtcook/verified-black-friday>) | github | AI tools and subscriptions, Developer tools, SaaS and micro SaaS | 2026-11-29 | — |
-| [Vultr](<https://vultr.com>) | merchant | Hosting, VPS and cloud | Lead | — |
-| [Waves](<https://waves.com>) | merchant | Photography, video and audio | Lead | — |
-| [Web Hosting Talk](<https://www.webhostingtalk.com/>) | aggregator | Hosting, VPS and cloud | Lead | — |
-| [Webflow Templates](<https://webflow.com/templates>) | merchant | UI kits and templates | Lead | — |
-| [Windsurf](<https://windsurf.com>) | merchant | AI tools and subscriptions | Lead | — |
-| [Wirecutter](<https://www.nytimes.com/wirecutter/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Wired](<https://www.wired.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [WooCommerce](<https://woocommerce.com>) | merchant | WordPress and plugins | Lead | — |
-| [Wordfence](<https://wordfence.com>) | merchant | WordPress and plugins | Lead | — |
-| [WP Builds](<https://wpbuilds.com/>) | newsletter | WordPress and plugins | Lead | — |
-| [WP Engine](<https://wpengine.com/blog/2026-black-friday-cyber-monday-deals-get-ready-for-cyber-weekend/>) | merchant | WordPress and plugins, Hosting, VPS and cloud | 2026-11-29 | — |
-| [WP Mayor](<https://wpmayor.com>) | aggregator | WordPress and plugins | Lead | — |
-| [WP Rocket](<https://wp-rocket.me>) | merchant | WordPress and plugins | Lead | — |
-| [WPBeginner](<https://wpbeginner.com>) | aggregator | WordPress and plugins | Lead | — |
-| [wpDataTables](<https://wpdatatables.com/black-friday-deals/>) | merchant | WordPress and plugins | 2026-11-29 | — |
-| [Writesonic](<https://writesonic.com>) | merchant | AI tools and subscriptions | Lead | — |
-| [Xbox Deals](<https://xbox.com/games/all-games>) | merchant | Gaming | Lead | — |
-| [Yoast](<https://yoast.com>) | merchant | WordPress and plugins | Lead | — |
-| [Yubico](<https://yubico.com>) | merchant | Cybersecurity | Lead | — |
-| [Zalando](<https://zalando.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [Zapier](<https://zapier.com>) | merchant | No-code and low-code | Lead | — |
-| [Zara](<https://zara.com>) | merchant | Fashion and lifestyle | Lead | — |
-| [ZDNET](<https://www.zdnet.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
-| [Zero To Mastery](<https://zerotomastery.io>) | merchant | Courses, books and certifications | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [1Password](<https://1password.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [9to5Google](<https://9to5google.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [9to5Mac](<https://9to5mac.com>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Abstract API](<https://abstractapi.com>) | merchant | APIs and databases | Lead | manual | — |
+| [Accor](<https://all.accor.com>) | merchant | Travel | Lead | manual | — |
+| [Acorn](<https://flyingmeat.com/acorn>) | indie | Mac, Windows, Linux and mobile apps | Lead | manual | — |
+| [Adidas](<https://adidas.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Adobe](<https://adobe.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Adorama](<https://adorama.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Affinity](<https://affinity.studio>) | merchant | Software and productivity | Lead | manual | — |
+| [Agoda](<https://agoda.com>) | merchant | Travel | Lead | manual | — |
+| [Ahrefs](<https://ahrefs.com>) | merchant | SEO tools | Lead | manual | — |
+| [AirAsia](<https://airasia.com>) | merchant | Travel | Lead | manual | — |
+| [Airtable](<https://airtable.com>) | merchant | No-code and low-code | Lead | manual | — |
+| [Akamai Cloud](<https://linode.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [AliExpress](<https://www.aliexpress.com/>) | merchant | E-commerce | Lead | manual | — |
+| [Alston Antony](<https://alstonantony.com/seo-deals/black-friday-deals-2026/>) | aggregator | SEO tools, Design and marketing | 2026-11-29 | link-only | — |
+| [AlternativeTo](<https://alternativeto.net>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Android Authority](<https://www.androidauthority.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Any.do](<https://any.do>) | merchant | Software and productivity | Lead | manual | — |
+| [APILayer](<https://apilayer.com>) | merchant | APIs and databases | Lead | manual | — |
+| [AppRaven](<https://appraven.net>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Apps.Deals](<https://blog.apps.deals/websites-to-find-black-friday-deals-on-mac-apps>) | aggregator | Mac, Windows, Linux and mobile apps | 2026-11-29 | link-only | — |
+| [AppSliced](<https://appsliced.co>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [AppSumo](<https://appsumo.com/blackfriday/>) | merchant | Lifetime deals, SaaS and micro SaaS, AI tools and subscriptions | 2026-11-30 | manual | — |
+| [Ars Technica](<https://arstechnica.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Artlist](<https://artlist.io>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Arturia](<https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026>) | merchant | Photography, video and audio | 2026-11-30 | manual | — |
+| [ASOS](<https://asos.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Astra](<https://wpastra.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [Awesome BFCM 2026](<https://github.com/thuongtin/awesome-bfcm-2026>) | github | Electronics and hardware, SaaS and micro SaaS, Developer tools | 2026-11-29 | link-only | — |
+| [Awesome Black Friday / Cyber Monday](<https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday>) | github | Developer tools, SaaS and micro SaaS | 2026-11-29 | link-only | — |
+| [Awesome Black Friday for Developers](<https://github.com/tushargugnani/awesome-black-friday-for-developers>) | github | Developer tools, UI kits and templates, Courses, books and certifications | 2026-11-29 | link-only | — |
+| [AWS Free Tier](<https://aws.amazon.com/free>) | merchant | Free products and services | Lead | manual | — |
+| [B&H Photo](<https://bhphotovideo.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Bitdefender](<https://bitdefender.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [Bitwarden](<https://bitwarden.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [Black Friday Deals for Developers](<https://blackfridaydeals.dev/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [Bluehost](<https://bluehost.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Booking.com](<https://www.booking.com/dealspage.html?campaign_id=black_friday>) | merchant | Travel | 2026-11-29 | manual | — |
+| [Bootstrap Themes](<https://themes.getbootstrap.com>) | merchant | UI kits and templates | Lead | manual | — |
+| [Brevo](<https://brevo.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Browserless](<https://browserless.io>) | merchant | APIs and databases | Lead | manual | — |
+| [Bubble](<https://bubble.io>) | merchant | No-code and low-code | Lead | manual | — |
+| [Buffer](<https://buffer.com>) | merchant | Design and marketing | Lead | manual | — |
+| [BundleHunt](<https://bundlehunt.com>) | merchant | Lifetime deals | Lead | manual | — |
+| [CamelCamelCamel](<https://camelcamelcamel.com/>) | aggregator | E-commerce | Lead | link-only | — |
+| [Canva](<https://canva.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Capture One](<https://captureone.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Carrd](<https://carrd.co>) | merchant | No-code and low-code | Lead | manual | — |
+| [CheapShark](<https://cheapshark.com>) | aggregator | Gaming | Lead | link-only | [api](<https://apidocs.cheapshark.com/>) |
+| [Class Central](<https://www.classcentral.com/report/online-courses-deals-black-friday-cyber-monday/>) | aggregator | Courses, books and certifications | 2026-11-29 | link-only | — |
+| [ClickUp](<https://clickup.com>) | merchant | SaaS and micro SaaS | Lead | manual | — |
+| [Cloudways](<https://cloudways.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [CNET](<https://www.cnet.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Code with Mosh](<https://codewithmosh.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Contabo](<https://contabo.com/>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Copy.ai](<https://copy.ai>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Corsair](<https://corsair.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Coursera](<https://coursera.org>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Creative Market](<https://creativemarket.com>) | merchant | UI kits and templates | Lead | manual | — |
+| [Creative Tim](<https://creative-tim.com>) | merchant | UI kits and templates | Lead | manual | — |
+| [Ctrl Friday](<https://github.com/greatfrontend/black-friday-cyber-monday-deals>) | github | Developer tools, Courses, books and certifications, UI kits and templates | 2026-11-29 | link-only | — |
+| [Cursor](<https://cursor.com>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Cut The SaaS](<https://cut-the-saas.com/ai/black-friday-2026-seo-ai-visibility-deals>) | aggregator | AI tools and subscriptions, SaaS and micro SaaS, SEO tools | 2026-11-29 | link-only | — |
+| [daisyUI](<https://daisyui.com>) | merchant | UI kits and templates | Lead | manual | — |
+| [Dash](<https://kapeli.com/dash>) | indie | Developer tools | Lead | manual | — |
+| [Dashlane](<https://dashlane.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [DataCamp](<https://www.datacamp.com/>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [DealFuel](<https://dealfuel.com>) | merchant | Lifetime deals | Lead | manual | — |
+| [DealHack](<https://dealhack.com/>) | aggregator | E-commerce | Lead | link-only | — |
+| [Dealify](<https://dealify.com/>) | merchant | Lifetime deals, SaaS and micro SaaS | 2026-11-29 | manual | — |
+| [DealMirror](<https://dealmirror.com>) | merchant | Lifetime deals | Lead | manual | — |
+| [Decathlon](<https://decathlon.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Deku Deals](<https://dekudeals.com>) | aggregator | Gaming | Lead | link-only | — |
+| [Dell](<https://dell.com/deals>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Dense Discovery](<https://www.densediscovery.com/>) | newsletter | Design and marketing, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Depositphotos](<https://depositphotos.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Descript](<https://descript.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [DevHunt](<https://devhunt.org/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [DEVONthink](<https://devontechnologies.com>) | indie | Mac, Windows, Linux and mobile apps | Lead | manual | — |
+| [DevUtils](<https://devutils.com>) | indie | Developer tools | Lead | manual | — |
+| [Digital Trends](<https://www.digitaltrends.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [DigitalOcean](<https://digitalocean.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Divi](<https://elegantthemes.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [DreamHost](<https://dreamhost.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [DxO](<https://dxo.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Dynadot](<https://dynadot.com>) | merchant | Domains and SSL | Lead | manual | — |
+| [Educative](<https://educative.io>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [edX](<https://edx.org>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Elementor](<https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/>) | merchant | WordPress and plugins | 2026-11-30 | manual | — |
+| [ElevenLabs](<https://elevenlabs.io/black-friday-promo>) | merchant | AI tools and subscriptions | 2026-11-30 | manual | — |
+| [Emirates](<https://emirates.com>) | merchant | Travel | Lead | manual | — |
+| [Engadget](<https://www.engadget.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Envato](<https://elements.envato.com>) | merchant | UI kits and templates | Lead | manual | — |
+| [Epic Games Store](<https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026>) | merchant | Gaming, Free products and services | 2026-11-29 | manual | — |
+| [Epidemic Sound](<https://epidemicsound.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [ESET](<https://eset.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [ExpressVPN](<https://expressvpn.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [F-Droid](<https://f-droid.org>) | merchant | Mac, Windows, Linux and mobile apps | Lead | manual | — |
+| [Fanatical](<https://www.fanatical.com/en/black-friday>) | merchant | Gaming, Courses, books and certifications | 2026-11-29 | manual | — |
+| [Fathom Analytics](<https://usefathom.com>) | indie | SaaS and micro SaaS | Lead | manual | — |
+| [Figma](<https://figma.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Flathub](<https://flathub.org>) | merchant | Mac, Windows, Linux and mobile apps | Lead | manual | — |
+| [Flowbite](<https://flowbite.com>) | merchant | UI kits and templates | Lead | manual | — |
+| [Framer Marketplace](<https://framer.com/marketplace>) | merchant | UI kits and templates | Lead | manual | — |
+| [Framework](<https://frame.work>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Frase](<https://frase.io>) | merchant | SEO tools | Lead | manual | — |
+| [freeCodeCamp](<https://freecodecamp.org>) | merchant | Free products and services | Lead | manual | — |
+| [Freemius](<https://freemius.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [FreeToGame](<https://www.freetogame.com/>) | aggregator | Gaming, Free products and services | Lead | link-only | [api](<https://www.freetogame.com/api-doc>) |
+| [Frontend Masters](<https://frontendmasters.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [GamerPower](<https://gamerpower.com>) | aggregator | Gaming | Lead | link-only | [api](<https://www.gamerpower.com/api-read>) |
+| [Gamesplanet](<https://gamesplanet.com>) | merchant | Gaming | Lead | manual | — |
+| [Gamma](<https://gamma.app>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Gandi](<https://gandi.net>) | merchant | Domains and SSL | Lead | manual | — |
+| [GeneratePress](<https://generatepress.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [GetYourGuide](<https://getyourguide.com>) | merchant | Travel | Lead | manual | — |
+| [GG.deals](<https://gg.deals/announcement/ggdeals-is-now-an-installable-app-see-price-drop-alerts-without-opening-the-site/>) | aggregator | Gaming | 2026-11-29 | link-only | — |
+| [GitHub Student Developer Pack](<https://education.github.com/pack>) | merchant | Free products and services | Lead | manual | — |
+| [GitKraken](<https://www.gitkraken.com/black-friday-2026>) | merchant | Developer tools | 2026-11-29 | manual | — |
+| [Glide](<https://glideapps.com>) | merchant | No-code and low-code | Lead | manual | — |
+| [GoDaddy](<https://godaddy.com>) | merchant | Domains and SSL | Lead | manual | — |
+| [GOG](<https://gog.com>) | merchant | Gaming | Lead | manual | — |
+| [Goodnotes](<https://goodnotes.com>) | merchant | Mac, Windows, Linux and mobile apps | Lead | manual | — |
+| [Google Cloud Free Program](<https://cloud.google.com/free>) | merchant | Free products and services | Lead | manual | — |
+| [Grammarly](<https://grammarly.com>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Gravity Forms](<https://gravityforms.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [Green Man Gaming](<https://greenmangaming.com>) | merchant | Gaming | Lead | manual | — |
+| [H&M](<https://hm.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Hack The Box](<https://academy.hackthebox.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Hacker Newsletter](<https://hackernewsletter.com/>) | newsletter | Developer tools | Lead | link-only | — |
+| [Hetzner](<https://hetzner.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Hilton](<https://hilton.com>) | merchant | Travel | Lead | manual | — |
+| [HOL](<https://hol.org>) | merchant | Cybersecurity | 2026-11-29 | manual | — |
+| [Hostinger](<https://www.hostinger.com/tutorials/what-is-black-friday/>) | merchant | Hosting, VPS and cloud, Domains and SSL | 2026-11-29 | manual | — |
+| [How-To Geek](<https://www.howtogeek.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [HP](<https://hp.com/shop>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Humble Bundle](<https://humblebundle.com>) | merchant | Gaming | Lead | manual | — |
+| [IK Multimedia](<https://ikmultimedia.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Indie App Sales](<https://indieappsales.com/blog/black-friday-2026-edition>) | aggregator | Mac, Windows, Linux and mobile apps, Software and productivity | 2026-11-29 | link-only | — |
+| [Indie Goodies](<https://indiegoodies.com/blackfriday>) | aggregator | Mac, Windows, Linux and mobile apps, SaaS and micro SaaS | 2026-11-29 | link-only | — |
+| [Indie Hackers](<https://www.indiehackers.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [Indie.Deals](<https://indie.deals/black-friday>) | aggregator | Mac, Windows, Linux and mobile apps, SaaS and micro SaaS | 2026-11-29 | link-only | — |
+| [Insomnia](<https://insomnia.rest>) | merchant | Developer tools | Lead | manual | — |
+| [IsThereAnyDeal](<https://isthereanydeal.com/feeds/>) | aggregator | Gaming | 2026-11-29 | link-only | [feed](<https://isthereanydeal.com/feeds/>), [api](<https://github.com/IsThereAnyDeal/API/blob/master/dist/openapi.yaml>) |
+| [itch.io](<https://itch.io/sales>) | merchant | Gaming | Lead | manual | — |
+| [Jasper](<https://jasper.ai>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [JetBrains](<https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/>) | merchant | Developer tools | 2026-11-29 | manual | — |
+| [Jotform](<https://jotform.com>) | merchant | No-code and low-code | Lead | manual | — |
+| [Kayak](<https://kayak.com>) | merchant | Travel | Lead | manual | — |
+| [Kinsta](<https://kinsta.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Kit](<https://kit.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Klook](<https://klook.com>) | merchant | Travel | Lead | manual | — |
+| [LabEx deal list](<https://github.com/labex-labs/black-friday-cyber-monday-deals>) | github | Developer tools, Cybersecurity, Courses, books and certifications | 2026-11-29 | link-only | — |
+| [Lenovo](<https://lenovo.com/deals>) | merchant | Electronics and hardware | Lead | manual | — |
+| [LG](<https://lg.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Linear](<https://linear.app>) | merchant | SaaS and micro SaaS | Lead | manual | — |
+| [Logitech](<https://logitech.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Looka](<https://looka.com>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [LowEndBox](<https://lowendbox.com>) | aggregator | Hosting, VPS and cloud | Lead | link-only | — |
+| [LowEndTalk](<https://lowendtalk.com/>) | aggregator | Hosting, VPS and cloud | Lead | link-only | — |
+| [LowFruits](<https://lowfruits.io>) | merchant | SEO tools | Lead | manual | — |
+| [Luminar](<https://skylum.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [MacPaw](<https://macpaw.com>) | merchant | Software and productivity | Lead | manual | — |
+| [MacRumors](<https://www.macrumors.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [MacUpdate](<https://macupdate.com>) | aggregator | Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Mailchimp](<https://mailchimp.com>) | merchant | Design and marketing | Lead | manual | — |
+| [MailerLite](<https://mailerlite.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Make](<https://make.com>) | merchant | No-code and low-code | Lead | manual | — |
+| [MakeUseOf](<https://www.makeuseof.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Malwarebytes](<https://malwarebytes.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [Mangools](<https://mangools.com>) | merchant | SEO tools | Lead | manual | — |
+| [Manning](<https://manning.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Marriott](<https://marriott.com>) | merchant | Travel | Lead | manual | — |
+| [Mashable](<https://mashable.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Micro Center](<https://microcenter.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Microsoft Azure Free Account](<https://azure.microsoft.com/free>) | merchant | Free products and services | Lead | manual | — |
+| [Microsoft Store](<https://microsoft.com/store>) | merchant | Software and productivity | Lead | manual | — |
+| [MightyDeals](<https://mightydeals.com>) | merchant | Lifetime deals | Lead | manual | — |
+| [MIT OpenCourseWare](<https://ocw.mit.edu>) | merchant | Free products and services | Lead | manual | — |
+| [MongoDB](<https://mongodb.com>) | merchant | APIs and databases | Lead | manual | — |
+| [Monoprice](<https://monoprice.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Motion Array](<https://motionarray.com>) | merchant | Design and marketing | Lead | manual | — |
+| [MPB](<https://mpb.com>) | aggregator | Photography, video and audio | Lead | link-only | — |
+| [mRs Black Friday Deals](<https://github.com/mRs-/Black-Friday-Deals>) | github | Mac, Windows, Linux and mobile apps, Courses, books and certifications | 2026-11-29 | link-only | — |
+| [Mullvad](<https://mullvad.net>) | merchant | Cybersecurity | Lead | manual | — |
+| [MusicRadar](<https://www.musicradar.com/news/the-best-black-friday-plugin-deals>) | aggregator | Photography, video and audio, Software and productivity | 2026-11-29 | link-only | — |
+| [n8n](<https://n8n.io>) | merchant | No-code and low-code | Lead | manual | — |
+| [Namecheap](<https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/>) | merchant | Domains and SSL, Hosting, VPS and cloud | 2026-11-30 | manual | — |
+| [NameSilo](<https://namesilo.com>) | merchant | Domains and SSL | Lead | manual | — |
+| [Neon](<https://neon.tech>) | merchant | APIs and databases | Lead | manual | — |
+| [Newegg](<https://newegg.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Nike](<https://nike.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Nintendo eShop](<https://nintendo.com/store>) | merchant | Gaming | Lead | manual | — |
+| [No Starch Press](<https://nostarch.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [NordVPN](<https://nordvpn.com/black-friday/>) | merchant | Cybersecurity | 2026-11-30 | manual | — |
+| [Notion](<https://notion.so>) | merchant | SaaS and micro SaaS | Lead | manual | — |
+| [O'Reilly](<https://oreilly.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Obsidian](<https://obsidian.md>) | indie | Mac, Windows, Linux and mobile apps | Lead | manual | — |
+| [ON1](<https://on1.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Oracle Cloud Free Tier](<https://oracle.com/cloud/free>) | merchant | Free products and services | Lead | manual | — |
+| [OVHcloud](<https://ovhcloud.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Pabbly](<https://pabbly.com>) | merchant | No-code and low-code | Lead | manual | — |
+| [Packt](<https://packtpub.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Paddle](<https://paddle.com>) | merchant | SaaS and micro SaaS | Lead | manual | — |
+| [Panic](<https://panic.com>) | indie | Developer tools | Lead | manual | — |
+| [Patagonia](<https://patagonia.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [PCMag](<https://www.pcmag.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [PCWorld](<https://www.pcworld.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Perplexity](<https://perplexity.ai>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Pixelmator](<https://pixelmator.com>) | merchant | Mac, Windows, Linux and mobile apps | Lead | manual | — |
+| [Placeit](<https://placeit.net>) | merchant | Design and marketing | Lead | manual | — |
+| [Plausible](<https://plausible.io>) | indie | SaaS and micro SaaS | Lead | manual | — |
+| [PlayStation Store](<https://store.playstation.com>) | merchant | Gaming | Lead | manual | — |
+| [Plugin Boutique](<https://pluginboutique.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Pluralsight](<https://pluralsight.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Poe](<https://poe.com>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Porkbun](<https://porkbun.com/event/blackfriday/>) | merchant | Domains and SSL | 2026-11-29 | manual | — |
+| [Postman](<https://postman.com>) | merchant | Developer tools | Lead | manual | — |
+| [Powered by Deals](<https://poweredbydeals.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [Product Hunt](<https://www.producthunt.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [Project Gutenberg](<https://gutenberg.org>) | merchant | Free products and services | Lead | manual | — |
+| [Proton](<https://proton.me/black-friday>) | merchant | Cybersecurity, Software and productivity | 2026-11-29 | manual | — |
+| [Proxyman](<https://proxyman.com>) | indie | Developer tools | Lead | manual | — |
+| [Qatar Airways](<https://qatarairways.com>) | merchant | Travel | Lead | manual | — |
+| [r/AppHookup](<https://www.reddit.com/r/AppHookup/>) | reddit | Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [r/blackfriday](<https://www.reddit.com/r/blackfriday/>) | reddit | E-commerce | Lead | link-only | — |
+| [r/deals](<https://www.reddit.com/r/deals/>) | reddit | E-commerce | Lead | link-only | — |
+| [r/FreeGameFindings](<https://www.reddit.com/r/FreeGameFindings/>) | reddit | Gaming, Free products and services | Lead | link-only | — |
+| [r/GameDeals](<https://www.reddit.com/r/GameDeals/comments/1y18avf/gmg_black_friday_sale_tiny_tinas_wonderlands/>) | reddit | Gaming | 2026-11-29 | link-only | [api](<https://support.reddithelp.com/hc/en-us/articles/14945211791892-Developer-Platform-Accessing-Reddit-Data>) |
+| [r/macapps](<https://www.reddit.com/r/macapps/>) | reddit | Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [r/microsaas](<https://www.reddit.com/r/microsaas/>) | reddit | SaaS and micro SaaS | Lead | link-only | — |
+| [r/SaaS](<https://www.reddit.com/r/SaaS/comments/1y56uup/vibe_coded_directory_of_black_friday_deals_for/>) | reddit | SaaS and micro SaaS | 2026-11-29 | link-only | — |
+| [r/selfhosted](<https://www.reddit.com/r/selfhosted/>) | reddit | Hosting, VPS and cloud | Lead | link-only | — |
+| [r/SideProject](<https://www.reddit.com/r/SideProject/>) | reddit | SaaS and micro SaaS | Lead | link-only | — |
+| [r/SteamDeals](<https://www.reddit.com/r/SteamDeals/>) | reddit | Gaming | Lead | link-only | — |
+| [r/webdev](<https://www.reddit.com/r/webdev/>) | reddit | Developer tools | Lead | link-only | — |
+| [Rank Math](<https://rankmath.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [RapidAPI](<https://rapidapi.com>) | merchant | APIs and databases | Lead | manual | — |
+| [Rare Big Deal](<https://rarebigdeal.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [Ray](<https://myray.app>) | indie | Developer tools | Lead | manual | — |
+| [Razer](<https://razer.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Readdle](<https://readdle.com>) | merchant | Software and productivity | Lead | manual | — |
+| [REI](<https://rei.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Runway](<https://runwayml.com>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [SaaS Friday Deals](<https://saasfridaydeals.com/about/>) | aggregator | SaaS and micro SaaS, Developer tools | 2026-11-29 | link-only | — |
+| [SaaS Group](<https://saas.group/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [SaaS Mantra](<https://saasmantra.com>) | merchant | Lifetime deals | Lead | manual | — |
+| [SaaSPirate](<https://saaspirate.com/>) | aggregator | Lifetime deals, SaaS and micro SaaS | Lead | link-only | — |
+| [Samsung](<https://samsung.com>) | merchant | Electronics and hardware | Lead | manual | — |
+| [Scaleway](<https://scaleway.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [ScrapingBee](<https://scrapingbee.com>) | merchant | APIs and databases | Lead | manual | — |
+| [Screaming Frog](<https://screamingfrog.co.uk>) | merchant | SEO tools | Lead | manual | — |
+| [Scrivener](<https://literatureandlatte.com>) | indie | Software and productivity | Lead | manual | — |
+| [SE Ranking](<https://seranking.com>) | merchant | SEO tools | Lead | manual | — |
+| [SE Visible](<https://visible.seranking.com/black-friday/>) | merchant | SEO tools | 2026-11-30 | manual | — |
+| [Semrush](<https://semrush.com>) | merchant | SEO tools | Lead | manual | — |
+| [Sentry](<https://sentry.io>) | merchant | Developer tools | Lead | manual | — |
+| [Sephora](<https://sephora.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Serpstat](<https://serpstat.com>) | merchant | SEO tools | Lead | manual | — |
+| [Setapp](<https://setapp.com>) | merchant | Software and productivity | Lead | manual | — |
+| [Seventh Feed](<https://seventhfeed.com/deals/black-friday>) | aggregator | SEO tools, AI tools and subscriptions, Design and marketing | 2026-11-29 | link-only | — |
+| [Shashank's Black Friday Deals 2026](<https://github.com/Shashankt255/black-friday-deals-2026>) | github | AI tools and subscriptions, Gaming, Developer tools | 2026-11-29 | link-only | — |
+| [Shortlisted Tools](<https://shortlisted.tools/guides/where-to-submit-your-saas-black-friday-deal>) | aggregator | SaaS and micro SaaS, Developer tools | 2026-11-29 | link-only | — |
+| [Singapore Airlines](<https://singaporeair.com>) | merchant | Travel | Lead | manual | — |
+| [Sitebulb](<https://sitebulb.com>) | merchant | SEO tools | Lead | manual | — |
+| [SiteGround](<https://siteground.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Sketch](<https://sketch.com>) | merchant | Design and marketing | Lead | manual | — |
+| [Skillshare](<https://www.skillshare.com/>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Skyscanner](<https://skyscanner.com>) | merchant | Travel | Lead | manual | — |
+| [Snagit](<https://techsmith.com/snagit>) | merchant | Software and productivity | Lead | manual | — |
+| [Softr](<https://softr.io>) | merchant | No-code and low-code | Lead | manual | — |
+| [Spaceship](<https://spaceship.com>) | merchant | Domains and SSL | Lead | manual | — |
+| [SSL.com](<https://ssl.com>) | merchant | Domains and SSL | Lead | manual | — |
+| [SSLs.com](<https://ssls.com>) | merchant | Domains and SSL | Lead | manual | — |
+| [StackSocial](<https://stacksocial.com>) | merchant | Lifetime deals | Lead | manual | — |
+| [Steam](<https://store.steampowered.com/specials>) | merchant | Gaming | Lead | manual | — |
+| [Sublime Text](<https://sublimetext.com>) | indie | Developer tools | Lead | manual | — |
+| [Supabase](<https://supabase.com>) | merchant | APIs and databases | Lead | manual | — |
+| [Superframeworks](<https://superframeworks.com/>) | aggregator | SaaS and micro SaaS, Developer tools | Lead | link-only | — |
+| [SurePrompts](<https://sureprompts.com/blog/black-friday-ai-saas-deals-2026>) | indie | AI tools and subscriptions, SaaS and micro SaaS | 2026-11-29 | manual | — |
+| [Surfer](<https://docs.surferseo.com/fr/articles/12944207-cyber-week-2026>) | merchant | SEO tools | 2026-11-30 | manual | — |
+| [Surfshark](<https://surfshark.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [TablePlus](<https://tableplus.com>) | indie | Developer tools | Lead | manual | — |
+| [Tailwind Plus](<https://tailwindcss.com/plus>) | merchant | UI kits and templates | Lead | manual | — |
+| [Tally](<https://tally.so>) | indie | SaaS and micro SaaS | Lead | manual | — |
+| [TechRadar](<https://www.techradar.com/pro/black-friday/black-friday-web-hosting-deals>) | aggregator | Electronics and hardware, Hosting, VPS and cloud, Cybersecurity | 2026-11-29 | link-only | — |
+| [TextExpander](<https://textexpander.com>) | merchant | Software and productivity | Lead | manual | — |
+| [The Verge](<https://www.theverge.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [The WP Weekly](<https://thewpweekly.com/>) | newsletter | WordPress and plugins | Lead | link-only | — |
+| [TMetric](<https://tmetric.com>) | merchant | SaaS and micro SaaS | Lead | manual | — |
+| [Todoist](<https://todoist.com>) | merchant | SaaS and micro SaaS | Lead | manual | — |
+| [Tom's Guide](<https://www.tomsguide.com/black-friday-deals-and-sales>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | 2026-11-29 | link-only | — |
+| [Tom's Hardware](<https://www.tomshardware.com/live/news/black-friday-2026>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | 2026-11-29 | link-only | — |
+| [Topaz Labs](<https://topazlabs.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Tower](<https://git-tower.com>) | indie | Developer tools | Lead | manual | — |
+| [Transistor](<https://transistor.fm>) | indie | SaaS and micro SaaS | Lead | manual | — |
+| [TryHackMe](<https://tryhackme.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [Turso](<https://turso.tech>) | merchant | APIs and databases | Lead | manual | — |
+| [Udemy](<https://udemy.com>) | merchant | Courses, books and certifications | Lead | manual | — |
+| [UI8](<https://ui8.net>) | merchant | UI kits and templates | Lead | manual | — |
+| [Ulta](<https://ulta.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Uniqlo](<https://uniqlo.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Upstash](<https://upstash.com>) | merchant | APIs and databases | Lead | manual | — |
+| [VEGAS Creative Software](<https://vegascreativesoftware.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Verified Black Friday](<https://github.com/thoughtcook/verified-black-friday>) | github | AI tools and subscriptions, Developer tools, SaaS and micro SaaS | 2026-11-29 | link-only | — |
+| [Vultr](<https://vultr.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
+| [Waves](<https://waves.com>) | merchant | Photography, video and audio | Lead | manual | — |
+| [Web Hosting Talk](<https://www.webhostingtalk.com/>) | aggregator | Hosting, VPS and cloud | Lead | link-only | — |
+| [Webflow Templates](<https://webflow.com/templates>) | merchant | UI kits and templates | Lead | manual | — |
+| [Windsurf](<https://windsurf.com>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Wirecutter](<https://www.nytimes.com/wirecutter/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Wired](<https://www.wired.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [WooCommerce](<https://woocommerce.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [Wordfence](<https://wordfence.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [WP Builds](<https://wpbuilds.com/>) | newsletter | WordPress and plugins | Lead | link-only | — |
+| [WP Engine](<https://wpengine.com/blog/2026-black-friday-cyber-monday-deals-get-ready-for-cyber-weekend/>) | merchant | WordPress and plugins, Hosting, VPS and cloud | 2026-11-29 | manual | — |
+| [WP Mayor](<https://wpmayor.com>) | aggregator | WordPress and plugins | Lead | link-only | — |
+| [WP Rocket](<https://wp-rocket.me>) | merchant | WordPress and plugins | Lead | manual | — |
+| [WPBakery](<https://wpbakery.com/black-friday/>) | merchant | WordPress and plugins | 2026-11-30 | manual | — |
+| [WPBeginner](<https://wpbeginner.com>) | aggregator | WordPress and plugins | Lead | link-only | — |
+| [wpDataTables](<https://wpdatatables.com/black-friday-deals/>) | merchant | WordPress and plugins | 2026-11-29 | manual | — |
+| [Writesonic](<https://writesonic.com>) | merchant | AI tools and subscriptions | Lead | manual | — |
+| [Xbox Deals](<https://xbox.com/games/all-games>) | merchant | Gaming | Lead | manual | — |
+| [Yoast](<https://yoast.com>) | merchant | WordPress and plugins | Lead | manual | — |
+| [Yubico](<https://yubico.com>) | merchant | Cybersecurity | Lead | manual | — |
+| [Zalando](<https://zalando.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [Zapier](<https://zapier.com>) | merchant | No-code and low-code | Lead | manual | — |
+| [Zara](<https://zara.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
+| [ZDNET](<https://www.zdnet.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
+| [Zero To Mastery](<https://zerotomastery.io>) | merchant | Courses, books and certifications | Lead | manual | — |
 
 <a name="us"></a>
 
 ## United States
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Amazon](<https://www.amazon.com/>) | merchant | E-commerce | Lead | — |
-| [Ben's Bargains](<https://bensbargains.com>) | aggregator | E-commerce | Lead | — |
-| [Best Buy US](<https://www.bestbuy.com/black-friday>) | merchant | Electronics and hardware | 2026-11-29 | — |
-| [BlackFriday](<https://blackfriday.com/>) | aggregator | E-commerce | Lead | — |
-| [Brad's Deals](<https://bradsdeals.com>) | merchant | E-commerce | Lead | — |
-| [Costco](<https://costco.com>) | merchant | E-commerce | Lead | — |
-| [CouponCabin](<https://couponcabin.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [CouponFollow](<https://couponfollow.com/research/macys-sale-calendar>) | coupon | Coupons, E-commerce | 2026-11-29 | — |
-| [DealCatcher](<https://www.dealcatcher.com/>) | coupon | Coupons, E-commerce | Lead | — |
-| [DealNews](<https://www.dealnews.com/c142/Electronics/f1676/Black-Friday/>) | aggregator | Electronics and hardware, E-commerce | 2026-11-29 | — |
-| [DealSpotr](<https://dealspotr.com/>) | aggregator | E-commerce | Lead | — |
-| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
-| [Groupon](<https://www.groupon.com/>) | aggregator | E-commerce | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [Macy's](<https://www.macys.com/>) | merchant | Fashion and lifestyle, E-commerce | Lead | — |
-| [Offers](<https://www.offers.com/>) | coupon | Coupons, E-commerce | Lead | — |
-| [PayPal Honey](<https://joinhoney.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [r/buildapcsales](<https://www.reddit.com/r/buildapcsales/>) | reddit | Electronics and hardware | Lead | — |
-| [Rakuten US](<https://rakuten.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [RetailMeNot](<https://retailmenot.com>) | merchant | E-commerce | Lead | — |
-| [Savings](<https://www.savings.com/>) | coupon | Coupons, E-commerce | Lead | — |
-| [Slickdeals](<https://slickdeals.net/sift/black-friday-deals/>) | aggregator | E-commerce | 2026-11-29 | — |
-| [Target](<https://target.com>) | merchant | E-commerce | Lead | — |
-| [TechBargains](<https://www.techbargains.com/>) | aggregator | E-commerce | Lead | — |
-| [TopCashback US](<https://topcashback.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [Uncrate](<https://uncrate.com/>) | newsletter | Fashion and lifestyle, Electronics and hardware | Lead | — |
-| [Walmart](<https://walmart.com>) | merchant | E-commerce | Lead | — |
-| [Woot](<https://woot.com>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Actually Useful Deals](<https://www.actuallyusefuldeals.com/api/>) | aggregator | E-commerce, Electronics and hardware | 2026-11-30 | api | [api](<https://www.actuallyusefuldeals.com/wp-json/aud/v1/deals?limit=20>) |
+| [Amazon](<https://www.amazon.com/>) | merchant | E-commerce | Lead | manual | — |
+| [Ben's Bargains](<https://bensbargains.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [Best Buy US](<https://www.bestbuy.com/black-friday>) | merchant | Electronics and hardware | 2026-11-29 | manual | — |
+| [BlackFriday](<https://blackfriday.com/>) | aggregator | E-commerce | Lead | link-only | — |
+| [Brad's Deals](<https://bradsdeals.com>) | merchant | E-commerce | Lead | manual | — |
+| [Costco](<https://costco.com>) | merchant | E-commerce | Lead | manual | — |
+| [CouponCabin](<https://couponcabin.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [CouponFollow](<https://couponfollow.com/research/macys-sale-calendar>) | coupon | Coupons, E-commerce | 2026-11-29 | link-only | — |
+| [DealCatcher](<https://www.dealcatcher.com/>) | coupon | Coupons, E-commerce | Lead | link-only | — |
+| [DealNews](<https://www.dealnews.com/c142/Electronics/f1676/Black-Friday/>) | aggregator | Electronics and hardware, E-commerce | 2026-11-29 | link-only | — |
+| [DealSpotr](<https://dealspotr.com/>) | aggregator | E-commerce | Lead | link-only | — |
+| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | manual | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
+| [Groupon](<https://www.groupon.com/>) | aggregator | E-commerce | Lead | link-only | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [Macy's](<https://www.macys.com/>) | merchant | Fashion and lifestyle, E-commerce | Lead | manual | — |
+| [Offers](<https://www.offers.com/>) | coupon | Coupons, E-commerce | Lead | link-only | — |
+| [PayPal Honey](<https://joinhoney.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [r/buildapcsales](<https://www.reddit.com/r/buildapcsales/>) | reddit | Electronics and hardware | Lead | link-only | — |
+| [Rakuten US](<https://rakuten.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [RetailMeNot](<https://retailmenot.com>) | merchant | E-commerce | Lead | manual | — |
+| [Savings](<https://www.savings.com/>) | coupon | Coupons, E-commerce | Lead | link-only | — |
+| [Slickdeals](<https://slickdeals.net/sift/black-friday-deals/>) | aggregator | E-commerce | 2026-11-29 | link-only | — |
+| [Target](<https://target.com>) | merchant | E-commerce | Lead | manual | — |
+| [TechBargains](<https://www.techbargains.com/>) | aggregator | E-commerce | Lead | link-only | — |
+| [TopCashback US](<https://topcashback.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Uncrate](<https://uncrate.com/>) | newsletter | Fashion and lifestyle, Electronics and hardware | Lead | link-only | — |
+| [Walmart](<https://walmart.com>) | merchant | E-commerce | Lead | manual | — |
+| [Woot](<https://woot.com>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="in"></a>
 
 ## India
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [AJIO](<https://ajio.com>) | merchant | E-commerce | Lead | — |
-| [Amazon India](<https://www.amazon.in/>) | merchant | E-commerce | Lead | — |
-| [CashKaro](<https://cashkaro.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [CouponDunia](<https://www.coupondunia.in/>) | coupon | Coupons, E-commerce | Lead | — |
-| [CouponzGuru](<https://couponzguru.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [Croma](<https://croma.com>) | merchant | E-commerce | Lead | — |
-| [DesiDime](<https://www.desidime.com/news/black-friday-sale-offers-deals-2026>) | aggregator | E-commerce, Coupons | 2026-11-29 | — |
-| [EaseMyTrip](<https://easemytrip.com>) | merchant | Travel | Lead | — |
-| [Flipkart](<https://www.flipkart.com/black-friday-sale-store>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | — |
-| [FreeKaaMaal](<https://freekaamaal.com/>) | aggregator | E-commerce | Lead | — |
-| [GrabOn](<https://grabon.in>) | coupon | E-commerce, Coupons | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [MakeMyTrip](<https://makemytrip.com>) | merchant | Travel | Lead | — |
-| [Myntra](<https://myntra.com>) | merchant | E-commerce | Lead | — |
-| [r/developersIndia](<https://www.reddit.com/r/developersIndia/>) | reddit | Developer tools | Lead | — |
-| [r/IndianGaming](<https://www.reddit.com/r/IndianGaming/>) | reddit | Gaming | Lead | — |
-| [Reliance Digital](<https://reliancedigital.in>) | merchant | E-commerce | Lead | — |
-| [Tata CLiQ](<https://tatacliq.com>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [AJIO](<https://ajio.com>) | merchant | E-commerce | Lead | manual | — |
+| [Amazon India](<https://www.amazon.in/>) | merchant | E-commerce | Lead | manual | — |
+| [CashKaro](<https://cashkaro.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [CouponDunia](<https://www.coupondunia.in/>) | coupon | Coupons, E-commerce | Lead | link-only | — |
+| [CouponzGuru](<https://couponzguru.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Croma](<https://croma.com>) | merchant | E-commerce | Lead | manual | — |
+| [DesiDime](<https://www.desidime.com/news/black-friday-sale-offers-deals-2026>) | aggregator | E-commerce, Coupons | 2026-11-29 | link-only | — |
+| [EaseMyTrip](<https://easemytrip.com>) | merchant | Travel | Lead | manual | — |
+| [Flipkart](<https://www.flipkart.com/black-friday-sale-store>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | manual | — |
+| [FreeKaaMaal](<https://freekaamaal.com/>) | aggregator | E-commerce | Lead | link-only | — |
+| [GrabOn](<https://grabon.in>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [MakeMyTrip](<https://makemytrip.com>) | merchant | Travel | Lead | manual | — |
+| [Myntra](<https://myntra.com>) | merchant | E-commerce | Lead | manual | — |
+| [r/developersIndia](<https://www.reddit.com/r/developersIndia/>) | reddit | Developer tools | Lead | link-only | — |
+| [r/IndianGaming](<https://www.reddit.com/r/IndianGaming/>) | reddit | Gaming | Lead | link-only | — |
+| [Reliance Digital](<https://reliancedigital.in>) | merchant | E-commerce | Lead | manual | — |
+| [Tata CLiQ](<https://tatacliq.com>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="ca"></a>
 
 ## Canada
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Air Canada](<https://aircanada.com>) | merchant | Travel | Lead | — |
-| [Bargainmoose](<https://bargainmoose.ca>) | aggregator | E-commerce | Lead | — |
-| [Best Buy Canada](<https://www.bestbuy.ca/en-ca/collection/shop-all-deals/16074>) | merchant | Electronics and hardware | 2026-11-29 | — |
-| [Canada Computers](<https://canadacomputers.com>) | merchant | E-commerce | Lead | — |
-| [Canadian Tire](<https://canadiantire.ca>) | merchant | E-commerce | Lead | — |
-| [Flipp](<https://flipp.com>) | aggregator | E-commerce | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [Rakuten Canada](<https://rakuten.ca>) | coupon | E-commerce, Coupons | Lead | — |
-| [RedFlagDeals](<https://redflagdeals.com>) | aggregator | E-commerce | Lead | — |
-| [SmartCanucks](<https://smartcanucks.ca>) | aggregator | E-commerce | Lead | — |
-| [Staples Canada](<https://staples.ca>) | merchant | E-commerce | Lead | — |
-| [Visions Electronics](<https://visions.ca>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Air Canada](<https://aircanada.com>) | merchant | Travel | Lead | manual | — |
+| [Bargainmoose](<https://bargainmoose.ca>) | aggregator | E-commerce | Lead | link-only | — |
+| [Best Buy Canada](<https://www.bestbuy.ca/en-ca/collection/cyber-monday/414522>) | merchant | Electronics and hardware | 2026-11-30 | manual | — |
+| [Canada Computers](<https://canadacomputers.com>) | merchant | E-commerce | Lead | manual | — |
+| [Canadian Tire](<https://canadiantire.ca>) | merchant | E-commerce | Lead | manual | — |
+| [Flipp](<https://flipp.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [Rakuten Canada](<https://rakuten.ca>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [RedFlagDeals](<https://redflagdeals.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [SmartCanucks](<https://smartcanucks.ca>) | aggregator | E-commerce | Lead | link-only | — |
+| [Staples Canada](<https://staples.ca>) | merchant | E-commerce | Lead | manual | — |
+| [Visions Electronics](<https://visions.ca>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="gb"></a>
 
 ## United Kingdom
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [AO](<https://ao.com>) | merchant | E-commerce | Lead | — |
-| [Argos](<https://argos.co.uk>) | merchant | E-commerce | Lead | — |
-| [British Airways](<https://britishairways.com>) | merchant | Travel | Lead | — |
-| [Currys](<https://currys.co.uk>) | merchant | E-commerce | Lead | — |
-| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
-| [hotukdeals](<https://help.hotukdeals.com/help/how-does-hotukdeals-work>) | aggregator | E-commerce, Coupons | 2026-11-29 | [newsletter](<https://social.hotukdeals.com/newsletter/general>) |
-| [John Lewis](<https://johnlewis.com>) | merchant | E-commerce | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [LatestDeals](<https://latestdeals.co.uk>) | aggregator | E-commerce | Lead | — |
-| [MoneySavingExpert](<https://moneysavingexpert.com>) | aggregator | E-commerce | Lead | — |
-| [PriceSpy](<https://pricespy.co.uk/>) | aggregator | E-commerce | Lead | — |
-| [Quidco](<https://quidco.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [TopCashback UK](<https://topcashback.co.uk>) | coupon | E-commerce, Coupons | Lead | — |
-| [Very](<https://very.co.uk>) | merchant | E-commerce | Lead | — |
-| [VoucherCodes](<https://vouchercodes.co.uk>) | coupon | E-commerce, Coupons | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [AO](<https://ao.com>) | merchant | E-commerce | Lead | manual | — |
+| [Argos](<https://argos.co.uk>) | merchant | E-commerce | Lead | manual | — |
+| [British Airways](<https://britishairways.com>) | merchant | Travel | Lead | manual | — |
+| [Currys](<https://currys.co.uk>) | merchant | E-commerce | Lead | manual | — |
+| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | manual | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
+| [hotukdeals](<https://help.hotukdeals.com/help/how-does-hotukdeals-work>) | aggregator | E-commerce, Coupons | 2026-11-29 | link-only | [newsletter](<https://social.hotukdeals.com/newsletter/general>) |
+| [John Lewis](<https://johnlewis.com>) | merchant | E-commerce | Lead | manual | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [LatestDeals](<https://latestdeals.co.uk>) | aggregator | E-commerce | Lead | link-only | — |
+| [MoneySavingExpert](<https://moneysavingexpert.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [PriceSpy](<https://pricespy.co.uk/>) | aggregator | E-commerce | Lead | link-only | — |
+| [Quidco](<https://quidco.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [TopCashback UK](<https://topcashback.co.uk>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Very](<https://very.co.uk>) | merchant | E-commerce | Lead | manual | — |
+| [VoucherCodes](<https://vouchercodes.co.uk>) | coupon | E-commerce, Coupons | Lead | link-only | — |
 
 <a name="au"></a>
 
 ## Australia
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Bing Lee](<https://binglee.com.au>) | merchant | E-commerce | Lead | — |
-| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
-| [Finder Australia](<https://www.finder.com.au/black-friday-deals>) | aggregator | E-commerce | 2026-11-29 | — |
-| [Flight Centre](<https://www.flightcentre.com.au/deals/black-friday>) | merchant | Travel | 2026-11-29 | — |
-| [JB Hi-Fi](<https://jbhifi.com.au>) | merchant | E-commerce | Lead | — |
-| [Kogan](<https://kogan.com>) | merchant | E-commerce | Lead | — |
-| [Officeworks](<https://officeworks.com.au>) | merchant | E-commerce | Lead | — |
-| [OzBargain](<https://www.ozbargain.com.au/pages/black-friday/1000>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [feed](<https://www.ozbargain.com.au/wiki/help%3Agetting_started>), [feed](<https://www.ozbargain.com.au/deals/feed>) |
-| [Qantas](<https://qantas.com>) | merchant | Travel | Lead | — |
-| [ShopBack Australia](<https://shopback.com.au>) | coupon | E-commerce, Coupons | Lead | — |
-| [The Good Guys](<https://thegoodguys.com.au>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Bing Lee](<https://binglee.com.au>) | merchant | E-commerce | Lead | manual | — |
+| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | manual | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
+| [Finder Australia](<https://www.finder.com.au/black-friday-deals>) | aggregator | E-commerce | 2026-11-29 | link-only | — |
+| [Flight Centre](<https://www.flightcentre.com.au/deals/black-friday>) | merchant | Travel | 2026-11-29 | manual | — |
+| [JB Hi-Fi](<https://jbhifi.com.au>) | merchant | E-commerce | Lead | manual | — |
+| [Kogan](<https://kogan.com>) | merchant | E-commerce | Lead | manual | — |
+| [Officeworks](<https://officeworks.com.au>) | merchant | E-commerce | Lead | manual | — |
+| [OzBargain](<https://www.ozbargain.com.au/pages/black-friday/1000>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [feed](<https://www.ozbargain.com.au/wiki/help%3Agetting_started>), [feed](<https://www.ozbargain.com.au/deals/feed>) |
+| [Qantas](<https://qantas.com>) | merchant | Travel | Lead | manual | — |
+| [ShopBack Australia](<https://shopback.com.au>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [The Good Guys](<https://thegoodguys.com.au>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="de"></a>
 
 ## Germany
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Alternate Germany](<https://alternate.de>) | merchant | E-commerce | Lead | — |
-| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
-| [Geizhals](<https://geizhals.de>) | aggregator | E-commerce | Lead | — |
-| [Gutscheinsammler](<https://gutscheinsammler.de>) | merchant | E-commerce | Lead | — |
-| [idealo Germany](<https://idealo.de>) | aggregator | E-commerce | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [MediaMarkt Germany](<https://mediamarkt.de>) | merchant | E-commerce | Lead | — |
-| [mydealz](<https://help.mydealz.de/help/was-ist-mydealz>) | aggregator | E-commerce | 2026-11-29 | [newsletter](<https://social.mydealz.de/newsletter/general>) |
-| [Notebookbilliger](<https://notebooksbilliger.de>) | merchant | E-commerce | Lead | — |
-| [Otto](<https://otto.de>) | merchant | E-commerce | Lead | — |
-| [Saturn](<https://saturn.de>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Alternate Germany](<https://alternate.de>) | merchant | E-commerce | Lead | manual | — |
+| [eBay Deals](<https://developer.ebay.com/api-docs/buy/api-deal.html>) | merchant | E-commerce, Electronics and hardware | 2026-11-29 | manual | [api](<https://developer.ebay.com/api-docs/buy/api-deal.html>) |
+| [Geizhals](<https://geizhals.de>) | aggregator | E-commerce | Lead | link-only | — |
+| [Gutscheinsammler](<https://gutscheinsammler.de>) | merchant | E-commerce | Lead | manual | — |
+| [idealo Germany](<https://idealo.de>) | aggregator | E-commerce | Lead | link-only | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [MediaMarkt Germany](<https://mediamarkt.de>) | merchant | E-commerce | Lead | manual | — |
+| [mydealz](<https://help.mydealz.de/help/was-ist-mydealz>) | aggregator | E-commerce | 2026-11-29 | link-only | [newsletter](<https://social.mydealz.de/newsletter/general>) |
+| [Notebookbilliger](<https://notebooksbilliger.de>) | merchant | E-commerce | Lead | manual | — |
+| [Otto](<https://otto.de>) | merchant | E-commerce | Lead | manual | — |
+| [Saturn](<https://saturn.de>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="fr"></a>
 
 ## France
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Boulanger](<https://boulanger.com>) | merchant | E-commerce | Lead | — |
-| [Cdiscount](<https://cdiscount.com>) | merchant | E-commerce | Lead | — |
-| [Darty](<https://darty.com>) | merchant | E-commerce | Lead | — |
-| [Dealabs](<https://social.dealabs.com/newsletter/general>) | aggregator | E-commerce, Coupons | 2026-11-29 | [newsletter](<https://social.dealabs.com/newsletter/general>) |
-| [Fnac](<https://fnac.com>) | merchant | E-commerce | Lead | — |
-| [iGraal](<https://igraal.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [LDLC](<https://ldlc.com>) | merchant | E-commerce | Lead | — |
-| [Ma Reduc](<https://ma-reduc.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [Poulpeo](<https://poulpeo.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [Rue du Commerce](<https://rueducommerce.fr>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Boulanger](<https://boulanger.com>) | merchant | E-commerce | Lead | manual | — |
+| [Cdiscount](<https://cdiscount.com>) | merchant | E-commerce | Lead | manual | — |
+| [Darty](<https://darty.com>) | merchant | E-commerce | Lead | manual | — |
+| [Dealabs](<https://social.dealabs.com/newsletter/general>) | aggregator | E-commerce, Coupons | 2026-11-29 | link-only | [newsletter](<https://social.dealabs.com/newsletter/general>) |
+| [Fnac](<https://fnac.com>) | merchant | E-commerce | Lead | manual | — |
+| [iGraal](<https://igraal.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [LDLC](<https://ldlc.com>) | merchant | E-commerce | Lead | manual | — |
+| [Ma Reduc](<https://ma-reduc.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Poulpeo](<https://poulpeo.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Rue du Commerce](<https://rueducommerce.fr>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="es"></a>
 
 ## Spain
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Beruby](<https://es.beruby.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [Carrefour Spain](<https://carrefour.es>) | merchant | E-commerce | Lead | — |
-| [Chollometro](<https://www.chollometro.com/evento/black-friday>) | aggregator | E-commerce, Coupons | 2026-11-29 | — |
-| [Cupones.es](<https://cupones.es>) | merchant | E-commerce | Lead | — |
-| [El Corte Inglés](<https://elcorteingles.es>) | merchant | E-commerce | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [Mango Outlet](<https://mangooutlet.com>) | merchant | E-commerce | Lead | — |
-| [MediaMarkt Spain](<https://mediamarkt.es>) | merchant | E-commerce | Lead | — |
-| [PcComponentes](<https://pccomponentes.com>) | merchant | E-commerce | Lead | — |
-| [Vueling](<https://vueling.com>) | merchant | Travel | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Beruby](<https://es.beruby.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Carrefour Spain](<https://carrefour.es>) | merchant | E-commerce | Lead | manual | — |
+| [Chollometro](<https://www.chollometro.com/evento/black-friday>) | aggregator | E-commerce, Coupons | 2026-11-29 | link-only | — |
+| [Cupones.es](<https://cupones.es>) | merchant | E-commerce | Lead | manual | — |
+| [El Corte Inglés](<https://elcorteingles.es>) | merchant | E-commerce | Lead | manual | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [Mango Outlet](<https://mangooutlet.com>) | merchant | E-commerce | Lead | manual | — |
+| [MediaMarkt Spain](<https://mediamarkt.es>) | merchant | E-commerce | Lead | manual | — |
+| [PcComponentes](<https://pccomponentes.com>) | merchant | E-commerce | Lead | manual | — |
+| [Vueling](<https://vueling.com>) | merchant | Travel | Lead | manual | — |
 
 <a name="eu"></a>
 
 ## European Union
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Amazon EU Shopping](<https://aboutamazon.eu>) | merchant | E-commerce | Lead | — |
-| [Back Market](<https://backmarket.com>) | merchant | E-commerce | Lead | — |
-| [Klarna Shopping](<https://klarna.com>) | merchant | E-commerce | Lead | — |
-| [PriceRunner](<https://pricerunner.com>) | aggregator | E-commerce | Lead | — |
-| [Tradeinn](<https://tradeinn.com>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Amazon EU Shopping](<https://aboutamazon.eu>) | merchant | E-commerce | Lead | manual | — |
+| [Back Market](<https://backmarket.com>) | merchant | E-commerce | Lead | manual | — |
+| [Klarna Shopping](<https://klarna.com>) | merchant | E-commerce | Lead | manual | — |
+| [PriceRunner](<https://pricerunner.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [Tradeinn](<https://tradeinn.com>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="br"></a>
 
 ## Brazil
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Buscapé](<https://buscape.com.br>) | aggregator | E-commerce | Lead | — |
-| [Casas Bahia](<https://casasbahia.com.br>) | merchant | E-commerce | Lead | — |
-| [Cuponomia](<https://cuponomia.com.br>) | merchant | E-commerce | Lead | — |
-| [KaBuM!](<https://kabum.com.br>) | merchant | E-commerce | Lead | — |
-| [Magazine Luiza](<https://magazineluiza.com.br>) | merchant | E-commerce | Lead | — |
-| [Méliuz](<https://meliuz.com.br>) | merchant | E-commerce | Lead | — |
-| [Pelando](<https://www.pelando.com.br/d/todos-os-cupons-da-black-friday-da-amazon-d949>) | aggregator | E-commerce, Coupons | 2026-11-29 | — |
-| [Promobit](<https://www.promobit.com.br/black-friday/>) | aggregator | E-commerce, Coupons | 2026-11-29 | — |
-| [TerabyteShop](<https://terabyteshop.com.br>) | merchant | E-commerce | Lead | — |
-| [Zoom Brazil](<https://zoom.com.br>) | aggregator | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Buscapé](<https://buscape.com.br>) | aggregator | E-commerce | Lead | link-only | — |
+| [Casas Bahia](<https://casasbahia.com.br>) | merchant | E-commerce | Lead | manual | — |
+| [Cuponomia](<https://cuponomia.com.br>) | merchant | E-commerce | Lead | manual | — |
+| [KaBuM!](<https://kabum.com.br>) | merchant | E-commerce | Lead | manual | — |
+| [Magazine Luiza](<https://magazineluiza.com.br>) | merchant | E-commerce | Lead | manual | — |
+| [Méliuz](<https://meliuz.com.br>) | merchant | E-commerce | Lead | manual | — |
+| [Pelando](<https://www.pelando.com.br/d/todos-os-cupons-da-black-friday-da-amazon-d949>) | aggregator | E-commerce, Coupons | 2026-11-29 | link-only | — |
+| [Promobit](<https://www.promobit.com.br/black-friday/>) | aggregator | E-commerce, Coupons | 2026-11-29 | link-only | — |
+| [TerabyteShop](<https://terabyteshop.com.br>) | merchant | E-commerce | Lead | manual | — |
+| [Zoom Brazil](<https://zoom.com.br>) | aggregator | E-commerce | Lead | link-only | — |
 
 <a name="mx"></a>
 
 ## Mexico
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Amazon Mexico](<https://vender.amazon.com.mx/buen-fin>) | merchant | E-commerce | 2026-11-29 | — |
-| [Coppel](<https://coppel.com>) | merchant | E-commerce | Lead | — |
-| [Cyberpuerta](<https://cyberpuerta.mx>) | merchant | E-commerce | Lead | — |
-| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | [api](<https://keepa.com/api-docs/deals.html>) |
-| [Liverpool](<https://liverpool.com.mx>) | merchant | E-commerce | Lead | — |
-| [Mercado Libre Mexico](<https://vendedores.mercadolibre.com.mx/aprender/nota/como-vender-mas-en-buen-fin-black-friday-y-navidad>) | merchant | E-commerce | 2026-11-29 | — |
-| [Ofertia](<https://ofertia.com.mx>) | aggregator | E-commerce | Lead | — |
-| [Promodescuentos](<https://promodescuentos.com>) | aggregator | E-commerce | Lead | — |
-| [Sears México](<https://sears.com.mx>) | merchant | E-commerce | Lead | — |
-| [Volaris](<https://volaris.com>) | merchant | Travel | Lead | — |
-| [Walmart México](<https://walmart.com.mx>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Amazon Mexico](<https://vender.amazon.com.mx/buen-fin>) | merchant | E-commerce | 2026-11-29 | manual | — |
+| [Coppel](<https://coppel.com>) | merchant | E-commerce | Lead | manual | — |
+| [Cyberpuerta](<https://cyberpuerta.mx>) | merchant | E-commerce | Lead | manual | — |
+| [Keepa](<https://keepa.com/api-docs/deals.html>) | aggregator | E-commerce, Electronics and hardware | 2026-11-29 | link-only | [api](<https://keepa.com/api-docs/deals.html>) |
+| [Liverpool](<https://liverpool.com.mx>) | merchant | E-commerce | Lead | manual | — |
+| [Mercado Libre Mexico](<https://vendedores.mercadolibre.com.mx/aprender/nota/como-vender-mas-en-buen-fin-black-friday-y-navidad>) | merchant | E-commerce | 2026-11-29 | manual | — |
+| [Ofertia](<https://ofertia.com.mx>) | aggregator | E-commerce | Lead | link-only | — |
+| [Promodescuentos](<https://promodescuentos.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [Sears México](<https://sears.com.mx>) | merchant | E-commerce | Lead | manual | — |
+| [Volaris](<https://volaris.com>) | merchant | Travel | Lead | manual | — |
+| [Walmart México](<https://walmart.com.mx>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="sg"></a>
 
 ## Singapore
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Amazon Singapore](<https://www.aboutamazon.sg/news/retail/the-amazon-black-friday-sale-is-here-up-to-40-off-hundreds-of-thousands-of-deals>) | merchant | E-commerce | 2026-11-29 | — |
-| [Carousell Singapore](<https://carousell.sg>) | merchant | E-commerce | Lead | — |
-| [Challenger](<https://challenger.sg>) | merchant | E-commerce | Lead | — |
-| [CheaperLah](<https://cheaperlah.com/black-friday-cyber-monday-singapore-2026/>) | aggregator | E-commerce, Coupons | 2026-11-29 | — |
-| [COURTS Singapore](<https://courts.com.sg>) | merchant | E-commerce | Lead | — |
-| [Dealy.SG](<https://dealy.sg/special-offers/black-friday>) | coupon | Coupons, E-commerce | 2026-11-29 | — |
-| [FairPrice](<https://fairprice.com.sg>) | aggregator | E-commerce | Lead | — |
-| [HardwareZone](<https://www.hardwarezone.com.sg/deals/black-friday-sale-best-tech-deals-singapore>) | aggregator | Electronics and hardware | 2026-11-29 | — |
-| [Lazada Singapore](<https://lazada.sg>) | merchant | E-commerce | Lead | — |
-| [ShopBack Singapore](<https://www.shopback.sg/guide/shopping/black-friday-singapore>) | coupon | Coupons, E-commerce | 2026-11-29 | — |
-| [Shopee Singapore](<https://shopee.sg>) | merchant | E-commerce | Lead | — |
-| [The Straits Times](<https://www.straitstimes.com/life/when-is-black-friday-sale-singapore>) | aggregator | E-commerce | 2026-11-29 | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Amazon Singapore](<https://www.aboutamazon.sg/news/retail/the-amazon-black-friday-sale-is-here-up-to-40-off-hundreds-of-thousands-of-deals>) | merchant | E-commerce | 2026-11-29 | manual | — |
+| [Carousell Singapore](<https://carousell.sg>) | merchant | E-commerce | Lead | manual | — |
+| [Challenger](<https://challenger.sg>) | merchant | E-commerce | Lead | manual | — |
+| [CheaperLah](<https://cheaperlah.com/black-friday-cyber-monday-singapore-2026/>) | aggregator | E-commerce, Coupons | 2026-11-29 | link-only | — |
+| [COURTS Singapore](<https://courts.com.sg>) | merchant | E-commerce | Lead | manual | — |
+| [Dealy.SG](<https://dealy.sg/special-offers/black-friday>) | coupon | Coupons, E-commerce | 2026-11-29 | link-only | — |
+| [FairPrice](<https://fairprice.com.sg>) | aggregator | E-commerce | Lead | link-only | — |
+| [HardwareZone](<https://www.hardwarezone.com.sg/deals/black-friday-sale-best-tech-deals-singapore>) | aggregator | Electronics and hardware | 2026-11-29 | link-only | — |
+| [Lazada Singapore](<https://lazada.sg>) | merchant | E-commerce | Lead | manual | — |
+| [ShopBack Singapore](<https://www.shopback.sg/guide/shopping/black-friday-singapore>) | coupon | Coupons, E-commerce | 2026-11-29 | link-only | — |
+| [Shopee Singapore](<https://shopee.sg>) | merchant | E-commerce | Lead | manual | — |
+| [The Straits Times](<https://www.straitstimes.com/life/when-is-black-friday-sale-singapore>) | aggregator | E-commerce | 2026-11-29 | link-only | — |
 
 <a name="ae"></a>
 
 ## United Arab Emirates
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Carrefour UAE](<https://carrefouruae.com>) | merchant | E-commerce | Lead | — |
-| [Cobone](<https://cobone.com>) | aggregator | E-commerce | Lead | — |
-| [CouponCodesME](<https://couponcodesme.com>) | coupon | E-commerce, Coupons | Lead | — |
-| [Etihad Airways](<https://www.etihad.com/en-ae/offers/black-friday-deals>) | merchant | Travel | 2026-11-29 | — |
-| [Expedia UAE](<https://www.expedia.ae/blackfriday>) | merchant | Travel | 2026-11-29 | — |
-| [Jumbo Electronics](<https://jumbo.ae>) | merchant | E-commerce | Lead | — |
-| [Namshi](<https://namshi.com>) | merchant | E-commerce | Lead | — |
-| [noon](<https://www.noon.com/uae-en/yellow-friday-sale-offers/>) | merchant | E-commerce | 2026-11-29 | — |
-| [Pricena](<https://ae.pricena.com>) | aggregator | E-commerce | Lead | — |
-| [Sharaf DG](<https://uae.sharafdg.com>) | merchant | E-commerce | Lead | — |
-| [Virgin Megastore UAE](<https://virginmegastore.ae>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Carrefour UAE](<https://carrefouruae.com>) | merchant | E-commerce | Lead | manual | — |
+| [Cobone](<https://cobone.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [CouponCodesME](<https://couponcodesme.com>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Etihad Airways](<https://www.etihad.com/en-ae/offers/black-friday-deals>) | merchant | Travel | 2026-11-29 | manual | — |
+| [Expedia UAE](<https://www.expedia.ae/blackfriday>) | merchant | Travel | 2026-11-29 | manual | — |
+| [Jumbo Electronics](<https://jumbo.ae>) | merchant | E-commerce | Lead | manual | — |
+| [Namshi](<https://namshi.com>) | merchant | E-commerce | Lead | manual | — |
+| [noon](<https://www.noon.com/uae-en/yellow-friday-sale-offers/>) | merchant | E-commerce | 2026-11-29 | manual | — |
+| [Pricena](<https://ae.pricena.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [Sharaf DG](<https://uae.sharafdg.com>) | merchant | E-commerce | Lead | manual | — |
+| [Virgin Megastore UAE](<https://virginmegastore.ae>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="nl"></a>
 
 ## Netherlands
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [bol](<https://bol.com>) | merchant | E-commerce | Lead | — |
-| [Coolblue](<https://coolblue.nl>) | merchant | E-commerce | Lead | — |
-| [Pepper Netherlands](<https://nl.pepper.com>) | aggregator | E-commerce | Lead | — |
-| [Tweakers Pricewatch](<https://tweakers.net/pricewatch>) | aggregator | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [bol](<https://bol.com>) | merchant | E-commerce | Lead | manual | — |
+| [Coolblue](<https://coolblue.nl>) | merchant | E-commerce | Lead | manual | — |
+| [Pepper Netherlands](<https://nl.pepper.com>) | aggregator | E-commerce | Lead | link-only | — |
+| [Tweakers Pricewatch](<https://tweakers.net/pricewatch>) | aggregator | E-commerce | Lead | link-only | — |
 
 <a name="jp"></a>
 
 ## Japan
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Bic Camera](<https://biccamera.com>) | merchant | E-commerce | Lead | — |
-| [Kakaku](<https://kakaku.com>) | merchant | E-commerce | Lead | — |
-| [Rakuten Japan](<https://rakuten.co.jp>) | coupon | E-commerce, Coupons | Lead | — |
-| [Yodobashi](<https://yodobashi.com>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Bic Camera](<https://biccamera.com>) | merchant | E-commerce | Lead | manual | — |
+| [Kakaku](<https://kakaku.com>) | merchant | E-commerce | Lead | manual | — |
+| [Rakuten Japan](<https://rakuten.co.jp>) | coupon | E-commerce, Coupons | Lead | link-only | — |
+| [Yodobashi](<https://yodobashi.com>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="nz"></a>
 
 ## New Zealand
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Cheapies](<https://cheapies.nz>) | aggregator | E-commerce | Lead | — |
-| [Mighty Ape](<https://mightyape.co.nz>) | merchant | E-commerce | Lead | — |
-| [PB Tech](<https://pbtech.co.nz>) | merchant | E-commerce | Lead | — |
-| [PriceSpy NZ](<https://pricespy.co.nz>) | aggregator | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Cheapies](<https://cheapies.nz>) | aggregator | E-commerce | Lead | link-only | — |
+| [Mighty Ape](<https://mightyape.co.nz>) | merchant | E-commerce | Lead | manual | — |
+| [PB Tech](<https://pbtech.co.nz>) | merchant | E-commerce | Lead | manual | — |
+| [PriceSpy NZ](<https://pricespy.co.nz>) | aggregator | E-commerce | Lead | link-only | — |
 
 <a name="za"></a>
 
 ## South Africa
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Loot](<https://loot.co.za>) | merchant | E-commerce | Lead | — |
-| [PriceCheck](<https://pricecheck.co.za>) | aggregator | E-commerce | Lead | — |
-| [Superbalist](<https://superbalist.com>) | merchant | E-commerce | Lead | — |
-| [Takealot](<https://takealot.com>) | merchant | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Loot](<https://loot.co.za>) | merchant | E-commerce | Lead | manual | — |
+| [PriceCheck](<https://pricecheck.co.za>) | aggregator | E-commerce | Lead | link-only | — |
+| [Superbalist](<https://superbalist.com>) | merchant | E-commerce | Lead | manual | — |
+| [Takealot](<https://takealot.com>) | merchant | E-commerce | Lead | manual | — |
 
 <a name="at"></a>
 
 ## Austria
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Preisjäger](<https://www.preisjaeger.at/>) | aggregator | E-commerce | Lead | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Preisjäger](<https://www.preisjaeger.at/>) | aggregator | E-commerce | Lead | link-only | — |
 
 <a name="pl"></a>
 
 ## Poland
 
-| Source | Type | Categories | Reviewed | Other channels |
-| --- | --- | --- | --- | --- |
-| [Pepper](<https://help.pepper.pl/help/korzystanie-z-platformy>) | aggregator | E-commerce | 2026-11-29 | — |
+| Source | Type | Categories | Reviewed | Collection | Other channels |
+| --- | --- | --- | --- | --- | --- |
+| [Pepper](<https://help.pepper.pl/help/korzystanie-z-platformy>) | aggregator | E-commerce | 2026-11-29 | link-only | — |

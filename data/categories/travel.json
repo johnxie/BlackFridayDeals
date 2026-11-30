@@ -1,0 +1,20 @@
+[
+  {
+    "id": "expedia-uae-hotels-2026",
+    "source": "expedia-uae",
+    "name": "Expedia UAE Black Friday hotel sale",
+    "category": "travel",
+    "markets": [
+      "AE"
+    ],
+    "event": "black-friday",
+    "offer": "Up to 50% off select hotels",
+    "terms": "Book by 11:59 p.m. in the property's local time. Eligible stays run through December 30, 2027. Availability and member pricing vary.",
+    "endsOn": "2026-12-03",
+    "season": 2026,
+    "verifiedOn": "2026-11-29",
+    "url": "https://www.expedia.ae/blackfriday",
+    "discountPercent": 50,
+    "discountKind": "up-to"
+  }
+]

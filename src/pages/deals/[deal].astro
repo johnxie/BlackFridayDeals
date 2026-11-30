@@ -11,7 +11,7 @@ const { deal } = Astro.props;
     <div class="detail-panel">
       <DealCard {deal} now={Date.now()} />
       {deal.description && <section class="prose-panel"><h2>Terms</h2><p>{deal.terms}</p></section>}
-      <section class="prose-panel"><p>Checked on {deal.verifiedOn}. Availability, eligibility and pricing can change. <a href={submission}>Report a correction on GitHub</a>.</p></section>
+      <section class="prose-panel"><p>Checked on {deal.verifiedOn}. {deal.provenance && <a href={deal.provenance.evidenceUrl}>View publisher evidence</a>} Availability, eligibility and pricing can change. <a href={submission}>Report a correction on GitHub</a>.</p></section>
     </div>
   </div>
 </Shell>

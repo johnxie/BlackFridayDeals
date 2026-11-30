@@ -17,6 +17,7 @@ export interface Deal {
   terms: string;
   url: string;
   verifiedOn: string;
+  provenance?: { method: 'manual' | 'api' | 'rss' | 'html'; evidenceUrl: string };
   addedOn?: string;
   description?: string;
   discountPercent?: number;

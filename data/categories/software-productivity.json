@@ -1,0 +1,24 @@
+[
+  {
+    "id": "proton-mail-plus-2026",
+    "source": "proton",
+    "name": "Proton Mail Plus annual plan",
+    "category": "software-productivity",
+    "markets": [
+      "GLOBAL"
+    ],
+    "event": "black-friday",
+    "offer": "50% off the first 12 months",
+    "terms": "The US-dollar page shows $29.88 billed for the first year and $47.88 for annual renewal. Check local pricing and eligibility.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 2988,
+      "period": "year",
+      "renewalMinor": 4788
+    },
+    "season": 2026,
+    "verifiedOn": "2026-11-29",
+    "url": "https://proton.me/black-friday",
+    "discountPercent": 50
+  }
+]

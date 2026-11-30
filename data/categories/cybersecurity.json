@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hol-guard-2026",
+    "source": "hol",
+    "name": "HOL Guard",
+    "category": "cybersecurity",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "30% off with code PROTECT-YOUR-AGENT",
+    "terms": "Free to start. Code applies at signup. No end date is published for this code.",
+    "code": "PROTECT-YOUR-AGENT",
+    "verifiedOn": "2026-11-29",
+    "url": "https://hol.org/guard",
+    "discountPercent": 30
+  },
+  {
+    "id": "nordvpn-two-year-2026",
+    "source": "nordvpn",
+    "name": "NordVPN two-year plans",
+    "category": "cybersecurity",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "Up to 78% off plus three extra months",
+    "terms": "Offer varies by two-year plan and checkout market. See the merchant for renewal and eligibility terms.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://nordvpn.com/black-friday/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://nordvpn.com/black-friday/"
+    },
+    "discountPercent": 78,
+    "discountKind": "up-to",
+    "startsOn": "2026-10-21",
+    "endsOn": "2026-12-09"
+  },
+  {
+    "id": "proton-unlimited-2026",
+    "source": "proton",
+    "name": "Proton Unlimited annual plan",
+    "category": "cybersecurity",
+    "markets": [
+      "GLOBAL"
+    ],
+    "event": "black-friday",
+    "offer": "50% off the first 12 months",
+    "terms": "The US-dollar page shows $77.88 billed for the first year and $119.88 for annual renewal. Check local pricing and eligibility.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 7788,
+      "period": "year",
+      "renewalMinor": 11988
+    },
+    "season": 2026,
+    "verifiedOn": "2026-11-29",
+    "url": "https://proton.me/black-friday",
+    "discountPercent": 50
+  }
+]

@@ -87,6 +87,151 @@
         ],
         "additionalProperties": false
       }
+    },
+    "collection": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "enum": [
+            "manual",
+            "link-only",
+            "api",
+            "rss",
+            "html"
+          ]
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "blocked",
+            "unavailable",
+            "reachable-lead",
+            "not-researched"
+          ]
+        },
+        "verifiedOn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "evidenceUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "httpStatus": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "verificationBasis": {
+          "type": "string"
+        },
+        "robots": {
+          "type": "object",
+          "required": [
+            "url",
+            "status"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "status": {
+              "type": "string"
+            }
+          }
+        },
+        "endpointRobots": {
+          "type": "object",
+          "required": [
+            "url",
+            "status"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "status": {
+              "type": "string"
+            }
+          }
+        },
+        "terms": {
+          "type": "object",
+          "required": [
+            "url",
+            "status"
+          ],
+          "properties": {
+            "url": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "status": {
+              "type": "string"
+            }
+          }
+        },
+        "reuse": {
+          "type": "object",
+          "required": [
+            "status",
+            "evidenceUrl",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "unconfirmed",
+                "restricted",
+                "approved-discovery",
+                "approved-publication"
+              ]
+            },
+            "evidenceUrl": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "required": [
+        "method",
+        "status",
+        "verifiedOn",
+        "evidenceUrl",
+        "robots",
+        "terms",
+        "reuse"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [

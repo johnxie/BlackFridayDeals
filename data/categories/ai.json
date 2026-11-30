@@ -1,0 +1,49 @@
+[
+  {
+    "id": "elevenlabs-creator-annual-2026",
+    "source": "elevenlabs",
+    "name": "ElevenLabs Creator annual",
+    "category": "ai",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "55% off the first year",
+    "terms": "The merchant lists a first-year price of $99. Regular pricing applies at renewal. Check plan eligibility.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://elevenlabs.io/black-friday-promo",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://elevenlabs.io/black-friday-promo"
+    },
+    "discountPercent": 55,
+    "startsOn": "2026-11-16",
+    "endsAt": "2026-12-02T04:59:00Z"
+  },
+  {
+    "id": "elevenlabs-pro-annual-2026",
+    "source": "elevenlabs",
+    "name": "ElevenLabs Pro annual",
+    "category": "ai",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "Up to 55% off the first year",
+    "terms": "Eligible new subscribers or upgrades get 55%. Switching from Pro monthly to annual gets 50%. The promotion is for the web plan.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://elevenlabs.io/black-friday-promo",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://elevenlabs.io/black-friday-promo"
+    },
+    "discountPercent": 55,
+    "discountKind": "up-to",
+    "startsOn": "2026-11-16",
+    "endsAt": "2026-12-02T04:59:00Z"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "epic-games-black-friday-2026",
+    "source": "epic-games-store",
+    "name": "Epic Games Store Black Friday Sale",
+    "category": "gaming",
+    "markets": [
+      "GLOBAL"
+    ],
+    "event": "black-friday",
+    "offer": "Discounts on selected PC games",
+    "terms": "Titles and prices may vary by store region.",
+    "startsAt": "2026-11-17T16:00:00Z",
+    "endsAt": "2026-12-01T15:00:00Z",
+    "season": 2026,
+    "verifiedOn": "2026-11-29",
+    "url": "https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026",
+    "featured": true
+  }
+]

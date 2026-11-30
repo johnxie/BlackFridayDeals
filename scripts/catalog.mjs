@@ -97,6 +97,11 @@ export function validate(config, sources, deals) {
       (publisher?.markets?.includes('GLOBAL') || markets.every(market => publisher?.markets?.includes(market))), `${id}: deal category or markets do not match source`);
     require(Number.isInteger(season) && season >= 2000 && season <= config.season && events.includes(event), `${id}: invalid deal season or event`);
     require(https(url) && (!https(publisher?.url) || new URL(url).hostname === new URL(publisher.url).hostname), `${id}: deal evidence must use the registered source host`);
+    if (deal.provenance !== undefined) {
+      require(deal.provenance && ['manual', 'api', 'rss', 'html'].includes(deal.provenance.method) &&
+        https(deal.provenance.evidenceUrl) && https(publisher?.url) &&
+        new URL(deal.provenance.evidenceUrl).origin === new URL(publisher.url).origin, `${id}: invalid provenance`);
+    }
     require(iso(verifiedOn) && verifiedOn.length === 10 && verifiedOn <= config.snapshot.slice(0, 10), `${id}: invalid deal verification date`);
     for (const prefix of ['starts', 'ends']) {
       const day = deal[prefix + 'On'];
@@ -194,26 +199,29 @@ npm run sources -- --market IN --reviewed
 npm run check
 \`\`\`
 
-See [contribution guidelines](CONTRIBUTING.md), the [repository audit](docs/audit.md), the [source research and methodology](docs/source-research.md), and the [implementation roadmap](docs/roadmap.md).
+See [contribution guidelines](CONTRIBUTING.md), the [collection system](docs/collection.md), the [source validation report](data/collection/README.md), and the [implementation roadmap](docs/roadmap.md).
 `;
   const sourceSections = Object.entries(markets).map(([market, label]) => {
     const rows = sorted(sources.filter(source => source.markets.includes(market))).map(source => [
       link(source.name, source.url), md(source.kind), source.categories.map(key => md(categories[key])).join(', '),
-      source.reviewedOn ?? 'Lead', source.channels.filter(channel => channel.type !== 'web').map(channel => link(channel.type, channel.url)).join(', ') || '—'
+      source.reviewedOn ?? 'Lead', source.collection ? md(source.collection.method) : 'Pending',
+      source.channels.filter(channel => channel.type !== 'web').map(channel => link(channel.type, channel.url)).join(', ') || '—'
     ]);
-    return `<a name="${market.toLowerCase()}"></a>\n\n## ${label}\n\n${table(['Source', 'Type', 'Categories', 'Reviewed', 'Other channels'], rows)}`;
+    return `<a name="${market.toLowerCase()}"></a>\n\n## ${label}\n\n${table(['Source', 'Type', 'Categories', 'Reviewed', 'Collection', 'Other channels'], rows)}`;
   });
   return new Map([
     ['README.md', readme],
-    ['SOURCES.md', `${generated}\n\n# Deal sources by market\n\nReviewed dates record discovery evidence. Leads need review. API and feed links identify access channels for permission review.\n\n${sourceSections.join('\n\n')}\n`],
+    ['SOURCES.md', `${generated}\n\n# Deal sources by market\n\nReviewed dates record editorial evidence. The [source validation report](data/collection/README.md) records survey results and the [registry](data/sources.json) records terms, robots policies and reuse decisions.\n\n${sourceSections.join('\n\n')}\n`],
     ['data/sources.csv', csv(['id', 'name', 'publisher', 'kind', 'categories', 'markets', 'url', 'reviewedOn', 'channels'],
       sorted(sources).map(source => [source.id, source.name, source.publisher, source.kind, source.categories.join('|'),
         source.markets.join('|'), source.url, source.reviewedOn, JSON.stringify(source.channels)]))],
     ['data/deals.csv', csv(['id', 'source', 'name', 'category', 'markets', 'season', 'event', 'offer', 'code', 'terms',
-      'startsOn', 'startsAt', 'endsOn', 'endsAt', 'verifiedOn', 'currency', 'amountMinor', 'period', 'renewalMinor', 'url'],
+      'startsOn', 'startsAt', 'endsOn', 'endsAt', 'verifiedOn', 'currency', 'amountMinor', 'period', 'renewalMinor', 'url',
+      'discountPercent', 'discountKind', 'originalMinor', 'collectionMethod', 'evidenceUrl'],
       sorted(deals).map(deal => [deal.id, deal.source, deal.name, deal.category, deal.markets.join('|'), deal.season,
         deal.event, deal.offer, deal.code, deal.terms, deal.startsOn, deal.startsAt, deal.endsOn, deal.endsAt,
-        deal.verifiedOn, deal.price?.currency, deal.price?.amountMinor, deal.price?.period, deal.price?.renewalMinor, deal.url]))],
+        deal.verifiedOn, deal.price?.currency, deal.price?.amountMinor, deal.price?.period, deal.price?.renewalMinor, deal.url,
+        deal.discountPercent, deal.discountKind, deal.price?.originalMinor, deal.provenance?.method, deal.provenance?.evidenceUrl]))],
     ...years.map(year => [`seasons/${year}.md`, `${generated}\n\n# Black Friday & Cyber Monday deals ${year}\n\n[All seasons](../README.md#seasons) · [Source directory](../SOURCES.md)\n\nStatus as of ${snapshot} in UTC. Date-only endings are shown through the listed date. Confirm local deadlines with the merchant.\n\n${dealTable(deals.filter(deal => deal.season === year), snapshot, config)}\n`])
   ]);
 }

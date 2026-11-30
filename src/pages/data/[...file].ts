@@ -6,9 +6,13 @@ import sourceCsv from '../../../data/sources.csv?raw';
 import dealSchema from '../../../data/schemas/deal.schema.json?raw';
 import sourceSchema from '../../../data/schemas/source.schema.json?raw';
 
+const generated = import.meta.glob<string>('/data/{categories,archives,collection}/**/*.json', {
+  query: '?raw', import: 'default', eager: true,
+});
 const files = {
   'deals.json': deals, 'sources.json': sources, 'deals.csv': dealCsv, 'sources.csv': sourceCsv,
   'deal.schema.json': dealSchema, 'source.schema.json': sourceSchema,
+  ...Object.fromEntries(Object.entries(generated).map(([path, content]) => [path.replace('/data/', ''), content])),
 };
 export const getStaticPaths = (() => Object.entries(files).map(([file, content]) => ({
   params: { file }, props: { content },

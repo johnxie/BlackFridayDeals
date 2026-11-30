@@ -62,7 +62,7 @@ try {
   const cards = '[data-deal-card]:not([hidden])';
   const catalog = JSON.parse(await readFile('data/catalog.json', 'utf8'));
   const allDeals = JSON.parse(await readFile('data/deals.json', 'utf8')).filter(deal => deal.season === catalog.season);
-  const couponDeal = allDeals.find(deal => deal.code);
+  const couponDeal = allDeals.find(deal => deal.code && allDeals.filter(row => row.code === deal.code).length === 1);
   assert.ok(couponDeal, 'Current catalog needs a coupon offer for the smoke path.');
   await page.goto(url());
   assert.match(await page.locator('h1').innerText(), /Spend less\.\s*Build more\./);
@@ -114,7 +114,9 @@ try {
   const priced = allDeals.filter(deal => deal.price?.amountMinor > 0).length;
   await page.waitForFunction(count => document.querySelectorAll('[data-deal-card]:not([hidden])').length === count, priced);
   await page.getByLabel('Maximum listed price', { exact: true }).fill('30');
-  await page.waitForFunction(() => document.querySelector('[data-result-count]')?.textContent === '1 deal');
+  const currency = await page.getByLabel('Price currency', { exact: true }).inputValue();
+  const budgetCount = allDeals.filter(deal => deal.price?.currency === currency && deal.price.amountMinor > 0 && deal.price.amountMinor <= 3000).length;
+  await page.waitForFunction(count => document.querySelectorAll('[data-deal-card]:not([hidden])').length === count, budgetCount);
   assert.equal(new URL(page.url()).searchParams.get('maxPrice'), '30');
   await page.getByRole('searchbox', { name: 'Search deals' }).fill('no-matching-offer');
   await page.locator('[data-deal-empty]').waitFor({ state: 'visible' });
@@ -127,7 +129,9 @@ try {
   const expected = ['deals/', 'categories/', 'categories/ai/', 'categories/saas/', 'categories/developer-tools/',
     'categories/hosting-domains/', 'categories/lifetime-deals/', 'categories/free/', 'categories/gaming/', 'categories/education/',
     'countries/', 'countries/sg/', 'sources/', 'submit/', 'about/', 'open-data/', 'sitemap.xml', 'robots.txt',
-    'data/deals.json', 'data/sources.csv', `deals/${couponDeal.id}/`];
+    'data/deals.json', 'data/sources.csv', 'data/categories/developer-tools.json',
+    'data/collection/validation.json', `data/archives/${catalog.season}/${catalog.snapshot.slice(0, 10)}.json`,
+    `deals/${couponDeal.id}/`];
   for (const route of expected) assert.equal((await desktop.request.get(url(route))).status(), 200, route);
   await page.goto(url('sources/'));
   await page.getByLabel('Reviewed only').check();

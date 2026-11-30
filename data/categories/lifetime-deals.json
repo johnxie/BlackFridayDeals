@@ -1,0 +1,97 @@
+[
+  {
+    "id": "appsumo-sitewide-2026",
+    "source": "appsumo",
+    "name": "AppSumo Black Friday marketplace",
+    "category": "lifetime-deals",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "10% off sitewide or 19% for Plus members",
+    "terms": "AppSumo Plus members get the larger discount. Individual product offers can have separate eligibility and deadlines.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://appsumo.com/blackfriday/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://appsumo.com/blackfriday/"
+    },
+    "discountPercent": 19,
+    "discountKind": "up-to",
+    "endsAt": "2026-12-01T18:00:00Z"
+  },
+  {
+    "id": "wpbakery-five-site-2026",
+    "source": "wpbakery",
+    "name": "WPBakery five-site lifetime license",
+    "category": "wordpress",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "30% off the lifetime license",
+    "terms": "The license discount is applied at checkout. Review limits, support, and MCP subscription terms separately.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://wpbakery.com/black-friday/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://wpbakery.com/black-friday/"
+    },
+    "discountPercent": 30,
+    "pricingType": "lifetime",
+    "startsOn": "2026-11-23",
+    "endsOn": "2026-12-06"
+  },
+  {
+    "id": "wpbakery-single-site-2026",
+    "source": "wpbakery",
+    "name": "WPBakery one-site lifetime license",
+    "category": "wordpress",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "10% off the lifetime license",
+    "terms": "The license discount is applied at checkout. Review limits, support, and MCP subscription terms separately.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://wpbakery.com/black-friday/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://wpbakery.com/black-friday/"
+    },
+    "discountPercent": 10,
+    "pricingType": "lifetime",
+    "startsOn": "2026-11-23",
+    "endsOn": "2026-12-06"
+  },
+  {
+    "id": "wpbakery-ten-site-2026",
+    "source": "wpbakery",
+    "name": "WPBakery ten-site lifetime license",
+    "category": "wordpress",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "black-friday",
+    "offer": "30% off the lifetime license",
+    "terms": "The license discount is applied at checkout. Review limits, support, and MCP subscription terms separately.",
+    "verifiedOn": "2026-11-30",
+    "addedOn": "2026-11-30",
+    "url": "https://wpbakery.com/black-friday/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://wpbakery.com/black-friday/"
+    },
+    "discountPercent": 30,
+    "pricingType": "lifetime",
+    "startsOn": "2026-11-23",
+    "endsOn": "2026-12-06"
+  }
+]

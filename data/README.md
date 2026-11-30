@@ -6,6 +6,9 @@
 | [deals.json](deals.json) · [deals.csv](deals.csv) | Annual offers with official evidence, terms, eligibility and published dates |
 | [catalog.json](catalog.json) | Current season, snapshot timestamp, market labels and category labels |
 | [seed-crosswalk.json](seed-crosswalk.json) | Original candidate numbers, investigation priority and registry status |
+| [Deal schema](schemas/deal.schema.json) · [Source schema](schemas/source.schema.json) | JSON Schema for individual catalog records |
+| [Source validation](collection/README.md) · [Collector health](collection/health.json) | Survey results, checked endpoints, and collection counts |
+| [Category datasets](categories/) · [Dated archives](archives/) | Category exports and prior snapshots with availability at the time of export |
 
 JSON is the canonical data format. CSV encodes multiple markets or categories with a pipe separator and source channels as JSON. CSV exports prefix potentially executable spreadsheet expressions with an apostrophe. Empty CSV fields correspond to omitted or null JSON values.
 

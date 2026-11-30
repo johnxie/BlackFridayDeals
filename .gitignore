@@ -3,3 +3,6 @@ dist/
 .astro/
 *.log
 .preview/
+.collector-cache/
+__pycache__/
+*.pyc
