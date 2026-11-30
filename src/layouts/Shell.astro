@@ -2,7 +2,7 @@
 import '@fontsource-variable/inter';
 import '../styles/site.css';
 import { Zap, GitFork as Github, Sun, Moon, Plus, Bookmark, Menu } from '@lucide/astro';
-import { asset, path, repo } from '../lib/catalog.ts';
+import { asset, config, path, repo } from '../lib/catalog.ts';
 interface Props { title: string; description: string; noindex?: boolean }
 const { title, description, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -69,7 +69,10 @@ const nav = [
     <main id="main" tabindex="-1"><slot /></main>
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <div><a class="brand" href={path()}><span class="brand-icon"><Zap size={17} fill="currentColor" aria-hidden="true" /></span><span>Deal<span class="accent">Index</span></span></a><p>Community-maintained seasonal deals.</p></div>
+        <div>
+          <a class="brand" href={path()}><span class="brand-icon"><Zap size={17} fill="currentColor" aria-hidden="true" /></span><span>Deal<span class="accent">Index</span></span></a>
+          <p><a href={path('open-data') + '#catalog-updates'}>Catalog updated <time datetime={config.snapshot}>{config.snapshot.slice(0, 10)}</time> UTC</a></p>
+        </div>
         <nav aria-label="Footer navigation">
           <a href={path('sources')}>Source directory</a><a href={path('open-data')}>Open data</a>
           <a href={path('about')}>About</a><a href={repo + '/blob/main/README.md'}>Documentation</a><a href={repo}>GitHub</a>

@@ -9,6 +9,11 @@ const downloads = [
   ['Source validation report', 'collection/validation.json'], ['Collection health', 'collection/health.json'],
 ];
 const archives = Object.keys(import.meta.glob('/data/archives/*/*.json')).sort().reverse();
+const workflows = [
+  ['Catalog checks', 'catalog.yml'],
+  ['Deal collection', 'collect.yml'],
+  ['GitHub Pages', 'pages.yml'],
+];
 ---
 <Shell title="Open data" description="Download seasonal deals and discovery sources in JSON or CSV, with schemas and documentation.">
   <div class="wrap page"><header class="page-header"><h1>Open data</h1><p>Download the catalog. This build includes {deals.length} deal records and {sources.length} source entries for reuse.</p></header>
@@ -21,5 +26,16 @@ const archives = Object.keys(import.meta.glob('/data/archives/*/*.json')).sort()
     <h2>Dated archives</h2>
     <ul>{archives.map(file => <li><a download href={asset(file.slice(1))}>{file.split('/').slice(-2).join(' · ').replace('.json', '')}</a></li>)}</ul>
   </div>
-  <div class="prose-panel mt-5"><h2>Dataset format</h2><p>Catalog snapshot <time datetime={config.snapshot}>{config.snapshot}</time>. Prices are recorded in currency minor units. See the <a href={repo + '/blob/main/data/README.md'}>data documentation</a> for fields, status rules, and CLI usage.</p></div></div>
+  <div class="prose-panel mt-5"><h2>Dataset format</h2><p>Prices are recorded in currency minor units. See the <a href={repo + '/blob/main/data/README.md'}>data documentation</a> for fields, status rules, and CLI usage.</p></div>
+  <section class="prose-panel mt-5" aria-labelledby="catalog-updates">
+    <h2 id="catalog-updates">Catalog updates</h2>
+    <p>Last successful catalog update at <time datetime={config.snapshot}>{config.snapshot}</time>. <a href={repo + '/actions/workflows/collect.yml'}>Collection run history</a> includes checks that found no catalog changes.</p>
+    <div class="flex flex-wrap gap-2">
+      {workflows.map(([label, file]) => {
+        const url = repo + '/actions/workflows/' + file;
+        return <a href={url}><img src={url + '/badge.svg?branch=main'} alt={label + ' workflow status'} loading="lazy" /></a>;
+      })}
+    </div>
+  </section>
+  </div>
 </Shell>

@@ -1,39 +1,89 @@
 name: Collect deals for review
 
 on:
+  schedule:
+    - cron: '23 12 * * *'
+    - cron: '23 0,4,8,16,20 16-30 11 *'
+    - cron: '23 0,4,8,16,20 1-7 12 *'
   workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: deal-collection-review
-  cancel-in-progress: false
-
 jobs:
   collect:
     if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: deal-collection-review
+      cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v6
-        with:
-          node-version: '24'
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
-      - run: python -m unittest discover -s collector/tests
-      - run: python -m collector refresh --network --publish
-      - run: npm run check
-      - uses: actions/upload-artifact@v4
+      - name: Check sale calendar
+        id: calendar
+        env:
+          TRIGGER: ${{ github.event.schedule || 'manual' }}
+          OFFSEASON_CADENCE: ${{ vars.DEALS_OFFSEASON_CADENCE }}
+          SALE_EARLY_DAYS: ${{ vars.DEALS_SALE_EARLY_DAYS }}
+          SALE_LATE_DAYS: ${{ vars.DEALS_SALE_LATE_DAYS }}
+        run: python -m collector.schedule "$TRIGGER"
+
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        if: steps.calendar.outputs.enabled == 'true'
         with:
-          name: deal-collection-review
-          path: |
-            data/
-            seasons/
-            SOURCES.md
-            README.md
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate baseline and collect from approved endpoints
+        if: steps.calendar.outputs.enabled == 'true'
+        id: collect
+        run: |
+          npm ci
+          npm run check
+          python -m unittest discover -s collector/tests
+          python -m collector refresh --network --publish --automation-report "$RUNNER_TEMP/deal-diagnostics/collection.json"
+          outcome=$(python -c 'import json, sys; print(json.load(open(sys.argv[1], encoding="utf-8"))["outcome"])' "$RUNNER_TEMP/deal-diagnostics/collection.json")
+          printf 'outcome=%s\n' "$outcome" >> "$GITHUB_OUTPUT"
+
+      - name: Validate and build proposed catalog
+        if: steps.collect.outputs.outcome == 'changed'
+        run: |
+          npm run check
+          npm test
+          npm run typecheck
+          npm run build
+
+      - name: Package the validated catalog patch
+        if: steps.collect.outputs.outcome == 'changed'
+        run: |
+          mkdir -p "$RUNNER_TEMP/deal-review"
+          git rev-parse HEAD > "$RUNNER_TEMP/deal-review/base-commit.txt"
+          git add --intent-to-add -- README.md SOURCES.md data/ seasons/
+          git -c core.quotepath=false diff --binary -- README.md SOURCES.md data/ seasons/ > "$RUNNER_TEMP/deal-review/catalog.patch"
+          test -s "$RUNNER_TEMP/deal-review/catalog.patch"
+
+      - name: Upload catalog patch for manual review
+        if: steps.collect.outputs.outcome == 'changed'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: deal-catalog-review
+          path: ${{ runner.temp }}/deal-review/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload source diagnostics
+        if: always() && steps.calendar.outputs.enabled == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: deal-collection-diagnostics
+          path: ${{ runner.temp }}/deal-diagnostics/
+          if-no-files-found: ignore
           retention-days: 14

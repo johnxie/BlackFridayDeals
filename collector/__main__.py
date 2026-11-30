@@ -5,6 +5,7 @@ import argparse
 from collections import Counter
 from datetime import UTC, datetime
 import json
+import math
 from pathlib import Path
 import subprocess
 import sys
@@ -37,6 +38,9 @@ def access(source: dict, approval: dict, client: Client) -> tuple[Result, dict]:
     method, accept, parse = ADAPTERS[approval["adapter"]]
     policy = source.get("collection", {})
     permission = policy.get("reuse", {})
+    minimum = approval.get("minIntervalSeconds", 0)
+    if type(minimum) not in {int, float} or minimum < 0 or not math.isfinite(minimum):
+        return Result(), {"status": "policy-hold", "detail": "Invalid source rate limit"}
     channels = {"api": "api", "rss": "feed", "html": "web"}
     if (policy.get("method") != method or not permission.get("evidenceUrl")
             or permission.get("status") not in {"approved-discovery", "approved-publication"}
@@ -45,12 +49,14 @@ def access(source: dict, approval: dict, client: Client) -> tuple[Result, dict]:
         return Result(), {"status": "policy-hold", "detail": "Endpoint or reuse approval is missing"}
     if method == "html" and origin(source["url"]) != origin(endpoint):
         return Result(), {"status": "policy-hold", "detail": "HTML endpoint is outside the registered origin"}
-    observed = robots(client, endpoint)
+    observed = robots(client, endpoint, interval=minimum)
     if not observed["allowed"]:
         return Result(), {"status": "blocked" if observed["status"] == "accessible" else "unavailable", "robots": observed}
     health = {"robots": observed}
     try:
-        response = client.fetch(endpoint, ttl=1800, interval=observed["delaySeconds"], accept=accept)
+        response = client.fetch(endpoint, ttl=1800,
+                                interval=max(observed["delaySeconds"], minimum),
+                                accept=accept)
         health.update(httpStatus=response.status, checkedAt=response.checked_at, cacheHit=response.cache_hit)
         if response.status != 200:
             return Result(), {**health, "status": "unavailable"}
@@ -129,7 +135,11 @@ def render_report(report: dict) -> str:
     ])
 
 
-def refresh(*, client: Client, as_of: datetime, publish: bool) -> int:
+def material_deal(deal: dict) -> dict:
+    return {key: value for key, value in deal.items() if key not in {"verifiedOn", "addedOn"}}
+
+
+def refresh(*, client: Client, as_of: datetime, publish: bool, automation_report: Path | None = None) -> int:
     config = load(DATA / "catalog.json")
     sources = load(DATA / "sources.json")
     indexed = {source["id"]: source for source in sources}
@@ -148,13 +158,14 @@ def refresh(*, client: Client, as_of: datetime, publish: bool) -> int:
         rows = load(path)
         incoming.extend(rows)
     approvals = load(ROOT / "collector" / "adapters.json")
+    fresh = []
     old_health = {item["source"]: item for item in load(REPORT / "health.json")} if (REPORT / "health.json").exists() else {}
     old_links = load(REPORT / "discovery-links.json") if (REPORT / "discovery-links.json").exists() else []
     for approval in approvals:
         ident = approval["source"]
         if client.network:
             result, observed = access(indexed[ident], approval, client)
-            incoming.extend(result.deals)
+            fresh.extend(result.deals)
             links.extend(result.links if observed["status"] == "ok" else [row for row in old_links if row["source"] == ident])
             health.append({"source": ident, "adapter": approval["adapter"], "endpoint": approval["endpoint"], **observed})
         else:
@@ -162,12 +173,41 @@ def refresh(*, client: Client, as_of: datetime, publish: bool) -> int:
     if not client.network:
         links = old_links
 
-    deals, added, rejected = merge(existing, incoming, indexed, config, as_of)
+    previous_snapshot = utc(config["snapshot"])
+    next_config = {**config, "season": max(config["season"], as_of.year)}
+    deals, added, rejected = merge(existing, incoming, indexed, next_config, as_of, fresh=fresh)
+    # Keep the displayed season until there is an offer for the newer season.
+    config["season"] = max([config["season"], *(deal["season"] for deal in deals)])
+
+    if automation_report is not None:
+        previous = {deal["id"]: deal for deal in existing}
+        candidates = {deal["id"]: deal for deal in deals}
+        availability_changes = sum(
+            status(deal, previous_snapshot) != status(candidates[ident], as_of)
+            for ident, deal in previous.items() if ident in candidates
+        )
+        material_changes = sum(
+            ident not in previous or material_deal(deal) != material_deal(previous[ident])
+            for ident, deal in candidates.items()
+        )
+        failed = bool(rejected) or any(row["status"] != "ok" for row in health) or not previous.keys() <= candidates.keys()
+        outcome = "failed" if failed else "changed" if material_changes or availability_changes else "unchanged"
+        automation_report.parent.mkdir(parents=True, exist_ok=True)
+        atomic_json(automation_report, {
+            "checkedAt": as_of.isoformat().replace("+00:00", "Z"), "outcome": outcome,
+            "materialDealChanges": material_changes, "availabilityChanges": availability_changes,
+            "retainedDeals": len(deals), "newDealIds": added, "rejected": rejected,
+            "sourceHealth": health, "discoveryLinks": links,
+        })
+        print(f"Collection outcome: {outcome} ({material_changes} offer changes, {availability_changes} availability changes)")
+        if outcome != "changed":
+            return int(failed)
+
     if rejected:
         for message in rejected:
             print(message, file=sys.stderr)
         return 1
-    previous = {item["id"]: item for item in incoming if item.get("addedOn") == as_of.date().isoformat()}
+    previous = {item["id"]: item for item in incoming + fresh if item.get("addedOn") == as_of.date().isoformat()}
     totals = Counter(status(deal, as_of) for deal in deals)
     summary = {"asOf": as_of.isoformat().replace("+00:00", "Z"), "sources": source_summary(sources),
                "deals": {"total": len(deals), "newActive": sum(row["id"] in previous and status(row, as_of) == "active-window" for row in deals),
@@ -177,7 +217,6 @@ def refresh(*, client: Client, as_of: datetime, publish: bool) -> int:
         print(json.dumps({**summary, "newIds": added}, indent=2))
         return 0
 
-    previous_snapshot = utc(config["snapshot"])
     if previous_snapshot.date() != as_of.date():
         archive_snapshot(existing, previous_snapshot, preserve=True)
     config["snapshot"] = summary["asOf"]
@@ -204,10 +243,14 @@ def main() -> int:
     parser.add_argument("mode", choices=("refresh", "research"))
     parser.add_argument("--network", action="store_true", help="Allow outbound requests using the environment's normal network settings")
     parser.add_argument("--publish", action="store_true", help="Write catalog artifacts for review")
+    parser.add_argument("--automation-report", type=Path,
+                        help="Write run diagnostics and update catalog only for successful, meaningful changes")
     parser.add_argument("--as-of", help="UTC timestamp for the refresh")
     parser.add_argument("--count", type=int, default=190, help="Candidate survey limit")
     parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
+    if args.automation_report and (args.mode != "refresh" or not args.network or not args.publish):
+        parser.error("Automation reports require refresh --network --publish")
     client = Client(CACHE, network=args.network)
     if args.mode == "research":
         if not args.network or not 1 <= args.count <= 250 or not 1 <= args.workers <= 12:
@@ -223,7 +266,7 @@ def main() -> int:
         parser.error(str(error))
     if as_of > now or as_of < utc(load(DATA / "catalog.json")["snapshot"]):
         parser.error("The refresh timestamp must be between the current catalog snapshot and now")
-    return refresh(client=client, as_of=as_of, publish=args.publish)
+    return refresh(client=client, as_of=as_of, publish=args.publish, automation_report=args.automation_report)
 
 
 if __name__ == "__main__":

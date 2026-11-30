@@ -10,7 +10,7 @@
 | [Source validation](collection/README.md) · [Collector health](collection/health.json) | Survey results, checked endpoints, and collection counts |
 | [Category datasets](categories/) · [Dated archives](archives/) | Category exports and prior snapshots with availability at the time of export |
 
-JSON is the canonical data format. CSV encodes multiple markets or categories with a pipe separator and source channels as JSON. CSV exports prefix potentially executable spreadsheet expressions with an apostrophe. Empty CSV fields correspond to omitted or null JSON values.
+JSON is the canonical data format. CSV encodes multiple markets or categories with a pipe separator and source channels as JSON. CSV exports prefix potentially executable spreadsheet expressions with an apostrophe. Empty CSV fields correspond to omitted or null JSON values. The deal CSV's `statusAtSnapshot` uses the same stored timestamp as the README tables.
 
 `GLOBAL` means broadly relevant for discovery. Merchant restrictions can still apply. Numeric prices use ISO currency codes and minor units. For example, USD `2988` means $29.88. The price period indicates how often the amount is billed. `renewalMinor` is the published price for a later billing period of the same length.
 

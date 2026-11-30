@@ -133,6 +133,12 @@ try {
     'data/collection/validation.json', `data/archives/${catalog.season}/${catalog.snapshot.slice(0, 10)}.json`,
     `deals/${couponDeal.id}/`];
   for (const route of expected) assert.equal((await desktop.request.get(url(route))).status(), 200, route);
+
+  await page.goto(url('open-data/#catalog-updates'), { waitUntil: 'domcontentloaded' });
+  const updates = page.getByRole('region', { name: 'Catalog updates' });
+  assert.equal(await updates.locator('time').getAttribute('datetime'), catalog.snapshot);
+  assert.equal(await updates.getByRole('img', { name: /workflow status/ }).count(), 3);
+  assert.ok((await (await desktop.request.get(url('data/deals.csv'))).text()).split('\n')[0].includes('"statusAtSnapshot"'));
   await page.goto(url('sources/'));
   await page.getByLabel('Reviewed only').check();
   await page.getByLabel('Market', { exact: true }).selectOption('DE');

@@ -1,7 +1,9 @@
 """Catalog records, duplicate checks, and dated availability."""
 from __future__ import annotations
 
+from collections.abc import Iterable
 from datetime import date, datetime
+from itertools import chain, repeat
 import math
 import re
 import unicodedata
@@ -102,10 +104,13 @@ def validate(deal: dict, sources: dict[str, dict], config: dict, as_of: datetime
 
 
 def merge(existing: list[dict], incoming: list[dict], sources: dict, config: dict,
-          as_of: datetime) -> tuple[list[dict], list[str], list[str]]:
+          as_of: datetime, *, fresh: Iterable[dict] = ()) -> tuple[list[dict], list[str], list[str]]:
     rows = {deal["id"]: deal for deal in existing}
     added, rejected = [], []
-    for deal in incoming:
+    for deal, live in chain(zip(incoming, repeat(False)), zip(fresh, repeat(True))):
+        if not isinstance(deal, dict):
+            rejected.append("Expected a deal object")
+            continue
         try:
             validate(deal, sources, config, as_of)
         except (KeyError, TypeError, ValueError) as error:
@@ -115,8 +120,20 @@ def merge(existing: list[dict], incoming: list[dict], sources: dict, config: dic
         if previous:
             if previous["source"] != deal["source"] or identity(previous) != identity(deal):
                 rejected.append(f"{deal['id']}: identifier conflict")
-            elif deal["verifiedOn"] > previous["verifiedOn"]:
-                rows[deal["id"]] = {**previous, **deal}
+            elif deal["verifiedOn"] > previous["verifiedOn"] or (live and deal["verifiedOn"] == previous["verifiedOn"]):
+                updated = {**previous, **deal}
+                if "addedOn" in previous:
+                    updated["addedOn"] = previous["addedOn"]
+                for prefix in ("starts", "ends"):
+                    for field, counterpart in (("At", "On"), ("On", "At")):
+                        if prefix + field in deal:
+                            updated.pop(prefix + counterpart, None)
+                try:
+                    validate(updated, sources, config, as_of)
+                except (KeyError, TypeError, ValueError) as error:
+                    rejected.append(f"{deal['id']}: invalid merged offer: {error}")
+                else:
+                    rows[deal["id"]] = updated
             continue
         duplicate = any(identity(other) == identity(deal) and
                         (other["source"] == deal["source"] or canonical_link(other["url"]) == canonical_link(deal["url"]))
