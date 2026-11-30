@@ -143,6 +143,7 @@ Reviewed dates record discovery evidence. Leads need review. API and feed links 
 | [Hacker Newsletter](<https://hackernewsletter.com/>) | newsletter | Developer tools | Lead | — |
 | [Hetzner](<https://hetzner.com>) | merchant | Hosting, VPS and cloud | Lead | — |
 | [Hilton](<https://hilton.com>) | merchant | Travel | Lead | — |
+| [HOL](<https://hol.org>) | merchant | Cybersecurity | 2026-11-29 | — |
 | [Hostinger](<https://www.hostinger.com/tutorials/what-is-black-friday/>) | merchant | Hosting, VPS and cloud, Domains and SSL | 2026-11-29 | — |
 | [How-To Geek](<https://www.howtogeek.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | — |
 | [HP](<https://hp.com/shop>) | merchant | Electronics and hardware | Lead | — |
