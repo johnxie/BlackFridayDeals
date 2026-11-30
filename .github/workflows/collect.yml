@@ -37,7 +37,7 @@ jobs:
           SALE_LATE_DAYS: ${{ vars.DEALS_SALE_LATE_DAYS }}
         run: python -m collector.schedule "$TRIGGER"
 
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         if: steps.calendar.outputs.enabled == 'true'
         with:
           node-version: '24'
