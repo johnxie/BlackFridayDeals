@@ -3,8 +3,9 @@ import { BadgeCheck, Bookmark, Share2, Copy, Link2, MapPin, Clock3 } from '@luci
 import CategoryIcon from './CategoryIcon.astro';
 import { path } from '../lib/catalog.ts';
 import { availability, currentOfferAction, formatMoney, isFree, isLifetime, type SearchableDeal } from '../lib/deals.ts';
-interface Props { deal: SearchableDeal; now: number }
-const { deal, now } = Astro.props;
+interface Props { deal: SearchableDeal; now: number; detail?: boolean }
+const { deal, now, detail = false } = Astro.props;
+const Heading = detail ? 'h2' : 'h3';
 const href = path('deals/' + deal.id);
 const state = availability(deal, now);
 const currentAction = currentOfferAction(state);
@@ -23,7 +24,7 @@ const displayEnd = end && new Intl.DateTimeFormat('en', {
       <button type="button" class="icon-button" data-bookmark={deal.id} aria-pressed="false" aria-label={`Save ${deal.name}`} title="Save deal"><Bookmark size={16} aria-hidden="true" /></button>
     </div>
   </div>
-  <h3><a href={href}>{deal.name}</a></h3>
+  <Heading class="deal-name"><a href={href} data-track-deal={deal.id}>{deal.name}</a></Heading>
   {deal.description && <p class="deal-description">{deal.description}</p>}
   <p class="deal-offer">{deal.offer}</p>
   {(price || isFree(deal) || isLifetime(deal)) && <p class="deal-price">
@@ -41,6 +42,6 @@ const displayEnd = end && new Intl.DateTimeFormat('en', {
   </dl>
   <div class="deal-bottom">
     <div class="attribution"><span data-deal-status data-state={state}>{state}</span><span>Source: {deal.sourceName}</span></div>
-    <a class="button button-quiet visit" href={deal.url} rel="noopener noreferrer"><span data-visit-label>{currentAction ? 'Visit deal' : 'View merchant page'}</span> <Link2 size={14} aria-hidden="true" /></a>
+    <a class="button button-quiet visit" href={deal.url} rel="noopener noreferrer" data-track-deal={deal.id} data-merchant><span data-visit-label>{currentAction ? 'Visit deal' : 'View merchant page'}</span> <Link2 size={14} aria-hidden="true" /></a>
   </div>
 </article>

@@ -10,7 +10,7 @@
 
 **Find offers worth checking before you buy.** Deal Index is a community-maintained directory of Black Friday and Cyber Monday deals. Compare AI tools, developer tools, SaaS subscriptions, hosting, and lifetime deals with merchant links, published deadlines, and eligibility by market. Search and save deals in your browser, or download the catalog for your own research.
 
-**[Explore Deal Index website](https://vidhyav656.github.io/BlackFridayDeals/)** · [Browse Black Friday & Cyber Monday 2026](https://vidhyav656.github.io/BlackFridayDeals/black-friday/2026/) · [Download open data](data/README.md)
+**[Explore Deal Index website](https://vidhyav656.github.io/BlackFridayDeals/?utm_source=github&utm_medium=referral&utm_campaign=deal-index-launch&utm_content=readme)** · [Software deal guides](https://vidhyav656.github.io/BlackFridayDeals/guides/) · [Season archive](https://vidhyav656.github.io/BlackFridayDeals/black-friday/) · [Download open data](data/README.md)
 
 If the directory helps you find a deal, use the **Star** button at the top of this repository so you can find it again next season.
 
@@ -24,7 +24,7 @@ If the directory helps you find a deal, use the **Star** button at the top of th
 
 **By market** · [United States](https://vidhyav656.github.io/BlackFridayDeals/countries/us/) · [India](https://vidhyav656.github.io/BlackFridayDeals/countries/in/) · [United Kingdom](https://vidhyav656.github.io/BlackFridayDeals/countries/gb/) · [Canada](https://vidhyav656.github.io/BlackFridayDeals/countries/ca/) · [Australia](https://vidhyav656.github.io/BlackFridayDeals/countries/au/) · [All markets and sources](docs/countries.md)
 
-At the catalog snapshot, **33** of **37** 2026 records were within published windows. The source registry has **506** entries, including **79** with reviewed discovery evidence.
+At the catalog snapshot, **31** of **41** 2026 records were within published windows. The source registry has **510** entries, including **83** with reviewed discovery evidence.
 
 ## Contribute
 
@@ -34,13 +34,12 @@ One merchant link with clear terms is enough to get started. For a first pull re
 
 ## 2026 offers within their published windows
 
-Last successful catalog update at **2026-11-30T14:58:48Z**. [Collection run history](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/collect.yml) includes checks that found no catalog changes.
+Last successful catalog update at **2026-12-01T15:23:43Z**. [Collection run history](https://github.com/vidhyav656/BlackFridayDeals/actions/workflows/collect.yml) includes checks that found no catalog changes.
 
 Check the merchant page before buying. Global discovery covers broadly relevant listings whose checkout eligibility can vary by country.
 
 | Product | Category | Markets | Offer | Terms | Ends | Status | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Amazon Singapore Black Friday Sale](<https://www.aboutamazon.sg/news/retail/the-amazon-black-friday-sale-is-here-up-to-40-off-hundreds-of-thousands-of-deals>) | E-commerce | SG | Up to 40% off selected products | Singapore storefront. Product selection and stock vary across the sale. | 2026-11-30T15:59:00Z | Within published window | 2026-11-29 |
 | [AppSumo Black Friday marketplace](<https://appsumo.com/blackfriday/>) | Lifetime deals | GLOBAL | 10% off sitewide or 19% for Plus members | AppSumo Plus members get the larger discount. Individual product offers can have separate eligibility and deadlines. | 2026-12-01T18:00:00Z | Within published window | 2026-11-30 |
 | [Arturia Analog Lab Pro](<https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026>) | Photography, video and audio | GLOBAL | 50% off the published software price | The merchant notes account-specific pricing based on registered products. Check the store while signed in for your price. | 2026-12-08 | Within published window | 2026-11-30 |
 | [Arturia FX Collection 6 Pro](<https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026>) | Photography, video and audio | GLOBAL | 50% off the published software price | The merchant notes account-specific pricing based on registered products. Check the store while signed in for your price. | 2026-12-08 | Within published window | 2026-11-30 |
@@ -55,7 +54,6 @@ Check the merchant page before buying. Global discovery covers broadly relevant 
 | [Elementor One Growth annual](<https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/>) | WordPress and plugins | GLOBAL | 28% off the one-year plan | The merchant lists $216 for one year on eligible purchases and upgrades. Regular renewals are excluded. | 2026-12-02T04:59:00Z | Within published window | 2026-11-30 |
 | [ElevenLabs Creator annual](<https://elevenlabs.io/black-friday-promo>) | AI tools and subscriptions | GLOBAL | 55% off the first year | The merchant lists a first-year price of $99. Regular pricing applies at renewal. Check plan eligibility. | 2026-12-02T04:59:00Z | Within published window | 2026-11-30 |
 | [ElevenLabs Pro annual](<https://elevenlabs.io/black-friday-promo>) | AI tools and subscriptions | GLOBAL | Up to 55% off the first year | Eligible new subscribers or upgrades get 55%. Switching from Pro monthly to annual gets 50%. The promotion is for the web plan. | 2026-12-02T04:59:00Z | Within published window | 2026-11-30 |
-| [Epic Games Store Black Friday Sale](<https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026>) | Gaming | GLOBAL | Discounts on selected PC games | Titles and prices may vary by store region. | 2026-12-01T15:00:00Z | Within published window | 2026-11-29 |
 | [Expedia UAE Black Friday hotel sale](<https://www.expedia.ae/blackfriday>) | Travel | AE | Up to 50% off select hotels | Book by 11:59 p.m. in the property's local time. Eligible stays run through December 30, 2027. Availability and member pricing vary. | 2026-12-03 | Within published window | 2026-11-29 |
 | [JetBrains individual subscriptions](<https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/>) | Developer tools | GLOBAL | 40% off eligible new subscriptions or upgrades | Code BF2026. Individual plans only. Regular renewals are excluded. See the merchant for multi-year options. | 2026-12-02 | Within published window | 2026-11-29 |
 | [Namecheap .ai registration](<https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/>) | Domains and SSL | GLOBAL | 13% off .ai registration, quoted per year | Code THEGAMESTLD26. A two-year minimum registration applies. The merchant shows a USD 77.98 annual rate. Use the registration code at checkout. The code covers up to five domains. Renewal pricing can differ. | 2026-12-05T04:59:00Z | Within published window | 2026-11-30 |
@@ -76,13 +74,13 @@ Check the merchant page before buying. Global discovery covers broadly relevant 
 
 ## Source directory
 
-506 entries across 455 publisher groups and 19 named markets and regions. 79 entries have reviewed evidence. The rest are leads for research and contributions.
+510 entries across 456 publisher groups and 19 named markets and regions. 83 entries have reviewed evidence. The rest are leads for research and contributions.
 
 [Global discovery](SOURCES.md#global) · [United States](SOURCES.md#us) · [India](SOURCES.md#in) · [Canada](SOURCES.md#ca) · [United Kingdom](SOURCES.md#gb) · [Australia](SOURCES.md#au) · [Germany](SOURCES.md#de) · [France](SOURCES.md#fr) · [Spain](SOURCES.md#es) · [European Union](SOURCES.md#eu) · [Brazil](SOURCES.md#br) · [Mexico](SOURCES.md#mx) · [Singapore](SOURCES.md#sg) · [United Arab Emirates](SOURCES.md#ae) · [Netherlands](SOURCES.md#nl) · [Japan](SOURCES.md#jp) · [New Zealand](SOURCES.md#nz) · [South Africa](SOURCES.md#za) · [Austria](SOURCES.md#at) · [Poland](SOURCES.md#pl)
 
 ## Seasons
 
-- [2026 website edition](https://vidhyav656.github.io/BlackFridayDeals/black-friday/2026/) · [2026 GitHub archive](seasons/2026.md)
+- [2026 GitHub archive](seasons/2026.md)
 
 ## Reuse and contribute
 
@@ -95,7 +93,7 @@ npm run sources -- --market IN --reviewed
 npm run check
 ```
 
-See [contribution guidelines](CONTRIBUTING.md), the [collection system](docs/collection.md), [deployment setup](docs/deployment.md), the [source validation report](data/collection/README.md), and the [implementation roadmap](docs/roadmap.md).
+See [contribution guidelines](CONTRIBUTING.md), [release notes](CHANGELOG.md), the [roadmap](ROADMAP.md), the [collection system](docs/collection.md), [deployment setup](docs/deployment.md), and the [growth and measurement guide](GROWTH.md).
 
 ## Community
 

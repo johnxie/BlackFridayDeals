@@ -1,10 +1,10 @@
 # Source validation report
 
-Snapshot at 2026-11-30T14:58:48Z UTC.
+Snapshot at 2026-12-01T15:23:43Z UTC.
 
 | Measurement | Count |
 | --- | ---: |
-| Registry entries | 506 |
+| Registry entries | 510 |
 | Researched source entries | 195 |
 | Distinct evidence hostnames | 191 |
 | Confirmed deal-related sources | 101 |
@@ -13,12 +13,12 @@ Snapshot at 2026-11-30T14:58:48Z UTC.
 | Source pages disallowed by robots | 0 |
 | Published terms or policy links located | 93 |
 | Terms links unlocated | 102 |
-| Registry entries pending research | 311 |
-| Deal records retained | 37 |
-| Newly collected eligible offers within published windows | 28 |
-| All deals within published windows | 33 |
-| Deals with unconfirmed expiry | 3 |
-| Expired deals retained | 1 |
+| Registry entries pending research | 315 |
+| Deal records retained | 41 |
+| Newly collected eligible offers within published windows | 0 |
+| All deals within published windows | 31 |
+| Deals with unconfirmed expiry | 7 |
+| Expired deals retained | 3 |
 | API or feed discovery links | 20 |
 
 A confirmation records deal-related evidence, such as an official promotion page, a reviewed source page, or documented deal API. Reachability alone does not grant reuse.

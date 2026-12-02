@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Shell from '../../layouts/Shell.astro';
+import DealBrowser from '../../components/DealBrowser.astro';
+import { deals, seasons } from '../../lib/catalog.ts';
+import { saleDates } from '../../lib/discovery.ts';
+export const getStaticPaths = (() => seasons.filter(year => year > 2026).flatMap(year => {
+  const offers = deals.filter(deal => deal.season === year && deal.event === 'cyber-monday');
+  return offers.length ? [{ params: { year: String(year) }, props: { year, offers } }] : [];
+})) satisfies GetStaticPaths;
+const { year, offers } = Astro.props;
+const title = `Cyber Monday Deals ${year}`;
+const description = 'Compare merchant-backed Cyber Monday software and technology offers, with eligibility and published deadlines.';
+const day = saleDates(year).monday.toISOString().slice(0, 10);
+---
+<Shell {title} {description} collection parents={[{ name: 'Season archive', route: 'black-friday' }]}>
+  <DealBrowser {title} {description} deals={offers} homeRoute={'cyber-monday/' + year}>
+    <div slot="intro" class="prose-panel mt-5"><p>Cyber Monday falls on <time datetime={day}>{day}</time>. Each merchant sets its own schedule.</p></div>
+  </DealBrowser>
+</Shell>

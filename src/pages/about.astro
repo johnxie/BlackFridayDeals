@@ -1,5 +1,6 @@
 ---
 import Shell from '../layouts/Shell.astro';
+import GitHubStar from '../components/GitHubStar.astro';
 import { path, repo } from '../lib/catalog.ts';
 ---
 <Shell title="About Deal Index" description="Learn how the Awesome Black Friday and Cyber Monday Deals project sources, verifies, and archives deals.">
@@ -7,5 +8,7 @@ import { path, repo } from '../lib/catalog.ts';
   <div class="prose-panel"><h2>How the catalog works</h2><p>Offers link to official merchant evidence and show the date it was checked. Published deadlines are shown when available. Prices, eligibility, and stock can change at the merchant.</p>
   <p>The <a href={path('sources')}>source directory</a> includes both reviewed publishers and research leads. Published data is available in <a href={path('open-data')}>JSON and CSV</a>.</p>
   <p>Bookmarks and the theme setting are stored in your browser. The website runs on GitHub Pages and needs no account or database. Sending a submission takes you to GitHub.</p>
-  <p><a href={repo}>View the source on GitHub</a> or <a href={path('submit')}>submit a deal or correction</a>.</p></div></div>
+  <p>The optional analytics integration records page and interaction totals without analytics cookies. Only predefined general searches and campaign values are eligible. Global Privacy Control and Do Not Track disable measurement on your browser. Newsletter email addresses, when subscriptions are enabled, go to the newsletter service.</p>
+  <p><a href={path('submit')} data-track-submit="page">Submit a deal or correction</a>. <a href={repo + '/blob/main/CHANGELOG.md'}>Read release notes</a> or <a href={repo + '/blob/main/ROADMAP.md'}>see the roadmap</a>.</p>
+  <GitHubStar placement="about" /></div></div>
 </Shell>

@@ -27,6 +27,7 @@ if (root) {
         const item = document.createElement('li');
         const link = document.createElement('a');
         link.href = new URL(encodeURIComponent(deal.id) + '/', form.action).href;
+        link.dataset.trackDeal = deal.id;
         link.textContent = deal.name;
         item.append(link);
         return item;

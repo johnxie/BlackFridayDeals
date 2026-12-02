@@ -21208,5 +21208,165 @@
         "note": "Automated reuse has not been assessed."
       }
     }
+  },
+  {
+    "id": "apple-creator-studio",
+    "name": "Apple",
+    "publisher": "apple",
+    "kind": "merchant",
+    "url": "https://creatorstudio.apple.com/info/student",
+    "reviewedOn": "2026-12-01",
+    "markets": [
+      "US"
+    ],
+    "categories": [
+      "apps"
+    ],
+    "channels": [
+      {
+        "type": "web",
+        "url": "https://creatorstudio.apple.com/info/student"
+      }
+    ],
+    "collection": {
+      "method": "manual",
+      "status": "not-researched",
+      "verifiedOn": null,
+      "evidenceUrl": "https://creatorstudio.apple.com/info/student",
+      "httpStatus": null,
+      "robots": {
+        "url": "https://creatorstudio.apple.com/robots.txt",
+        "status": "not-checked"
+      },
+      "terms": {
+        "url": null,
+        "status": "not-located"
+      },
+      "reuse": {
+        "status": "unconfirmed",
+        "evidenceUrl": null,
+        "note": "Automated reuse has not been assessed."
+      }
+    }
+  },
+  {
+    "id": "jetbrains-education",
+    "name": "JetBrains Education",
+    "publisher": "jetbrains",
+    "kind": "merchant",
+    "url": "https://www.jetbrains.com/academy/student-pack/",
+    "reviewedOn": "2026-12-01",
+    "markets": [
+      "GLOBAL"
+    ],
+    "categories": [
+      "education"
+    ],
+    "channels": [
+      {
+        "type": "web",
+        "url": "https://www.jetbrains.com/academy/student-pack/"
+      }
+    ],
+    "collection": {
+      "method": "manual",
+      "status": "not-researched",
+      "verifiedOn": null,
+      "evidenceUrl": "https://www.jetbrains.com/academy/student-pack/",
+      "httpStatus": null,
+      "robots": {
+        "url": "https://www.jetbrains.com/robots.txt",
+        "status": "not-checked"
+      },
+      "terms": {
+        "url": null,
+        "status": "not-located"
+      },
+      "reuse": {
+        "status": "unconfirmed",
+        "evidenceUrl": null,
+        "note": "Automated reuse has not been assessed."
+      }
+    }
+  },
+  {
+    "id": "setapp-education",
+    "name": "Setapp Education",
+    "publisher": "setapp",
+    "kind": "merchant",
+    "url": "https://app.setapp.com/educational-discount",
+    "reviewedOn": "2026-12-01",
+    "markets": [
+      "GLOBAL"
+    ],
+    "categories": [
+      "apps"
+    ],
+    "channels": [
+      {
+        "type": "web",
+        "url": "https://app.setapp.com/educational-discount"
+      }
+    ],
+    "collection": {
+      "method": "manual",
+      "status": "not-researched",
+      "verifiedOn": null,
+      "evidenceUrl": "https://app.setapp.com/educational-discount",
+      "httpStatus": null,
+      "robots": {
+        "url": "https://app.setapp.com/robots.txt",
+        "status": "not-checked"
+      },
+      "terms": {
+        "url": null,
+        "status": "not-located"
+      },
+      "reuse": {
+        "status": "unconfirmed",
+        "evidenceUrl": null,
+        "note": "Automated reuse has not been assessed."
+      }
+    }
+  },
+  {
+    "id": "tidycal",
+    "name": "TidyCal",
+    "publisher": "appsumo",
+    "kind": "merchant",
+    "url": "https://tidycal.com/pricing",
+    "reviewedOn": "2026-12-01",
+    "markets": [
+      "GLOBAL"
+    ],
+    "categories": [
+      "saas"
+    ],
+    "channels": [
+      {
+        "type": "web",
+        "url": "https://tidycal.com/pricing"
+      }
+    ],
+    "collection": {
+      "method": "manual",
+      "status": "not-researched",
+      "verifiedOn": null,
+      "evidenceUrl": "https://tidycal.com/pricing",
+      "httpStatus": null,
+      "robots": {
+        "url": "https://tidycal.com/robots.txt",
+        "status": "not-checked"
+      },
+      "terms": {
+        "url": null,
+        "status": "not-located"
+      },
+      "reuse": {
+        "status": "unconfirmed",
+        "evidenceUrl": null,
+        "note": "Automated reuse has not been assessed."
+      }
+    }
   }
 ]

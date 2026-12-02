@@ -8,7 +8,7 @@ Pick a category to check merchant evidence and compare published terms. Category
 | --- | --- | --- | --- |
 | AI tools and subscriptions | 2 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/ai/>) | [JSON](../data/categories/ai.json) |
 | Developer tools | 2 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/developer-tools/>) | [JSON](../data/categories/developer-tools.json) |
-| SaaS and micro SaaS | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/saas/>) | [JSON](../data/categories/saas.json) |
+| SaaS and micro SaaS | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/saas/>) | [JSON](../data/categories/saas.json) |
 | UI kits and templates | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/ui-templates/>) | [JSON](../data/categories/ui-templates.json) |
 | Software and productivity | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/software-productivity/>) | [JSON](../data/categories/software-productivity.json) |
 | Hosting, VPS and cloud | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/hosting-cloud/>) | [JSON](../data/categories/hosting-cloud.json) |
@@ -19,16 +19,16 @@ Pick a category to check merchant evidence and compare published terms. Category
 | Design and marketing | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/design-marketing/>) | [JSON](../data/categories/design-marketing.json) |
 | SEO tools | 2 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/seo/>) | [JSON](../data/categories/seo.json) |
 | No-code and low-code | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/no-code/>) | [JSON](../data/categories/no-code.json) |
-| Mac, Windows, Linux and mobile apps | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/apps/>) | [JSON](../data/categories/apps.json) |
+| Mac, Windows, Linux and mobile apps | 2 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/apps/>) | [JSON](../data/categories/apps.json) |
 | Electronics and hardware | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/hardware/>) | [JSON](../data/categories/hardware.json) |
 | Gaming | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/gaming/>) | [JSON](../data/categories/gaming.json) |
-| Courses, books and certifications | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/education/>) | [JSON](../data/categories/education.json) |
+| Courses, books and certifications | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/education/>) | [JSON](../data/categories/education.json) |
 | Photography, video and audio | 4 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/photo-video/>) | [JSON](../data/categories/photo-video.json) |
 | Fashion and lifestyle | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/fashion-lifestyle/>) | [JSON](../data/categories/fashion-lifestyle.json) |
 | Travel | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/travel/>) | [JSON](../data/categories/travel.json) |
 | E-commerce | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/ecommerce/>) | [JSON](../data/categories/ecommerce.json) |
-| Lifetime deals | 4 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/lifetime-deals/>) | [JSON](../data/categories/lifetime-deals.json) |
-| Free products and services | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/free/>) | [JSON](../data/categories/free.json) |
+| Lifetime deals | 5 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/lifetime-deals/>) | [JSON](../data/categories/lifetime-deals.json) |
+| Free products and services | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/free/>) | [JSON](../data/categories/free.json) |
 | Coupons | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/coupons/>) | [JSON](../data/categories/coupons.json) |
 
 [Data guide](../data/README.md) · [Contributor guide](../CONTRIBUTING.md)

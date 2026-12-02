@@ -1,0 +1,18 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { path } from '../../lib/catalog.ts';
+import { guides } from '../../lib/offer-guides.ts';
+---
+<Shell title="Software deal guides" description="Browse verified software offers by use case, market, and sale season." collection>
+  <div class="wrap page">
+    <header class="page-header"><h1>Software deal guides</h1><p>Compare eligibility, billing terms, and published deadlines before you buy.</p></header>
+    <nav class="directory-grid" aria-label="Deal guides">
+      {guides.map(guide => <a href={path('guides/' + guide.slug)}>{guide.title}</a>)}
+      <a href={path('categories/ai')} data-track-category="ai">AI tool discounts</a>
+      <a href={path('categories/developer-tools')} data-track-category="developer-tools">Developer tool deals</a>
+      <a href={path('categories/hosting-domains')} data-track-category="hosting-domains">Hosting and domain deals</a>
+      <a href={path('countries')}>Deals by country</a>
+      <a href={path('black-friday')}>Black Friday &amp; Cyber Monday archive</a>
+    </nav>
+  </div>
+</Shell>
