@@ -979,5 +979,28 @@
     "pricingType": "lifetime",
     "startsOn": "2026-11-23",
     "endsOn": "2026-12-06"
+  },
+  {
+    "id": "taskade-cyber-yearly-2026",
+    "source": "taskade",
+    "name": "Taskade yearly plans",
+    "category": "ai",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "cyber-monday",
+    "offer": "30% off the first invoice on yearly plans",
+    "terms": "Taskade Genesis turns one prompt into a working app. Taskade EVE is the agent in the workspace. New subscribers only. Type CYBER on the payment page at checkout. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Offer ends December 31, 2026, 11:59 PM Pacific.",
+    "code": "CYBER",
+    "verifiedOn": "2026-12-03",
+    "addedOn": "2026-12-03",
+    "url": "https://www.taskade.com/pricing",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://www.taskade.com/pricing"
+    },
+    "discountPercent": 30,
+    "endsOn": "2026-12-31"
   }
 ]

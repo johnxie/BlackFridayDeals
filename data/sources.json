@@ -2848,7 +2848,7 @@
   },
   {
     "id": "buscape",
-    "name": "Buscapé",
+    "name": "Buscap\u00e9",
     "publisher": "buscape",
     "kind": "aggregator",
     "categories": [
@@ -6280,7 +6280,7 @@
   },
   {
     "id": "el-corte-ingles",
-    "name": "El Corte Inglés",
+    "name": "El Corte Ingl\u00e9s",
     "publisher": "el-corte-ingles",
     "kind": "merchant",
     "categories": [
@@ -11502,7 +11502,7 @@
   },
   {
     "id": "meliuz",
-    "name": "Méliuz",
+    "name": "M\u00e9liuz",
     "publisher": "meliuz",
     "kind": "merchant",
     "categories": [
@@ -14246,7 +14246,7 @@
   },
   {
     "id": "preisjager",
-    "name": "Preisjäger",
+    "name": "Preisj\u00e4ger",
     "publisher": "pepper",
     "kind": "aggregator",
     "categories": [
@@ -16654,7 +16654,7 @@
   },
   {
     "id": "sears-mexico",
-    "name": "Sears México",
+    "name": "Sears M\u00e9xico",
     "publisher": "sears-mexico",
     "kind": "merchant",
     "categories": [
@@ -18426,6 +18426,57 @@
     }
   },
   {
+    "id": "taskade",
+    "name": "Taskade",
+    "publisher": "taskade",
+    "kind": "merchant",
+    "categories": [
+      "ai",
+      "software-productivity",
+      "saas"
+    ],
+    "markets": [
+      "GLOBAL"
+    ],
+    "url": "https://www.taskade.com/pricing",
+    "reviewedOn": "2026-12-03",
+    "channels": [
+      {
+        "type": "web",
+        "url": "https://www.taskade.com"
+      },
+      {
+        "type": "web",
+        "url": "https://www.taskade.com/pricing"
+      }
+    ],
+    "collection": {
+      "method": "manual",
+      "status": "confirmed",
+      "verifiedOn": "2026-12-03",
+      "evidenceUrl": "https://www.taskade.com/pricing",
+      "httpStatus": null,
+      "robots": {
+        "url": "https://www.taskade.com/robots.txt",
+        "httpStatus": null,
+        "checkedAt": null,
+        "status": "not-checked",
+        "allowed": null,
+        "delaySeconds": null
+      },
+      "terms": {
+        "url": null,
+        "status": "not-located"
+      },
+      "reuse": {
+        "status": "unconfirmed",
+        "evidenceUrl": null,
+        "note": "Vendor-submitted listing. Affiliate relationship disclosed in the pull request."
+      },
+      "verificationBasis": "Public pricing page reviewed 2026-12-03."
+    }
+  },
+  {
     "id": "tata-cliq",
     "name": "Tata CLiQ",
     "publisher": "tata-cliq",
@@ -20042,7 +20093,7 @@
   },
   {
     "id": "walmart-mexico",
-    "name": "Walmart México",
+    "name": "Walmart M\u00e9xico",
     "publisher": "walmart-mexico",
     "kind": "merchant",
     "categories": [
