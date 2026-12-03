@@ -299,6 +299,7 @@ Reviewed dates record editorial evidence. The [source validation report](data/co
 | [TablePlus](<https://tableplus.com>) | indie | Developer tools | Lead | manual | — |
 | [Tailwind Plus](<https://tailwindcss.com/plus>) | merchant | UI kits and templates | Lead | manual | — |
 | [Tally](<https://tally.so>) | indie | SaaS and micro SaaS | Lead | manual | — |
+| [Taskade](<https://www.taskade.com/pricing>) | merchant | AI tools and subscriptions, Software and productivity, SaaS and micro SaaS | 2026-12-03 | manual | — |
 | [TechRadar](<https://www.techradar.com/pro/black-friday/black-friday-web-hosting-deals>) | aggregator | Electronics and hardware, Hosting, VPS and cloud, Cybersecurity | 2026-11-29 | link-only | — |
 | [TextExpander](<https://textexpander.com>) | merchant | Software and productivity | Lead | manual | — |
 | [The Verge](<https://www.theverge.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |

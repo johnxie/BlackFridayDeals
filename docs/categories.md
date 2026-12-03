@@ -6,7 +6,7 @@ Pick a category to check merchant evidence and compare published terms. Category
 
 | Category | Records | Browse | Data |
 | --- | --- | --- | --- |
-| AI tools and subscriptions | 2 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/ai/>) | [JSON](../data/categories/ai.json) |
+| AI tools and subscriptions | 3 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/ai/>) | [JSON](../data/categories/ai.json) |
 | Developer tools | 2 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/developer-tools/>) | [JSON](../data/categories/developer-tools.json) |
 | SaaS and micro SaaS | 1 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/saas/>) | [JSON](../data/categories/saas.json) |
 | UI kits and templates | 0 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/categories/ui-templates/>) | [JSON](../data/categories/ui-templates.json) |

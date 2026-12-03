@@ -6,7 +6,7 @@ Offers explicitly assigned to a market are counted separately from global listin
 
 | Market | Code | Direct records | Registered sources | Browse |
 | --- | --- | --- | --- | --- |
-| Global discovery | GLOBAL | 37 | 335 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/countries/global/>) · [Sources](../SOURCES.md#global) |
+| Global discovery | GLOBAL | 38 | 336 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/countries/global/>) · [Sources](../SOURCES.md#global) |
 | United States | US | 1 | 30 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/countries/us/>) · [Sources](../SOURCES.md#us) |
 | India | IN | 0 | 18 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/countries/in/>) · [Sources](../SOURCES.md#in) |
 | Canada | CA | 1 | 12 | [Website](<https://vidhyav656.github.io/BlackFridayDeals/countries/ca/>) · [Sources](../SOURCES.md#ca) |
