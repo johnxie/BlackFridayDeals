@@ -6,7 +6,7 @@ import { categories, path } from '../../lib/catalog.ts';
 <Shell title="Deal categories" description="Browse seasonal offers by category, from AI and developer tools to software, gaming and education.">
   <div class="wrap page"><header class="page-header"><a href={path('deals')}>All deals</a><h1>Deal categories</h1><p>Browse seasonal offers by product or pricing category.</p></header>
   <nav class="directory-grid" aria-label="Deal categories">
-    <a href={path('categories/hosting-domains')}><CategoryIcon category="hosting" /> Hosting &amp; Domains</a>
-    {Object.entries(categories).map(([key, label]) => <a href={path('categories/' + key)}><CategoryIcon category={key} /> {label}</a>)}
+    <a href={path('categories/hosting-domains')} data-track-category="hosting-domains"><CategoryIcon category="hosting" /> Hosting &amp; Domains</a>
+    {Object.entries(categories).map(([key, label]) => <a href={path('categories/' + key)} data-track-category={key}><CategoryIcon category={key} /> {label}</a>)}
   </nav></div>
 </Shell>

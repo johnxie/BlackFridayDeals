@@ -2,13 +2,13 @@
 import type { GetStaticPaths } from 'astro';
 import Shell from '../../layouts/Shell.astro';
 import DealBrowser from '../../components/DealBrowser.astro';
-import { config, deals, markets, path, sources } from '../../lib/catalog.ts';
+import { markets, path, sources } from '../../lib/catalog.ts';
 import { marketGuides } from '../../lib/discovery.ts';
-import { matchesMarket } from '../../lib/deals.ts';
+import { countryDeals, indexMarket } from '../../lib/browse-index.ts';
 export const getStaticPaths = (() => Object.entries(markets).map(([key, label]) => ({ params: { country: key.toLowerCase() }, props: { key, label } }))) satisfies GetStaticPaths;
 const { key, label } = Astro.props;
 const title = key === 'GLOBAL' ? 'Global deals' : 'Deals in ' + label;
-const matches = deals.filter(deal => deal.season === config.season && matchesMarket(deal, key));
+const matches = countryDeals(key);
 const hasLocal = matches.some(deal => deal.markets.includes(key));
 const localCount = matches.filter(deal => deal.markets.includes(key)).length;
 const localSources = sources.filter(source => source.markets.includes(key)).length;
@@ -16,11 +16,11 @@ const description = key === 'GLOBAL' ? 'Browse broadly available offers. Merchan
   hasLocal ? `Browse offers listed for ${label}, alongside global listings. Check eligibility with the merchant.` :
   `The catalog has no offers specifically listed for ${label} yet. Browse global listings and check local eligibility with the merchant.`;
 ---
-<Shell title={key === 'GLOBAL' ? title : 'Black Friday & Cyber Monday deals in ' + label} {description} noindex={!hasLocal}>
+<Shell title={key === 'GLOBAL' ? title : 'Software and seasonal deals in ' + label} {description} noindex={!indexMarket(key)} collection parents={[{ name: 'Deals by country', route: 'countries' }]}>
   <DealBrowser {title} {description} deals={matches} homeRoute={'countries/' + key.toLowerCase()}>
     <div slot="intro" class="prose-panel mt-5">
       {marketGuides[key] && <p>{marketGuides[key]}</p>}
-      <p>{localCount} offers explicitly listed for {key === 'GLOBAL' ? 'global discovery' : label} in the {config.season} catalog.
+      <p>{localCount} offers explicitly listed for {key === 'GLOBAL' ? 'global discovery' : label} in the catalog.
       <a href={path('sources') + '?market=' + key}>{localSources} registered sources for this market</a>.</p>
     </div>
   </DealBrowser>

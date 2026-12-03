@@ -3,24 +3,25 @@ import type { GetStaticPaths } from 'astro';
 import Shell from '../../layouts/Shell.astro';
 import DealBrowser from '../../components/DealBrowser.astro';
 import ShareLinks from '../../components/ShareLinks.astro';
-import { config, deals, path, repo, seasons } from '../../lib/catalog.ts';
+import { config, path, repo, seasons } from '../../lib/catalog.ts';
+import { atBuild, yearDeals } from '../../lib/browse-index.ts';
 import { saleDates } from '../../lib/discovery.ts';
 import { availability } from '../../lib/deals.ts';
 
-export const getStaticPaths = (() => seasons.map(year => ({ params: { year: String(year) }, props: { year } }))) satisfies GetStaticPaths;
+export const getStaticPaths = (() => seasons.filter(year => yearDeals(year).length).map(year => ({ params: { year: String(year) }, props: { year } }))) satisfies GetStaticPaths;
 const { year } = Astro.props;
 const route = 'black-friday/' + year;
-const offers = deals.filter(deal => deal.season === year);
-const title = `Black Friday & Cyber Monday Deals ${year}`;
+const offers = yearDeals(year);
+const title = year === 2026 ? `Black Friday & Cyber Monday Deals ${year}` : `Black Friday Deals ${year}`;
 const description = year === config.season
-  ? `Browse ${year} Black Friday and Cyber Monday offers for AI tools, developer products, SaaS, and more. Compare merchant terms, markets, and deadlines.`
-  : `Browse the ${year} Black Friday and Cyber Monday archive for past offers, merchant evidence, and published terms.`;
+  ? `Browse ${title.toLowerCase()} for software, AI tools and technology. Compare merchant terms, markets, and deadlines.`
+  : `Browse the ${year} sale archive for past offers, merchant evidence, and published terms.`;
 const { friday, monday } = saleDates(year);
 const dateLabel = new Intl.DateTimeFormat('en', { month: 'long', day: 'numeric', timeZone: 'UTC' });
-const now = Date.now();
+const now = atBuild;
 const withinWindow = offers.filter(deal => availability(deal, now) === 'Within published window').length;
 ---
-<Shell {title} {description} noindex={offers.length === 0}>
+<Shell {title} {description} collection parents={[{ name: 'Season archive', route: 'black-friday' }]}>
   <DealBrowser {title} {description} deals={offers} homeRoute={route}>
     <div slot="intro" class="prose-panel mt-5">
       <p>Black Friday <time datetime={friday.toISOString().slice(0, 10)}>{dateLabel.format(friday)}</time> · Cyber Monday <time datetime={monday.toISOString().slice(0, 10)}>{dateLabel.format(monday)}</time>. Merchants set their own sale dates.</p>

@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "jetbrains-student-pack-2026",
+    "source": "jetbrains-education",
+    "name": "JetBrains Student Pack",
+    "category": "education",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "Free educational license for eligible students.",
+    "terms": "For non-commercial educational use. JetBrains requires eligibility verification and generally covers students enrolled in an accredited program of at least one full-time year.",
+    "pricingType": "free",
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://www.jetbrains.com/academy/student-pack/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://www.jetbrains.com/academy/student-pack/"
+    }
+  }
+]

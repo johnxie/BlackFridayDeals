@@ -134,7 +134,7 @@ button:disabled { cursor: not-allowed; opacity: .6; }
 .deal-actions { display: flex; gap: .32rem; margin-left: auto; }
 .deal-actions .icon-button { width: 33px; height: 33px; }
 .deal-category { font-weight: 600; font-size: .75rem; color: var(--muted); overflow-wrap: anywhere; }
-.deal-card h3 { font-size: 1.08rem; font-weight: 740; line-height: 1.32; letter-spacing: -.025em; margin-top: .13rem; overflow-wrap: anywhere; }
+.deal-name { font-size: 1.08rem; font-weight: 740; line-height: 1.32; letter-spacing: -.025em; margin-top: .13rem; overflow-wrap: anywhere; }
 .deal-card h3 a:hover { color: var(--accent); }
 .deal-offer { color: var(--accent); font-size: .89rem; font-weight: 720; }
 .deal-description { font-size: .86rem; line-height: 1.57; color: var(--muted); }
@@ -184,6 +184,13 @@ input[type="checkbox"] { appearance: auto; accent-color: #facc15; width: 1rem; h
 .source-card a:hover, .prose-panel a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
 .prose-panel .button-primary { color: var(--accent-ink); text-decoration: none; }
 .source-card p { font-size: .82rem; color: var(--muted); }
+.source-card { content-visibility: auto; contain-intrinsic-block-size: auto 9rem; }
+.breadcrumbs { padding-block-start: 1rem; font-size: .85rem; color: var(--muted); }
+.breadcrumbs ol, .star-callout { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .8rem; }
+.breadcrumbs li + li::before { content: '›' / ''; margin-inline-end: .55rem; }
+.breadcrumbs a { color: var(--accent); text-decoration: underline; }
+.star-callout small { color: var(--muted); }
+.star-callout { margin-block: .5rem; }
 .source-channels { display: flex; gap: .65rem; flex-wrap: wrap; color: var(--accent); font-size: .8rem; }
 .source-control { display: flex; flex-wrap: wrap; align-items: end; gap: .7rem; padding: .9rem; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
 .source-control label:first-child { flex: 2 0 min(100%, 220px); }

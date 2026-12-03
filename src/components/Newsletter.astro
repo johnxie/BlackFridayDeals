@@ -1,0 +1,55 @@
+---
+import { publicEndpoint } from '../lib/measurement.ts';
+const endpoint = publicEndpoint(import.meta.env.PUBLIC_NEWSLETTER_ENDPOINT);
+---
+{endpoint && <section class="prose-panel mt-5" aria-labelledby="newsletter-title" data-newsletter hidden>
+  <h2 id="newsletter-title">Get the next deal roundup</h2>
+  <p>By subscribing, you send your email to the newsletter service. The site keeps email addresses out of its analytics events.</p>
+  <form data-newsletter-form data-endpoint={endpoint}>
+    <label for="newsletter-email">Email address</label>
+    <input id="newsletter-email" name="email" type="email" autocomplete="email" maxlength="254" class="field" required />
+    <button type="submit" class="button button-primary mt-4">Subscribe</button>
+  </form>
+  <p role="status" data-newsletter-status></p>
+</section>}
+<script>
+  import { confirmedSignup } from '../lib/measurement.ts';
+
+  const panel = document.querySelector<HTMLElement>('[data-newsletter]');
+  const form = panel?.querySelector<HTMLFormElement>('[data-newsletter-form]');
+  const status = panel?.querySelector<HTMLElement>('[data-newsletter-status]');
+  const submit = form?.querySelector<HTMLButtonElement>('button');
+  if (panel && form && status && submit) {
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      submit.disabled = true;
+      status.textContent = 'Subscribing…';
+      const email = new FormData(form).get('email');
+      try {
+        const response = await fetch(form.dataset.endpoint!, {
+          method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error',
+          headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }),
+          signal: AbortSignal.timeout(10000),
+        });
+        if (!response.ok) throw new Error('Subscription response failed');
+        const result = await response.json();
+        if (confirmedSignup(result)) {
+          status.textContent = 'You’re subscribed.';
+          form.reset();
+          panel.dispatchEvent(new Event('newsletter-confirmed'));
+        } else if (result?.status === 'pending') {
+          status.textContent = 'Check your inbox to confirm your subscription.';
+          form.reset();
+        } else if (result?.status === 'already-subscribed') {
+          status.textContent = 'This address is already subscribed.';
+          form.reset();
+        } else throw new Error('Unexpected subscription response');
+      } catch {
+        status.textContent = 'Subscription was unavailable. Please try again later.';
+      } finally {
+        submit.disabled = false;
+      }
+    });
+    panel.hidden = false;
+  }
+</script>

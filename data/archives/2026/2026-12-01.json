@@ -1,0 +1,1027 @@
+{
+  "asOf": "2026-12-01T15:23:43Z",
+  "deals": [
+    {
+      "id": "amazon-singapore-black-friday-2026",
+      "source": "amazon-singapore",
+      "name": "Amazon Singapore Black Friday Sale",
+      "category": "ecommerce",
+      "markets": [
+        "SG"
+      ],
+      "event": "black-friday",
+      "offer": "Up to 40% off selected products",
+      "terms": "Singapore storefront. Product selection and stock vary across the sale.",
+      "startsOn": "2026-11-19",
+      "endsAt": "2026-11-30T15:59:00Z",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://www.aboutamazon.sg/news/retail/the-amazon-black-friday-sale-is-here-up-to-40-off-hundreds-of-thousands-of-deals",
+      "discountPercent": 40,
+      "discountKind": "up-to",
+      "availability": "expired"
+    },
+    {
+      "id": "apple-creator-studio-student-2026",
+      "source": "apple-creator-studio",
+      "name": "Apple Creator Studio education plan",
+      "category": "apps",
+      "markets": [
+        "US"
+      ],
+      "season": 2026,
+      "event": "evergreen",
+      "offer": "US education pricing is $2.99 per month or $29.99 per year after the trial.",
+      "terms": "For verified college students and educators. Apple requires annual eligibility verification. Family Sharing is unavailable on the education plan.",
+      "price": {
+        "currency": "USD",
+        "amountMinor": 299,
+        "period": "month"
+      },
+      "verifiedOn": "2026-12-01",
+      "addedOn": "2026-12-01",
+      "url": "https://creatorstudio.apple.com/info/student",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://creatorstudio.apple.com/info/student"
+      },
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "appsumo-sitewide-2026",
+      "source": "appsumo",
+      "name": "AppSumo Black Friday marketplace",
+      "category": "lifetime-deals",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "10% off sitewide or 19% for Plus members",
+      "terms": "AppSumo Plus members get the larger discount. Individual product offers can have separate eligibility and deadlines.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://appsumo.com/blackfriday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://appsumo.com/blackfriday/"
+      },
+      "discountPercent": 19,
+      "discountKind": "up-to",
+      "endsAt": "2026-12-01T18:00:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "arturia-analog-lab-2026",
+      "source": "arturia",
+      "name": "Arturia Analog Lab Pro",
+      "category": "photo-video",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "50% off the published software price",
+      "terms": "The merchant notes account-specific pricing based on registered products. Check the store while signed in for your price.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026"
+      },
+      "discountPercent": 50,
+      "startsOn": "2026-11-05",
+      "endsOn": "2026-12-08",
+      "availability": "active-window"
+    },
+    {
+      "id": "arturia-fx-collection-2026",
+      "source": "arturia",
+      "name": "Arturia FX Collection 6 Pro",
+      "category": "photo-video",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "50% off the published software price",
+      "terms": "The merchant notes account-specific pricing based on registered products. Check the store while signed in for your price.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026"
+      },
+      "discountPercent": 50,
+      "startsOn": "2026-11-05",
+      "endsOn": "2026-12-08",
+      "availability": "active-window"
+    },
+    {
+      "id": "arturia-pigments-2026",
+      "source": "arturia",
+      "name": "Arturia Pigments",
+      "category": "photo-video",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "50% off the published software price",
+      "terms": "The merchant notes account-specific pricing based on registered products. Check the store while signed in for your price.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026"
+      },
+      "discountPercent": 50,
+      "startsOn": "2026-11-05",
+      "endsOn": "2026-12-08",
+      "availability": "active-window"
+    },
+    {
+      "id": "arturia-v-collection-2026",
+      "source": "arturia",
+      "name": "Arturia V Collection 11 Pro",
+      "category": "photo-video",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "50% off the published software price",
+      "terms": "The merchant notes account-specific pricing based on registered products. Check the store while signed in for your price.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.arturia.com/de/company/press/press-releases/Arturia-announces-Black-Friday-Sale-2026"
+      },
+      "discountPercent": 50,
+      "startsOn": "2026-11-05",
+      "endsOn": "2026-12-08",
+      "availability": "active-window"
+    },
+    {
+      "id": "best-buy-canada-cyber-monday-2026",
+      "source": "best-buy-canada",
+      "name": "Best Buy Canada Cyber Monday sale",
+      "category": "hardware",
+      "markets": [
+        "CA"
+      ],
+      "season": 2026,
+      "event": "cyber-monday",
+      "offer": "Cyber Monday discounts on select products",
+      "terms": "Canadian listings cover tech, appliances, and gaming while quantities last. Individual items can have different deadlines.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.bestbuy.ca/en-ca/collection/cyber-monday/414522",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.bestbuy.ca/en-ca/collection/cyber-monday/414522"
+      },
+      "startsOn": "2026-11-30",
+      "endsOn": "2026-12-03",
+      "availability": "active-window"
+    },
+    {
+      "id": "elementor-advanced-annual-2026",
+      "source": "elementor",
+      "name": "Elementor Advanced annual",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "15% off the one-year plan",
+      "terms": "The merchant lists $91.80 for one year on eligible purchases and upgrades. Regular renewals are excluded.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/"
+      },
+      "discountPercent": 15,
+      "startsAt": "2026-11-17T13:00:00Z",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "elementor-advanced-solo-annual-2026",
+      "source": "elementor",
+      "name": "Elementor Advanced Solo annual",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "10% off the one-year plan",
+      "terms": "The merchant lists $75.60 for one year on eligible purchases and upgrades. Regular renewals are excluded.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/"
+      },
+      "discountPercent": 10,
+      "startsAt": "2026-11-17T13:00:00Z",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "elementor-expert-annual-2026",
+      "source": "elementor",
+      "name": "Elementor Expert annual",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "22% off the one-year plan",
+      "terms": "The merchant lists $159.12 for one year on eligible purchases and upgrades. Regular renewals are excluded.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/"
+      },
+      "discountPercent": 22,
+      "startsAt": "2026-11-17T13:00:00Z",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "elementor-one-agency-annual-2026",
+      "source": "elementor",
+      "name": "Elementor One Agency annual",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "30% off the one-year plan",
+      "terms": "The merchant lists $378 for one year on eligible purchases and upgrades. Regular renewals are excluded.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/"
+      },
+      "discountPercent": 30,
+      "startsAt": "2026-11-17T13:00:00Z",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "elementor-one-annual-2026",
+      "source": "elementor",
+      "name": "Elementor One annual",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "28% off the one-year plan",
+      "terms": "The merchant lists $164.16 for one year on eligible purchases and upgrades. Regular renewals are excluded.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/"
+      },
+      "discountPercent": 28,
+      "startsAt": "2026-11-17T13:00:00Z",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "elementor-one-growth-annual-2026",
+      "source": "elementor",
+      "name": "Elementor One Growth annual",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "28% off the one-year plan",
+      "terms": "The merchant lists $216 for one year on eligible purchases and upgrades. Regular renewals are excluded.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elementor.com/help/elementor-black-friday-2026-sale-dates-discounts-and-eligibility/"
+      },
+      "discountPercent": 28,
+      "startsAt": "2026-11-17T13:00:00Z",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "elevenlabs-creator-annual-2026",
+      "source": "elevenlabs",
+      "name": "ElevenLabs Creator annual",
+      "category": "ai",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "55% off the first year",
+      "terms": "The merchant lists a first-year price of $99. Regular pricing applies at renewal. Check plan eligibility.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elevenlabs.io/black-friday-promo",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elevenlabs.io/black-friday-promo"
+      },
+      "discountPercent": 55,
+      "startsOn": "2026-11-16",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "elevenlabs-pro-annual-2026",
+      "source": "elevenlabs",
+      "name": "ElevenLabs Pro annual",
+      "category": "ai",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "Up to 55% off the first year",
+      "terms": "Eligible new subscribers or upgrades get 55%. Switching from Pro monthly to annual gets 50%. The promotion is for the web plan.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://elevenlabs.io/black-friday-promo",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://elevenlabs.io/black-friday-promo"
+      },
+      "discountPercent": 55,
+      "discountKind": "up-to",
+      "startsOn": "2026-11-16",
+      "endsAt": "2026-12-02T04:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "epic-games-black-friday-2026",
+      "source": "epic-games-store",
+      "name": "Epic Games Store Black Friday Sale",
+      "category": "gaming",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "Discounts on selected PC games",
+      "terms": "Titles and prices may vary by store region.",
+      "startsAt": "2026-11-17T16:00:00Z",
+      "endsAt": "2026-12-01T15:00:00Z",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026",
+      "featured": true,
+      "availability": "expired"
+    },
+    {
+      "id": "expedia-uae-hotels-2026",
+      "source": "expedia-uae",
+      "name": "Expedia UAE Black Friday hotel sale",
+      "category": "travel",
+      "markets": [
+        "AE"
+      ],
+      "event": "black-friday",
+      "offer": "Up to 50% off select hotels",
+      "terms": "Book by 11:59 p.m. in the property's local time. Eligible stays run through December 30, 2027. Availability and member pricing vary.",
+      "endsOn": "2026-12-03",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://www.expedia.ae/blackfriday",
+      "discountPercent": 50,
+      "discountKind": "up-to",
+      "availability": "active-window"
+    },
+    {
+      "id": "gitkraken-pro-2026",
+      "source": "gitkraken",
+      "name": "GitKraken Pro",
+      "category": "developer-tools",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "60% off Pro",
+      "terms": "Offer advertised for the Pro plan.",
+      "endsOn": "2026-11-27",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://www.gitkraken.com/black-friday-2026",
+      "discountPercent": 60,
+      "availability": "expired"
+    },
+    {
+      "id": "hol-guard-2026",
+      "source": "hol",
+      "name": "HOL Guard",
+      "category": "cybersecurity",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "30% off with code PROTECT-YOUR-AGENT",
+      "terms": "Vendor-submitted promotion. No end date is published. Current checkout redemption has not been independently confirmed.",
+      "code": "PROTECT-YOUR-AGENT",
+      "verifiedOn": "2026-11-29",
+      "url": "https://hol.org/guard",
+      "discountPercent": 30,
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "jetbrains-individual-2026",
+      "source": "jetbrains",
+      "name": "JetBrains individual subscriptions",
+      "category": "developer-tools",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "40% off eligible new subscriptions or upgrades",
+      "code": "BF2026",
+      "terms": "Individual plans only. Regular renewals are excluded. See the merchant for multi-year options.",
+      "startsOn": "2026-11-25",
+      "endsOn": "2026-12-02",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/",
+      "discountPercent": 40,
+      "featured": true,
+      "availability": "active-window"
+    },
+    {
+      "id": "jetbrains-student-pack-2026",
+      "source": "jetbrains-education",
+      "name": "JetBrains Student Pack",
+      "category": "education",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "evergreen",
+      "offer": "Free educational license for eligible students.",
+      "terms": "For non-commercial educational use. JetBrains requires eligibility verification and generally covers students enrolled in an accredited program of at least one full-time year.",
+      "pricingType": "free",
+      "verifiedOn": "2026-12-01",
+      "addedOn": "2026-12-01",
+      "url": "https://www.jetbrains.com/academy/student-pack/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.jetbrains.com/academy/student-pack/"
+      },
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "namecheap-ai-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .ai registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "13% off .ai registration, quoted per year",
+      "terms": "A two-year minimum registration applies. The merchant shows a USD 77.98 annual rate. Use the registration code at checkout. The code covers up to five domains. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 13,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 7798,
+        "originalMinor": 8998
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "namecheap-app-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .app registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "67% off first-year registration",
+      "terms": "Use the registration code at checkout. A purchase limit of five domains applies to the code. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 67,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 598,
+        "originalMinor": 1798
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "namecheap-co-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .co registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "91% off first-year registration",
+      "terms": "Use the registration code at checkout. A purchase limit of five domains applies to the code. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 91,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 348,
+        "originalMinor": 3848
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "namecheap-com-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .com registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "44% off first-year registration",
+      "terms": "Use the registration code at checkout. A purchase limit of five domains applies to the code. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 44,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 898,
+        "originalMinor": 1598
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "namecheap-dev-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .dev registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "63% off first-year registration",
+      "terms": "Use the registration code at checkout. A purchase limit of five domains applies to the code. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 63,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 598,
+        "originalMinor": 1598
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "namecheap-io-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .io registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "58% off first-year registration",
+      "terms": "Use the registration code at checkout. A purchase limit of five domains applies to the code. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 58,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 2798,
+        "originalMinor": 6598
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "namecheap-org-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .org registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "55% off first-year registration",
+      "terms": "Use the registration code at checkout. A purchase limit of five domains applies to the code. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 55,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 648,
+        "originalMinor": 1448
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "namecheap-shop-registration-2026",
+      "source": "namecheap",
+      "name": "Namecheap .shop registration",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "99% off first-year registration",
+      "terms": "Use the registration code at checkout. A purchase limit of five domains applies to the code. Renewal pricing can differ.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/"
+      },
+      "discountPercent": 99,
+      "code": "THEGAMESTLD26",
+      "startsAt": "2026-11-20T05:00:00Z",
+      "endsAt": "2026-12-05T04:59:00Z",
+      "price": {
+        "currency": "USD",
+        "period": "year",
+        "amountMinor": 48,
+        "originalMinor": 3898
+      },
+      "availability": "active-window"
+    },
+    {
+      "id": "nordvpn-two-year-2026",
+      "source": "nordvpn",
+      "name": "NordVPN two-year plans",
+      "category": "cybersecurity",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "Up to 78% off plus three extra months",
+      "terms": "Offer varies by two-year plan and checkout market. See the merchant for renewal and eligibility terms.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://nordvpn.com/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://nordvpn.com/black-friday/"
+      },
+      "discountPercent": 78,
+      "discountKind": "up-to",
+      "startsOn": "2026-10-21",
+      "endsOn": "2026-12-09",
+      "availability": "active-window"
+    },
+    {
+      "id": "porkbun-domains-2026",
+      "source": "porkbun",
+      "name": "Porkbun domain sale",
+      "category": "domains-ssl",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "Promotional pricing on selected domain extensions",
+      "terms": "Check each extension for registration and renewal pricing.",
+      "endsAt": "2026-12-04T23:59:00Z",
+      "season": 2026,
+      "verifiedOn": "2026-11-29",
+      "url": "https://porkbun.com/event/blackfriday/",
+      "featured": true,
+      "availability": "active-window"
+    },
+    {
+      "id": "proton-mail-plus-2026",
+      "source": "proton",
+      "name": "Proton Mail Plus annual plan",
+      "category": "software-productivity",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "50% off the first 12 months compared with standard monthly billing",
+      "terms": "The US-dollar page shows $29.88 billed for the first year and $47.88 for annual renewal. The published promotion is for new users. Existing users can check their account for separate offers. Check local pricing.",
+      "price": {
+        "currency": "USD",
+        "amountMinor": 2988,
+        "period": "year",
+        "renewalMinor": 4788
+      },
+      "season": 2026,
+      "verifiedOn": "2026-11-30",
+      "url": "https://proton.me/mail/black-friday",
+      "discountPercent": 50,
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://proton.me/mail/black-friday"
+      },
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "proton-unlimited-2026",
+      "source": "proton",
+      "name": "Proton Unlimited annual plan",
+      "category": "cybersecurity",
+      "markets": [
+        "GLOBAL"
+      ],
+      "event": "black-friday",
+      "offer": "50% off the first 12 months compared with standard monthly billing",
+      "terms": "The US-dollar page shows $77.88 billed for the first year and $119.88 for annual renewal. The published promotion is for new users. Existing users can check their account for separate offers. Check local pricing.",
+      "price": {
+        "currency": "USD",
+        "amountMinor": 7788,
+        "period": "year",
+        "renewalMinor": 11988
+      },
+      "season": 2026,
+      "verifiedOn": "2026-11-30",
+      "url": "https://proton.me/mail/black-friday",
+      "discountPercent": 50,
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://proton.me/mail/black-friday"
+      },
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "se-visible-annual-2026",
+      "source": "se-visible",
+      "name": "SE Visible annual plans",
+      "category": "seo",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "20% off the first invoice",
+      "terms": "The extra discount applies to first-time buyers of annual Basic, Core, or Agency plans. Regular annual pricing applies from year two.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://visible.seranking.com/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://visible.seranking.com/black-friday/"
+      },
+      "discountPercent": 20,
+      "startsOn": "2026-11-17",
+      "endsOn": "2026-12-04",
+      "availability": "active-window"
+    },
+    {
+      "id": "setapp-education-2026",
+      "source": "setapp-education",
+      "name": "Setapp Mac + iOS education plan",
+      "category": "apps",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "evergreen",
+      "offer": "20% off the annual Mac + iOS plan. The publisher quotes USD 107.88 per year before tax.",
+      "terms": "For eligible new subscribers with a supported education email. A full year is billed upfront after the trial. Check local tax and eligibility.",
+      "price": {
+        "currency": "USD",
+        "amountMinor": 10788,
+        "originalMinor": 13488,
+        "period": "year"
+      },
+      "discountPercent": 20,
+      "verifiedOn": "2026-12-01",
+      "addedOn": "2026-12-01",
+      "url": "https://app.setapp.com/educational-discount",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://app.setapp.com/educational-discount"
+      },
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "surfer-annual-cyber-week-2026",
+      "source": "surfer",
+      "name": "Surfer annual plans",
+      "category": "seo",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "cyber-monday",
+      "offer": "30% off the first year",
+      "terms": "Eligible annual subscriptions include select SEO and AI Search Visibility plans. Monthly billing and standalone add-ons are excluded.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://docs.surferseo.com/fr/articles/12944207-cyber-week-2026",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://docs.surferseo.com/fr/articles/12944207-cyber-week-2026"
+      },
+      "discountPercent": 30,
+      "startsAt": "2026-11-27T14:00:00Z",
+      "endsAt": "2026-12-04T22:59:00Z",
+      "availability": "active-window"
+    },
+    {
+      "id": "tidycal-individual-lifetime-2026",
+      "source": "tidycal",
+      "name": "TidyCal Individual Lifetime",
+      "category": "saas",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "evergreen",
+      "offer": "USD 29 one-time payment for the Individual Lifetime scheduling tier.",
+      "terms": "Check calendar limits, integrations, and branding. The one-time plan is separate from the recurring Pro subscription.",
+      "price": {
+        "currency": "USD",
+        "amountMinor": 2900,
+        "period": "once"
+      },
+      "pricingType": "lifetime",
+      "verifiedOn": "2026-12-01",
+      "addedOn": "2026-12-01",
+      "url": "https://tidycal.com/pricing",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://tidycal.com/pricing"
+      },
+      "availability": "end-unconfirmed"
+    },
+    {
+      "id": "wpbakery-five-site-2026",
+      "source": "wpbakery",
+      "name": "WPBakery five-site lifetime license",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "30% off the lifetime license",
+      "terms": "The license discount is applied at checkout. Review limits, support, and MCP subscription terms separately.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://wpbakery.com/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://wpbakery.com/black-friday/"
+      },
+      "discountPercent": 30,
+      "pricingType": "lifetime",
+      "startsOn": "2026-11-23",
+      "endsOn": "2026-12-06",
+      "availability": "active-window"
+    },
+    {
+      "id": "wpbakery-single-site-2026",
+      "source": "wpbakery",
+      "name": "WPBakery one-site lifetime license",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "10% off the lifetime license",
+      "terms": "The license discount is applied at checkout. Review limits, support, and MCP subscription terms separately.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://wpbakery.com/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://wpbakery.com/black-friday/"
+      },
+      "discountPercent": 10,
+      "pricingType": "lifetime",
+      "startsOn": "2026-11-23",
+      "endsOn": "2026-12-06",
+      "availability": "active-window"
+    },
+    {
+      "id": "wpbakery-ten-site-2026",
+      "source": "wpbakery",
+      "name": "WPBakery ten-site lifetime license",
+      "category": "wordpress",
+      "markets": [
+        "GLOBAL"
+      ],
+      "season": 2026,
+      "event": "black-friday",
+      "offer": "30% off the lifetime license",
+      "terms": "The license discount is applied at checkout. Review limits, support, and MCP subscription terms separately.",
+      "verifiedOn": "2026-11-30",
+      "addedOn": "2026-11-30",
+      "url": "https://wpbakery.com/black-friday/",
+      "provenance": {
+        "method": "manual",
+        "evidenceUrl": "https://wpbakery.com/black-friday/"
+      },
+      "discountPercent": 30,
+      "pricingType": "lifetime",
+      "startsOn": "2026-11-23",
+      "endsOn": "2026-12-06",
+      "availability": "active-window"
+    }
+  ]
+}

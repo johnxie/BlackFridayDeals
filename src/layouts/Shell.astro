@@ -3,11 +3,34 @@ import '@fontsource-variable/inter';
 import '../styles/site.css';
 import { Zap, GitFork as Github, Sun, Moon, Plus, Bookmark, Menu } from '@lucide/astro';
 import { asset, config, path, repo } from '../lib/catalog.ts';
-interface Props { title: string; description: string; noindex?: boolean }
-const { title, description, noindex = false } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site);
-const pageTitle = Astro.url.pathname === path() ? title : title + ' | Deal Index';
+import { plausibleDomain, publicEndpoint, verificationToken } from '../lib/measurement.ts';
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+  canonicalPath?: string;
+  collection?: boolean;
+  parents?: { name: string; route: string }[];
+}
+const { title, description, noindex = false, canonicalPath, collection = false, parents = [] } = Astro.props;
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
+const home = Astro.url.pathname === path();
+const pageTitle = home ? title : title + ' | Deal Index';
 const ogImage = new URL(asset('social.png'), Astro.site);
+const analytics = publicEndpoint(import.meta.env.PUBLIC_ANALYTICS_ENDPOINT);
+const domain = analytics && plausibleDomain(import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN);
+const google = home && verificationToken(import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION);
+const bing = home && verificationToken(import.meta.env.PUBLIC_BING_SITE_VERIFICATION);
+const trail = [{ name: 'Deal Index', route: '' }, ...parents];
+const siteUrl = new URL(path(), Astro.site).href;
+const structured: Record<string, unknown>[] = [];
+if (home) structured.push({ '@type': 'WebSite', '@id': siteUrl + '#website', name: 'Deal Index', url: siteUrl });
+if (collection) structured.push({ '@type': 'CollectionPage', name: title, description, url: canonical.href,
+  isPartOf: { '@id': siteUrl + '#website' } });
+if (parents.length) structured.push({ '@type': 'BreadcrumbList',
+  itemListElement: [...trail.map(item => ({ name: item.name, item: new URL(path(item.route), Astro.site).href })),
+    { name: title, item: canonical.href }]
+    .map((item, i) => ({ '@type': 'ListItem', position: i + 1, ...item })) });
 const nav = [
   ['All deals', path('deals')],
   ['Categories', path('categories')],
@@ -16,16 +39,19 @@ const nav = [
 ];
 ---
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="dark" data-analytics-endpoint={analytics || undefined} data-analytics-url={analytics ? canonical.href : undefined} data-analytics-domain={domain || undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, follow" />}
+    {google && <meta name="google-site-verification" content={google} />}
+    {bing && <meta name="msvalidate.01" content={bing} />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Deal Index" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -37,6 +63,8 @@ const nav = [
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    {!noindex && structured.length > 0 && <script type="application/ld+json" is:inline
+      set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': structured }).replaceAll('<', '\\u003c')}></script>}
     <script is:inline>
       try {
         if (localStorage.getItem('deal-index-theme') === 'light') document.documentElement.dataset.theme = 'light';
@@ -60,18 +88,26 @@ const nav = [
             <Sun class="show-dark" size={18} aria-hidden="true" /><Moon class="show-light" size={18} aria-hidden="true" />
           </button>
           <a class="icon-button header-github" href={repo} aria-label="GitHub repository"><Github size={17} aria-hidden="true" /> GitHub</a>
-          <a class="button button-primary submit-top" href={path('submit')}><Plus size={17} aria-hidden="true" /> Submit deal</a>
+          <a class="button button-primary submit-top" href={path('submit')} data-track-submit="page"><Plus size={17} aria-hidden="true" /> Submit deal</a>
           <details class="mobile-nav">
             <summary class="icon-button" aria-label="Open navigation"><Menu size={21} aria-hidden="true" /></summary>
             <nav aria-label="Mobile navigation">
               {nav.map(([label, href]) => <a href={href} aria-current={href === Astro.url.pathname ? 'page' : undefined}>{label}</a>)}
-              <a href={path('deals') + '?saved=1'}>Saved deals</a><a href={path('submit')}>Submit deal</a><a href={repo}>GitHub</a>
+              <a href={path('deals') + '?saved=1'}>Saved deals</a><a href={path('submit')} data-track-submit="page">Submit deal</a><a href={repo}>GitHub</a>
             </nav>
           </details>
         </div>
       </div>
     </header>
-    <main id="main" tabindex="-1"><slot /></main>
+    <main id="main" tabindex="-1">
+      {parents.length > 0 && <nav class="wrap breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          {trail.map(item => <li><a href={path(item.route)}>{item.name}</a></li>)}
+          <li aria-current="page">{title}</li>
+        </ol>
+      </nav>}
+      <slot />
+    </main>
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div>
@@ -80,13 +116,14 @@ const nav = [
         </div>
         <nav aria-label="Footer navigation">
           <a href={path('sources')}>Source directory</a><a href={path('open-data')}>Open data</a>
-          <a href={path('black-friday')}>Season archive</a><a href={path('about')}>About</a><a href={repo + '/blob/main/README.md'}>Documentation</a><a href={repo}>GitHub</a>
+          <a href={path('guides')}>Deal guides</a><a href={path('black-friday')}>Season archive</a><a href={path('about')}>About</a><a href={repo + '/blob/main/README.md'}>Documentation</a><a href={repo}>GitHub</a>
         </nav>
       </div>
     </footer>
     <div class="toast" data-toast role="status" aria-live="polite"></div>
     <script>
       import '../scripts/interactions.ts';
+      if (document.documentElement.dataset.analyticsEndpoint) void import('../scripts/measure.ts').catch(() => {});
     </script>
   </body>
 </html>

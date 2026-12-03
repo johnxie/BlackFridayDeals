@@ -23,6 +23,32 @@
     "endsAt": "2026-12-01T18:00:00Z"
   },
   {
+    "id": "tidycal-individual-lifetime-2026",
+    "source": "tidycal",
+    "name": "TidyCal Individual Lifetime",
+    "category": "saas",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "USD 29 one-time payment for the Individual Lifetime scheduling tier.",
+    "terms": "Check calendar limits, integrations, and branding. The one-time plan is separate from the recurring Pro subscription.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 2900,
+      "period": "once"
+    },
+    "pricingType": "lifetime",
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://tidycal.com/pricing",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://tidycal.com/pricing"
+    }
+  },
+  {
     "id": "wpbakery-five-site-2026",
     "source": "wpbakery",
     "name": "WPBakery five-site lifetime license",

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "apple-creator-studio-student-2026",
+    "source": "apple-creator-studio",
+    "name": "Apple Creator Studio education plan",
+    "category": "apps",
+    "markets": [
+      "US"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "US education pricing is $2.99 per month or $29.99 per year after the trial.",
+    "terms": "For verified college students and educators. Apple requires annual eligibility verification. Family Sharing is unavailable on the education plan.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 299,
+      "period": "month"
+    },
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://creatorstudio.apple.com/info/student",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://creatorstudio.apple.com/info/student"
+    }
+  },
+  {
+    "id": "jetbrains-student-pack-2026",
+    "source": "jetbrains-education",
+    "name": "JetBrains Student Pack",
+    "category": "education",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "Free educational license for eligible students.",
+    "terms": "For non-commercial educational use. JetBrains requires eligibility verification and generally covers students enrolled in an accredited program of at least one full-time year.",
+    "pricingType": "free",
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://www.jetbrains.com/academy/student-pack/",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://www.jetbrains.com/academy/student-pack/"
+    }
+  },
+  {
+    "id": "setapp-education-2026",
+    "source": "setapp-education",
+    "name": "Setapp Mac + iOS education plan",
+    "category": "apps",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "20% off the annual Mac + iOS plan. The publisher quotes USD 107.88 per year before tax.",
+    "terms": "For eligible new subscribers with a supported education email. A full year is billed upfront after the trial. Check local tax and eligibility.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 10788,
+      "originalMinor": 13488,
+      "period": "year"
+    },
+    "discountPercent": 20,
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://app.setapp.com/educational-discount",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://app.setapp.com/educational-discount"
+    }
+  },
+  {
+    "id": "tidycal-individual-lifetime-2026",
+    "source": "tidycal",
+    "name": "TidyCal Individual Lifetime",
+    "category": "saas",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "USD 29 one-time payment for the Individual Lifetime scheduling tier.",
+    "terms": "Check calendar limits, integrations, and branding. The one-time plan is separate from the recurring Pro subscription.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 2900,
+      "period": "once"
+    },
+    "pricingType": "lifetime",
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://tidycal.com/pricing",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://tidycal.com/pricing"
+    }
+  }
+]

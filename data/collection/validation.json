@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-11-30T14:58:48Z",
+  "asOf": "2026-12-01T15:23:43Z",
   "sources": {
-    "registryEntries": 506,
+    "registryEntries": 510,
     "researchedEntries": 195,
     "distinctEvidenceHosts": 191,
     "confirmed": 101,
@@ -10,15 +10,15 @@
     "robotsBlocked": 0,
     "termsLinksLocated": 93,
     "termsUnlocated": 102,
-    "remaining": 311
+    "remaining": 315
   },
   "deals": {
-    "total": 37,
-    "newActive": 28,
-    "active-window": 33,
-    "expired": 1,
+    "total": 41,
+    "newActive": 0,
+    "active-window": 31,
+    "expired": 3,
     "upcoming": 0,
-    "end-unconfirmed": 3
+    "end-unconfirmed": 7
   },
   "discoveryLinks": 20
 }

@@ -3,15 +3,21 @@ import type { GetStaticPaths } from 'astro';
 import Shell from '../../layouts/Shell.astro';
 import DealCard from '../../components/DealCard.astro';
 import { deals, path, reportExpired } from '../../lib/catalog.ts';
+import { atBuild, searchable, yearDeals } from '../../lib/browse-index.ts';
 export const getStaticPaths = (() => deals.map(deal => ({ params: { deal: deal.id }, props: { deal } }))) satisfies GetStaticPaths;
 const { deal } = Astro.props;
+const archived = !searchable(deal);
+const summary = deal.offer.length >= 112 ? deal.offer : [deal.offer, deal.terms].join(' · ');
+const description = (archived ? 'Ended offer. ' : '') + (summary.length > 150 ? summary.slice(0, 147).trimEnd() + '…' : summary);
+const seasonLinked = deal.event !== 'evergreen' && yearDeals(deal.season).length > 0;
 ---
-<Shell title={deal.name} description={deal.offer + '. ' + deal.terms}>
+<Shell title={deal.name} {description} noindex={archived} parents={[{ name: 'All deals', route: 'deals' }]}>
   <div class="wrap page"><header class="page-header"><a href={path('deals')}>All deals</a><h1>{deal.name}</h1><p>Merchant evidence and published terms for the {deal.season} season.</p></header>
     <div class="detail-panel">
-      <DealCard {deal} now={Date.now()} />
+      <DealCard {deal} now={atBuild} detail />
       {deal.description && <section class="prose-panel"><h2>Terms</h2><p>{deal.terms}</p></section>}
       <section class="prose-panel"><p>Checked on {deal.verifiedOn}. {deal.provenance && <a href={deal.provenance.evidenceUrl}>View publisher evidence</a>} Availability, eligibility and pricing can change. <a href={reportExpired}>Report an expired or changed deal</a>.</p></section>
+      <nav class="prose-panel" aria-label="Related deals"><a href={path('categories/' + deal.category)} data-track-category={deal.category}>More {deal.categoryName.toLowerCase()} deals</a>{seasonLinked && <> · <a href={path('black-friday/' + deal.season)}>Season archive</a></>}</nav>
     </div>
   </div>
 </Shell>

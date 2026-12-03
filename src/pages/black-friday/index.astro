@@ -1,13 +1,19 @@
 ---
 import Shell from '../../layouts/Shell.astro';
 import { deals, path, seasons } from '../../lib/catalog.ts';
+import { yearDeals } from '../../lib/browse-index.ts';
+import { saleDates } from '../../lib/discovery.ts';
+const { friday, monday } = saleDates(2027);
+const format = (date: Date) => date.toISOString().slice(0, 10);
 ---
 <Shell title="Black Friday & Cyber Monday deal archive" description="Browse editions of the Deal Index and revisit merchant-published Black Friday and Cyber Monday offers by year.">
   <div class="wrap page">
     <header class="page-header"><h1>Black Friday &amp; Cyber Monday deal archive</h1><p>Find each season’s offers, with merchant evidence, eligibility, and published deadlines.</p></header>
     <nav class="directory-grid" aria-label="Sale seasons">
-      {seasons.map(year => <a href={path('black-friday/' + year)}>{year} · {deals.filter(deal => deal.season === year).length} catalog records</a>)}
+      {seasons.filter(year => yearDeals(year).length).map(year => <a href={path('black-friday/' + year)}>{year} · {yearDeals(year).length} catalog records</a>)}
+      {seasons.filter(year => year > 2026 && deals.some(deal => deal.season === year && deal.event === 'cyber-monday')).map(year => <a href={path('cyber-monday/' + year)}>Cyber Monday {year}</a>)}
     </nav>
     <p class="mt-5"><a href={path('open-data')}>Download deal data and dated snapshots</a></p>
+    <section class="prose-panel mt-5"><h2>2027 sale dates</h2><p>Black Friday falls on <time datetime={format(friday)}>November 26</time> and Cyber Monday on <time datetime={format(monday)}>November 29</time>. Merchant publication determines when each edition opens.</p></section>
   </div>
 </Shell>

@@ -159,6 +159,7 @@ Reviewed dates record editorial evidence. The [source validation report](data/co
 | [itch.io](<https://itch.io/sales>) | merchant | Gaming | Lead | manual | — |
 | [Jasper](<https://jasper.ai>) | merchant | AI tools and subscriptions | Lead | manual | — |
 | [JetBrains](<https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/>) | merchant | Developer tools | 2026-11-29 | manual | — |
+| [JetBrains Education](<https://www.jetbrains.com/academy/student-pack/>) | merchant | Courses, books and certifications | 2026-12-01 | manual | — |
 | [Jotform](<https://jotform.com>) | merchant | No-code and low-code | Lead | manual | — |
 | [Kayak](<https://kayak.com>) | merchant | Travel | Lead | manual | — |
 | [Kinsta](<https://kinsta.com>) | merchant | Hosting, VPS and cloud | Lead | manual | — |
@@ -272,6 +273,7 @@ Reviewed dates record editorial evidence. The [source validation report](data/co
 | [Sephora](<https://sephora.com>) | merchant | Fashion and lifestyle | Lead | manual | — |
 | [Serpstat](<https://serpstat.com>) | merchant | SEO tools | Lead | manual | — |
 | [Setapp](<https://setapp.com>) | merchant | Software and productivity | Lead | manual | — |
+| [Setapp Education](<https://app.setapp.com/educational-discount>) | merchant | Mac, Windows, Linux and mobile apps | 2026-12-01 | manual | — |
 | [Seventh Feed](<https://seventhfeed.com/deals/black-friday>) | aggregator | SEO tools, AI tools and subscriptions, Design and marketing | 2026-11-29 | link-only | — |
 | [Shashank's Black Friday Deals 2026](<https://github.com/Shashankt255/black-friday-deals-2026>) | github | AI tools and subscriptions, Gaming, Developer tools | 2026-11-29 | link-only | — |
 | [Shortlisted Tools](<https://shortlisted.tools/guides/where-to-submit-your-saas-black-friday-deal>) | aggregator | SaaS and micro SaaS, Developer tools | 2026-11-29 | link-only | — |
@@ -301,6 +303,7 @@ Reviewed dates record editorial evidence. The [source validation report](data/co
 | [TextExpander](<https://textexpander.com>) | merchant | Software and productivity | Lead | manual | — |
 | [The Verge](<https://www.theverge.com/>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | Lead | link-only | — |
 | [The WP Weekly](<https://thewpweekly.com/>) | newsletter | WordPress and plugins | Lead | link-only | — |
+| [TidyCal](<https://tidycal.com/pricing>) | merchant | SaaS and micro SaaS | 2026-12-01 | manual | — |
 | [TMetric](<https://tmetric.com>) | merchant | SaaS and micro SaaS | Lead | manual | — |
 | [Todoist](<https://todoist.com>) | merchant | SaaS and micro SaaS | Lead | manual | — |
 | [Tom's Guide](<https://www.tomsguide.com/black-friday-deals-and-sales>) | aggregator | Electronics and hardware, Mac, Windows, Linux and mobile apps | 2026-11-29 | link-only | — |
@@ -351,6 +354,7 @@ Reviewed dates record editorial evidence. The [source validation report](data/co
 | --- | --- | --- | --- | --- | --- |
 | [Actually Useful Deals](<https://www.actuallyusefuldeals.com/api/>) | aggregator | E-commerce, Electronics and hardware | 2026-11-30 | api | [api](<https://www.actuallyusefuldeals.com/wp-json/aud/v1/deals?limit=20>) |
 | [Amazon](<https://www.amazon.com/>) | merchant | E-commerce | Lead | manual | — |
+| [Apple](<https://creatorstudio.apple.com/info/student>) | merchant | Mac, Windows, Linux and mobile apps | 2026-12-01 | manual | — |
 | [Ben's Bargains](<https://bensbargains.com>) | aggregator | E-commerce | Lead | link-only | — |
 | [Best Buy US](<https://www.bestbuy.com/black-friday>) | merchant | Electronics and hardware | 2026-11-29 | manual | — |
 | [BlackFriday](<https://blackfriday.com/>) | aggregator | E-commerce | Lead | link-only | — |

@@ -1,0 +1,14 @@
+---
+import { Star } from '@lucide/astro';
+import { repo } from '../lib/catalog.ts';
+import stats from '../../data/repository-stats.json';
+interface Props { placement: 'home' | 'about'; counts?: boolean }
+const { placement, counts = false } = Astro.props;
+---
+<div class="star-callout">
+  <a href={repo} class="button button-quiet" data-star-placement={placement}>
+    <Star size={16} aria-hidden="true" /> Star on GitHub
+  </a>
+  <a href={repo + '/blob/main/CONTRIBUTING.md'}>Contribution guide</a>
+  {counts && <small>{stats.stars} {stats.stars === 1 ? 'star' : 'stars'} · {stats.forks} {stats.forks === 1 ? 'fork' : 'forks'} · GitHub snapshot <time datetime={stats.date}>{stats.date}</time> UTC</small>}
+</div>

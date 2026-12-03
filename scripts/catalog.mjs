@@ -207,7 +207,7 @@ ${workflowBadges}
 
 **Find offers worth checking before you buy.** Deal Index is a community-maintained directory of Black Friday and Cyber Monday deals. Compare AI tools, developer tools, SaaS subscriptions, hosting, and lifetime deals with merchant links, published deadlines, and eligibility by market. Search and save deals in your browser, or download the catalog for your own research.
 
-**[Explore Deal Index website](${website})** · [Browse Black Friday & Cyber Monday ${season}](${website}black-friday/${season}/) · [Download open data](data/README.md)
+**[Explore Deal Index website](${website}?utm_source=github&utm_medium=referral&utm_campaign=deal-index-launch&utm_content=readme)** · [Software deal guides](${website}guides/) · [Season archive](${website}black-friday/) · [Download open data](data/README.md)
 
 If the directory helps you find a deal, use the **Star** button at the top of this repository so you can find it again next season.
 
@@ -245,7 +245,8 @@ ${Object.entries(markets).map(([key, label]) => `[${label}](SOURCES.md#${key.toL
 
 ## Seasons
 
-${years.map(year => `- [${year} website edition](${website}black-friday/${year}/) · [${year} GitHub archive](seasons/${year}.md)`).join('\n')}
+${years.filter(year => deals.some(deal => deal.season === year && deal.event !== 'evergreen'))
+    .map(year => `- [${year} GitHub archive](seasons/${year}.md)`).join('\n')}
 
 ## Reuse and contribute
 
@@ -258,7 +259,7 @@ npm run sources -- --market IN --reviewed
 npm run check
 \`\`\`
 
-See [contribution guidelines](CONTRIBUTING.md), the [collection system](docs/collection.md), [deployment setup](docs/deployment.md), the [source validation report](data/collection/README.md), and the [implementation roadmap](docs/roadmap.md).
+See [contribution guidelines](CONTRIBUTING.md), [release notes](CHANGELOG.md), the [roadmap](ROADMAP.md), the [collection system](docs/collection.md), [deployment setup](docs/deployment.md), and the [growth and measurement guide](GROWTH.md).
 
 ## Community
 
@@ -299,7 +300,7 @@ Thanks to everyone who contributes offers, source research, corrections, and cod
         deal.verifiedOn, deal.price?.currency, deal.price?.amountMinor, deal.price?.period, deal.price?.renewalMinor, deal.url,
         deal.discountPercent, deal.discountKind, deal.price?.originalMinor, deal.provenance?.method, deal.provenance?.evidenceUrl,
         status(deal, snapshot)]))],
-    ...years.map(year => [`seasons/${year}.md`, `${generated}\n\n# Black Friday & Cyber Monday deals ${year}\n\n[All seasons](../README.md#seasons) · [Source directory](../SOURCES.md)\n\nStatus as of ${snapshot} in UTC. Date-only endings are shown through the listed date. Confirm local deadlines with the merchant.\n\n${dealTable(deals.filter(deal => deal.season === year), snapshot, config)}\n`])
+    ...years.map(year => [`seasons/${year}.md`, `${generated}\n\n# Black Friday & Cyber Monday deals ${year}\n\n[All seasons](../README.md#seasons) · [Source directory](../SOURCES.md)\n\nStatus as of ${snapshot} in UTC. Date-only endings are shown through the listed date. Confirm local deadlines with the merchant.\n\n${dealTable(deals.filter(deal => deal.season === year && (deal.event === 'black-friday' || deal.event === 'cyber-monday')), snapshot, config)}\n`])
   ]);
 }
 
@@ -342,6 +343,15 @@ async function main() {
   const invalid = await schemaErrors(sources, deals);
   if (invalid.length) throw new Error(invalid.join('\n'));
   const errors = [...validate(config, sources, deals), ...validateSeed(seed, sources)];
+  const guides = await readJson('data/offer-guides.json');
+  const byId = new Map(deals.map(deal => [deal.id, deal]));
+  for (const [slug, ids] of Object.entries(guides)) {
+    const year = slug.match(/-(20\d{2})$/)?.[1];
+    if (!Array.isArray(ids) || new Set(ids).size !== ids.length || ids.some(id => {
+      const deal = byId.get(id);
+      return !deal || (year && (deal.season !== Number(year) || deal.event !== 'seasonal'));
+    })) errors.push('Invalid or duplicate offer membership for guide: ' + slug);
+  }
   if (errors.length) throw new Error(errors.join('\n'));
   if (command === 'validate') {
     console.log(`Validated ${sources.length} sources and ${deals.length} deals.`);

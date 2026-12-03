@@ -4,10 +4,12 @@ import Shell from '../layouts/Shell.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import DealSection from '../components/DealSection.astro';
 import ShareLinks from '../components/ShareLinks.astro';
-import { config, categories, deals, markets, path, repo, shortcuts, sources } from '../lib/catalog.ts';
+import GitHubStar from '../components/GitHubStar.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { currentDeals as current, yearDeals } from '../lib/browse-index.ts';
+import { config, categories, markets, path, repo, shortcuts, sources } from '../lib/catalog.ts';
 import { availability, defaultFilters, isExpiring, isFree, isLifetime, selectDeals, serializeDealData } from '../lib/deals.ts';
 const now = Date.now();
-const current = deals.filter(deal => deal.season === config.season);
 const recent = selectDeals(current, defaultFilters);
 const withinWindow = recent.filter(deal => availability(deal, now) === 'Within published window');
 const featured = withinWindow.filter(deal => deal.featured);
@@ -26,7 +28,7 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <a class="season-label" href={path('black-friday/' + config.season)}><Zap size={14} aria-hidden="true" /> BLACK FRIDAY &amp; CYBER MONDAY {config.season}</a>
+        <a class="season-label" href={path(yearDeals(config.season).length ? 'black-friday/' + config.season : 'black-friday')}><Zap size={14} aria-hidden="true" /> BLACK FRIDAY &amp; CYBER MONDAY {config.season}</a>
         <h1>Spend less.<br /><span>Build more.</span></h1>
         <p>Verified offers for the tools you use, the things you build, and the way you work.</p>
         <div class="hero-search-box" data-global-search>
@@ -46,7 +48,7 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
       </div>
       <aside class="watch" aria-label="Deal watch">
         <div class="watch-head"><span><Activity size={20} aria-hidden="true" /> Deal watch</span><a href={path('deals')}>Browse deals</a></div>
-        {watch.map(deal => <a class="watch-row" href={path('deals/' + deal.id)}>
+        {watch.map(deal => <a class="watch-row" href={path('deals/' + deal.id)} data-track-deal={deal.id}>
           <span class="product-icon" data-category={deal.category}><CategoryIcon category={deal.category} /></span>
           <span class="watch-text"><strong>{deal.name}</strong><small>{deal.categoryName}</small></span>
           {deal.discountPercent !== undefined && <span class="watch-discount">{deal.discountKind === 'up-to' ? 'Up to ' : '−'}{deal.discountPercent}%</span>}
@@ -65,7 +67,7 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
     <section class="category-section" id="categories" aria-labelledby="category-title">
       <div class="section-head"><h2 id="category-title">Explore categories</h2><a href={path('categories')}>All categories</a></div>
       <nav class="category-grid" aria-label="Popular categories">
-        {shortcuts.map(category => <a href={path('categories/' + category.slug)}><CategoryIcon category={category.icon} size={21} /><span>{category.label}</span></a>)}
+        {shortcuts.map(category => <a href={path('categories/' + category.slug)} data-track-category={category.slug}><CategoryIcon category={category.icon} size={21} /><span>{category.label}</span></a>)}
       </nav>
     </section>
     <DealSection id="featured" title="Featured deals" deals={featuredDeals} empty="No featured offers are within their published windows. Browse the catalog for past offers and unconfirmed deadlines." href={path('deals')} {now} />
@@ -78,12 +80,14 @@ const expiring = selectDeals(current, { ...defaultFilters, sort: 'expiry' }, new
     <section class="community">
       <span class="brand-icon"><GitPullRequest size={21} aria-hidden="true" /></span>
       <div><h2>Found a deal worth sharing?</h2><p>Send the merchant link, applicable markets, and any known terms.</p></div>
-      <a class="button button-primary" href={path('submit')}>Submit a deal</a>
+      <a class="button button-primary" href={path('submit')} data-track-submit="page">Submit a deal</a>
     </section>
     <div class="prose-panel mt-5">
-      <p><a href={repo}>Star Deal Index on GitHub</a> if it helps you find offers worth checking.</p>
+      <p><a href={path('guides')}>Browse software deal guides</a> for student pricing, Mac apps, and lifetime SaaS.</p>
+      <GitHubStar placement="home" counts />
       <ShareLinks title="Deal Index · Black Friday & Cyber Monday deals" url={new URL(path(), Astro.site).href} />
     </div>
+    <Newsletter />
   </div>
 </Shell>
 <script>

@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": "apple-creator-studio-student-2026",
+    "source": "apple-creator-studio",
+    "name": "Apple Creator Studio education plan",
+    "category": "apps",
+    "markets": [
+      "US"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "US education pricing is $2.99 per month or $29.99 per year after the trial.",
+    "terms": "For verified college students and educators. Apple requires annual eligibility verification. Family Sharing is unavailable on the education plan.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 299,
+      "period": "month"
+    },
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://creatorstudio.apple.com/info/student",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://creatorstudio.apple.com/info/student"
+    }
+  },
+  {
+    "id": "setapp-education-2026",
+    "source": "setapp-education",
+    "name": "Setapp Mac + iOS education plan",
+    "category": "apps",
+    "markets": [
+      "GLOBAL"
+    ],
+    "season": 2026,
+    "event": "evergreen",
+    "offer": "20% off the annual Mac + iOS plan. The publisher quotes USD 107.88 per year before tax.",
+    "terms": "For eligible new subscribers with a supported education email. A full year is billed upfront after the trial. Check local tax and eligibility.",
+    "price": {
+      "currency": "USD",
+      "amountMinor": 10788,
+      "originalMinor": 13488,
+      "period": "year"
+    },
+    "discountPercent": 20,
+    "verifiedOn": "2026-12-01",
+    "addedOn": "2026-12-01",
+    "url": "https://app.setapp.com/educational-discount",
+    "provenance": {
+      "method": "manual",
+      "evidenceUrl": "https://app.setapp.com/educational-discount"
+    }
+  }
+]

@@ -51,7 +51,10 @@ let browser;
 try {
   browser = await chromium.launch({ executablePath, headless: true });
   const desktop = await browser.newContext({ viewport: { width: 1440, height: 1000 }, permissions: ['clipboard-read', 'clipboard-write'] });
-  await desktop.addInitScript(() => Object.defineProperty(navigator, 'share', { value: undefined }));
+  await desktop.addInitScript(() => {
+    Object.defineProperty(navigator, 'share', { value: undefined });
+    Object.defineProperty(navigator, 'doNotTrack', { value: '1' });
+  });
   const page = await desktop.newPage();
   page.setDefaultTimeout(10000);
   const failures = [];
@@ -149,6 +152,15 @@ try {
   const share = await page.getByRole('link', { name: 'Share on Bluesky' }).getAttribute('href');
   assert.match(new URL(share).searchParams.get('text'), new RegExp(`/black-friday/${catalog.season}/`));
   assert.match(await (await desktop.request.get(url('sitemap.xml'))).text(), new RegExp(`/black-friday/${catalog.season}/`));
+  await page.goto(url('guides/student-software/'));
+  assert.equal(await page.getByRole('heading', { name: 'Student software deals', exact: true }).count(), 1);
+  assert.equal(await page.getByRole('navigation', { name: 'Breadcrumb' }).count(), 1);
+  const schemaText = await page.locator('script[type="application/ld+json"]').textContent();
+  assert.ok(JSON.parse(schemaText)['@graph'].some(entry => entry['@type'] === 'BreadcrumbList'));
+  const siteMap = await (await desktop.request.get(url('sitemap.xml'))).text();
+  assert.ok(!siteMap.includes('/deals/gitkraken-pro-2026/'));
+  const guideMembership = JSON.parse(await readFile('data/offer-guides.json', 'utf8'));
+  if (!guideMembership['christmas-software-2026'].length) assert.ok(!siteMap.includes('/guides/christmas-software-2026/'));
   await page.goto(url('submit/'));
   const forms = page.getByRole('navigation', { name: 'Contribution forms' });
   assert.deepEqual(await forms.getByRole('link').evaluateAll(links => links.map(link => new URL(link.href).searchParams.get('template'))),
@@ -177,6 +189,7 @@ try {
   assert.deepEqual(failures, []);
 
   const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, deviceScaleFactor: 1, hasTouch: true });
+  await mobile.addInitScript(() => Object.defineProperty(navigator, 'doNotTrack', { value: '1' }));
   await mobile.goto(url());
   assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth), 390);
   await screenshot(mobile, 'homepage-mobile.png');
@@ -189,6 +202,10 @@ try {
   for (const route of ['', 'deals/', 'sources/', 'submit/']) {
     await mobile.goto(url(route));
     assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth), 320, route || 'homepage');
+  }
+  if (process.env.MEASUREMENT_SMOKE === '1' && server) {
+    const { checkMeasurement } = await import('./check-measurement.mjs');
+    await checkMeasurement(browser, url, testTime, couponDeal);
   }
   console.log('Browser smoke checks passed: navigation, keyboard, search, filters, URL restore, clipboard, share, bookmarks, theme, sources, downloads, and mobile layout.');
 } finally {

@@ -1,0 +1,15 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Shell from '../../layouts/Shell.astro';
+import DealBrowser from '../../components/DealBrowser.astro';
+import { guides } from '../../lib/offer-guides.ts';
+import { path } from '../../lib/catalog.ts';
+export const getStaticPaths = (() => guides.map(guide => ({ params: { topic: guide.slug }, props: { guide } }))) satisfies GetStaticPaths;
+const { guide } = Astro.props;
+const parents = [{ name: 'Software deal guides', route: 'guides' }];
+---
+<Shell title={guide.title} description={guide.summary} noindex={!guide.indexable} {parents} collection>
+  <DealBrowser title={guide.title} description={guide.summary} deals={guide.offers} homeRoute={'guides/' + guide.slug}>
+    <div slot="intro" class="prose-panel mt-5"><p>{guide.advice}</p><p><a href={path('guides')}>Explore other guides</a> · <a href={path('submit')}>Suggest an offer</a></p></div>
+  </DealBrowser>
+</Shell>
